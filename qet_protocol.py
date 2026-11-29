@@ -1,6 +1,4 @@
-from functools import reduce
 import numpy as np
-import majorana_algebra
 from mq_imbalanced import h_eta_register_pairing
 import scipy.sparse
 from syk_hamiltonian import ground_state_gap, syk_hamiltonian
@@ -94,25 +92,18 @@ def verify_locality_condition(H, H_B, sigma_b, atol=1e-10):
 
 
 def energy_extracted_at_theta(gs, H_B, sigma_A, sigma_B, theta):
-    dim= len(gs)
-    I= scipy.sparse.identity(dim, format='csr')
-    rho = np.zeros((dim, dim), dtype=complex)
-
-    for m in [-1,1]:
-        P=(0.5)*(I + m *sigma_A)
-        psi = P @ gs 
-
-        U=np.cos(theta)*I - 1j*m*np.sin(theta)*sigma_B
-
+    dim = len(gs)
+    I = scipy.sparse.identity(dim, format='csr')
+    energy = 0.0 + 0.0j
+    for m in [-1, 1]:
+        P = 0.5 * (I + m * sigma_A)
+        psi = P @ gs
+        U = np.cos(theta) * I - 1j * m * np.sin(theta) * sigma_B
         phi = U @ psi
-
-        rho = rho + np.outer(phi, phi.conj() )
-
-    energy= np.trace(rho @ H_B)
-
-    if abs(energy.imag)>1e-10:
+        energy = energy + np.vdot(phi, H_B @ phi)
+    if abs(energy.imag) > 1e-10:
         raise ValueError(f"non-real energy: {energy}")
-    return energy.real
+    return float(energy.real)
 
 def optimal_theta_sweep(gs, H_B, sigma_A, sigma_B, n_points=2000):
     theta_grid = np.linspace(0, 2*np.pi, n_points, endpoint=False)
@@ -129,7 +120,11 @@ def optimal_theta_sweep(gs, H_B, sigma_A, sigma_B, n_points=2000):
     return {'theta': float(theta_opt), 'energy':float(energy_min), 'E_B': float(-energy_min), 'theta_grid': theta_grid, 'energy_grid': energy_grid}
 
 
-#careful with the sign between both papers in sin(2 theta)
+# Sign of sin(2 theta): sign=+1 is correct with our convention
+# U_B(m) = cos(theta) I - i m sin(theta) sigma_B and sigma_B_dot = i[H, sigma_B].
+# Ikeda (arXiv:2301.11712) writes the negative sign and Dolev-Ikeda-Oz
+# (arXiv:2506.02054) the positive one. Determined by comparing against the
+# numerical sweep (test_closed_form_sign_convention).
 
 def optimal_theta_closed_form(xi, kappa, sign=+1):
 
@@ -146,7 +141,15 @@ def optimal_theta_closed_form(xi, kappa, sign=+1):
 
     theta = np.arctan2(sin_2theta, cos_2theta) / 2
 
-    energy_predicted = (0.5)*(xi-norm)
+    # 0.5*(xi - norm) cancels catastrophically when kappa/xi is small, so use the
+    # exact identity xi - sqrt(xi^2 + kappa^2) = -kappa^2 / (xi + sqrt(xi^2 + kappa^2)).
+    # Each branch is stable on its side: if xi < 0 it is xi + norm that cancels,
+    # while xi - norm is a sum of negatives. xi >= 0 is not guaranteed, since
+    # |gs> minimizes H and not H_B.
+    if xi >= 0:
+        energy_predicted = -0.5 * kappa**2 / (xi + norm)
+    else:
+        energy_predicted = 0.5 * (xi - norm)
 
     return {
         'theta':            float(theta),
@@ -185,7 +188,6 @@ def run_qet(
     sigma_A_type: str = 'quartic',
     sigma_B_type: str = 'bilinear',
     n_points: int = 2000,
-    theta_sign: int = +1,
 ) -> dict:
 
     valid_types = ('bilinear', 'quartic')
@@ -232,29 +234,48 @@ def run_qet(
 
     sweep = optimal_theta_sweep(gs, H_B, sigma_A, sigma_B, n_points=n_points)
 
-    if abs(kappa) > 1e-12:
-        closed = optimal_theta_closed_form(xi, kappa, sign=theta_sign)
-        discrepancy = abs(sweep['energy'] - closed['energy_predicted'])
-        theta_closed = closed['theta']
-    else:
-        discrepancy = None
-        theta_closed = None
+    # sign=+1 is fixed by test_closed_form_sign_convention, the source of this convention.
+    closed = optimal_theta_closed_form(xi, kappa, sign=+1)
 
     E_A = alice_injected_energy(gs, H, sigma_A)
-    E_B = sweep['E_B']
+    # theta and the energy come from the closed form, which is exact and resolves
+    # the minimum at any kappa/xi. E_B_direct is the local check, independent of the
+    # grid: the full protocol evaluated at the predicted theta. The sweep only checks
+    # that there is no deeper global minimum; when kappa << xi the minimum sits so
+    # close to theta=0 that the grid cannot resolve it, so E_B_sweep can be ~0 there.
+    E_B = -closed['energy_predicted']
+    E_direct = energy_extracted_at_theta(gs, H_B, sigma_A, sigma_B, closed['theta'])
+    discrepancy = abs(E_direct - closed['energy_predicted'])
+    # The floor scales with xi, not E_B: xi sets the size of the terms summed in
+    # <phi|H_B|phi>, and so the roundoff of the direct evaluation.
+    noise_floor = 1e-13 * max(1.0, abs(xi))
+    if discrepancy > noise_floor:
+        raise RuntimeError(
+            f"closed form inconsistent with direct evaluation: discrepancy={discrepancy:.3e} "
+            f"> noise_floor={noise_floor:.3e} (eta={eta}, mu={mu}, xi={xi}, kappa={kappa}, "
+            f"theta_opt={closed['theta']}, E_B={E_B}, E_B_direct={-E_direct})"
+        )
+    # When E_B_resolved is False the closed form is still the best available value,
+    # but the direct check lacks the precision to confirm it: whoever consumes the
+    # result must treat that point as unverified.
+    E_B_resolved = bool(E_B > 10 * noise_floor)
     efficiency = float(E_B / E_A) if E_A > 1e-14 else None
 
     return {
         'E_A': E_A,
         'E_B': E_B,
+        'E_B_direct': -E_direct,
+        'E_B_sweep': sweep['E_B'],
+        'noise_floor': noise_floor,
+        'E_B_resolved': E_B_resolved,
         'efficiency': efficiency,
-        'theta_opt': sweep['theta'],
-        'theta_closed_form': theta_closed,
+        'theta_opt': closed['theta'],
+        'theta_sweep': sweep['theta'],
         'xi': xi,
         'kappa': kappa,
         'gap': gap,
         'gs_energy': gs_energy,
-        'energy_min': sweep['energy'],
+        'energy_min': closed['energy_predicted'],
         'closed_form_discrepancy': discrepancy,
         'theta_grid': sweep['theta_grid'],
         'energy_grid': sweep['energy_grid'],
