@@ -1,0 +1,217 @@
+case,encoding,access,dynamics,copies,T_lock,T_unlock,T_end,R_lock,normalized_transition,delta_transition,delta_read,relative_read,early_max_advantage,late_minimum,peak_late,window_count,feasible,P_early_optimal_0,P_early_upper_0,P_fixed_peak,P_time_calibrated_peak,time_calibrated_earliest_window,time_calibrated_window_end,fixed_calibration_Jt,time_calibrated_joint_feasible
+six_per_side_quartic,direct_mask,I,SYK,1,100.0,,,,,,,,0.008045151448232923,,0.5080451514482309,0,False,0.5080451514482327,0.5080451514482327,0.5080451514482309,0.5080451514482329,,,0.000148160252,False
+six_per_side_quartic,direct_mask,I,SYK,10,,,,,,,,,,,0.5197917820593771,0,False,0.5197917820593816,0.5254261887144841,0.5197917820593771,0.5197917820593821,,,0.000148160252,False
+six_per_side_quartic,direct_mask,I,SYK,100,,,,,,,,,,,0.5637609888025437,0,False,0.5637609888025573,0.579938701793497,0.5637609888025437,0.563760988802559,,,0.000148160252,False
+six_per_side_quartic,direct_mask,I,SYK,1000,,,,,,,,,,,0.6945277812346342,0,False,0.6945277812346684,0.7388116426766869,0.6945277812346342,0.6945277812346737,,,0.000148160252,False
+six_per_side_quartic,two_rail,QET I + pad I,SYK,1,100.0,,,,,,,,0.0014235562226678766,,0.5014235562226675,0,False,0.5,0.5,0.5014235562226675,0.5014235562226679,,,48.75,False
+six_per_side_quartic,two_rail,QET I + pad I,SYK,10,8.975,,,,,,,,0.009972499209544461,,0.5035032450282855,0,False,0.5,0.5,0.5035032450282855,0.5035032450282864,,,48.75,False
+six_per_side_quartic,two_rail,QET I + pad I,SYK,100,2.1,,,,,,,,0.009868713143413865,,0.5113284755138696,0,False,0.5,0.5,0.5113284755138696,0.5113284755138726,,,48.75,False
+six_per_side_quartic,two_rail,QET I + pad I,SYK,1000,0.9,,,,,,,,0.00974259678709355,,0.5358608735337135,0,False,0.5,0.5,0.5358608735337135,0.535860873533722,,,48.75,False
+six_per_side_quartic,direct_mask,II,SYK,1,,,,,,,,,,,0.9860120471836128,0,False,0.9860120471836146,0.9860120471836146,0.9860120471836128,0.9860120471836146,,,0.0,False
+six_per_side_quartic,direct_mask,II,SYK,10,,,,,,,,,,,0.9999999356152329,12,False,0.9999999356152329,0.9999999999999963,0.9999999356152329,0.9999999356152329,0.0,0.85,0.0,False
+six_per_side_quartic,direct_mask,II,SYK,100,,,,,,,,,,,1.0,33,False,1.0,1.0,1.0,1.0,0.0,1.275,0.0,False
+six_per_side_quartic,direct_mask,II,SYK,1000,,,,,,,,,,,1.0,31,False,1.0,1.0,1.0,1.0,0.0,100.0,0.0,False
+six_per_side_quartic,two_rail,QET II + pad I,SYK,1,2.575,,,,,,,,0.009861357378421975,,0.5630931713062152,0,False,0.5,0.5,0.5630931713062152,0.5630931713062155,,,11.5,False
+six_per_side_quartic,two_rail,QET II + pad I,SYK,10,1.575,,,,,,,,0.008838754198672971,,0.6520187854062529,0,False,0.5,0.5,0.6520187854062529,0.6520187854062535,,,11.5,False
+six_per_side_quartic,two_rail,QET II + pad I,SYK,100,0.975,,,,,,,,0.00989587228383415,,0.8968439393430137,0,False,0.5,0.5,0.8968439393430137,0.8968439393430145,,,11.5,False
+six_per_side_quartic,two_rail,QET II + pad I,SYK,1000,0.575,4.7,5.8,0.12234042553191488,0.8776595744680851,4.125,1.0999999999999996,0.23404255319148928,0.009384258587061156,0.9519266142079308,0.9852935570658008,2,True,0.5,0.5,0.9852935570658008,0.9999690417911233,4.7,6.975,4.7,True
+six_per_side_quartic,direct_mask,energy_support,SYK,1,,,,,,,,,,,0.994139144561518,1,False,0.9999999999999977,0.9999999999999977,0.994139144561518,0.9999999999999977,2.225,3.025,2.225,False
+six_per_side_quartic,direct_mask,energy_support,SYK,10,,,,,,,,,,,1.0,12,False,1.0,1.0,1.0,1.0,0.0,0.875,0.0,False
+six_per_side_quartic,direct_mask,energy_support,SYK,100,,,,,,,,,,,1.0,33,False,1.0,1.0,1.0,1.0,0.0,100.0,0.0,False
+six_per_side_quartic,direct_mask,energy_support,SYK,1000,,,,,,,,,,,1.0,31,False,1.0,1.0,1.0,1.0,0.0,100.0,0.0,False
+six_per_side_quartic,two_rail,QET energy_support + pad I,SYK,1,2.525,,,,,,,,0.009925848758251865,,0.5854163019210583,0,False,0.5,0.5,0.5854163019210583,0.5854163019210586,,,49.0,False
+six_per_side_quartic,two_rail,QET energy_support + pad I,SYK,10,1.55,,,,,,,,0.009281999838213095,,0.7022366441722783,0,False,0.5,0.5,0.7022366441722783,0.702236644172279,,,49.0,False
+six_per_side_quartic,two_rail,QET energy_support + pad I,SYK,100,0.975,,,,,,,,0.00989587228383415,,0.9516098223797738,0,False,0.5,0.5,0.9516098223797738,0.9569834100679,11.5,13.75,11.5,True
+six_per_side_quartic,two_rail,QET energy_support + pad I,SYK,1000,0.575,4.475,5.575,0.12849162011173185,0.8715083798882681,3.8999999999999995,1.1000000000000005,0.24581005586592192,0.009384258587061156,0.9522998043570667,0.994804714929094,4,True,0.5,0.5,0.994804714929094,0.9999999734930679,4.475,39.75,4.475,True
+six_per_side_quartic,direct_mask,I,quadratic,1,19.0,,,,,,,,0.009111598927413533,,0.526046284524355,0,False,0.5080451514482328,0.5080451514482328,0.526046284524355,0.5260462845243561,,,97.0,False
+six_per_side_quartic,direct_mask,I,quadratic,10,,,,,,,,,,,0.5638669248271004,0,False,0.5197917820593818,0.5254261887144849,0.5638669248271004,0.5638669248271031,,,97.0,False
+six_per_side_quartic,direct_mask,I,quadratic,100,,,,,,,,,,,0.6984606702113438,0,False,0.5637609888025581,0.5799387017934995,0.6984606702113438,0.6984606702113512,,,97.0,False
+six_per_side_quartic,direct_mask,I,quadratic,1000,,,,,,,,,,,0.9503256043372847,0,False,0.6945277812346717,0.7388116426766933,0.9503256043372847,0.9503256043372919,,,97.0,False
+six_per_side_quartic,two_rail,QET I + pad I,quadratic,1,100.0,,,,,,,,0.006085715841509298,,0.506085715841509,0,False,0.5,0.5,0.506085715841509,0.5060857158415093,,,49.75,False
+six_per_side_quartic,two_rail,QET I + pad I,quadratic,10,16.5,,,,,,,,0.009646413987907443,,0.5149736084768582,0,False,0.5,0.5,0.5149736084768582,0.5149736084768592,,,49.75,False
+six_per_side_quartic,two_rail,QET I + pad I,quadratic,100,12.0,,,,,,,,0.008188894968532923,,0.5483187988100918,0,False,0.5,0.5,0.5483187988100918,0.5483187988100946,,,49.75,False
+six_per_side_quartic,two_rail,QET I + pad I,quadratic,1000,4.5,,,,,,,,0.009941052325430633,,0.6498118339936005,0,False,0.5,0.5,0.6498118339936005,0.649811833993599,,,49.75,False
+six_per_side_quartic,direct_mask,II,quadratic,1,,,,,,,,,,,0.9835425531965043,1,False,0.9860120471836156,0.9860120471836156,0.9835425531965043,0.9999576177658545,2.3,2.925,2.3,False
+six_per_side_quartic,direct_mask,II,quadratic,10,,,,,,,,,,,0.9999999356152329,8,False,0.9999999356152329,0.9999999999999963,0.9999999356152329,1.0,0.0,0.85,0.0,False
+six_per_side_quartic,direct_mask,II,quadratic,100,,,,,,,,,,,1.0,21,False,1.0,1.0,1.0,1.0,0.0,1.175,0.0,False
+six_per_side_quartic,direct_mask,II,quadratic,1000,,,,,,,,,,,1.0,29,False,1.0,1.0,1.0,1.0,0.0,100.0,0.0,False
+six_per_side_quartic,two_rail,QET II + pad I,quadratic,1,12.75,,,,,,,,0.009723943116850431,,0.6603290749240658,0,False,0.5,0.5,0.6603290749240658,0.6603290749240663,,,52.25,False
+six_per_side_quartic,two_rail,QET II + pad I,quadratic,10,8.35,,,,,,,,0.009970731796356103,,0.8452329329794941,0,False,0.5,0.5,0.8452329329794941,0.8452329329794949,,,52.25,False
+six_per_side_quartic,two_rail,QET II + pad I,quadratic,100,5.425,47.0,47.5,0.11542553191489362,0.8845744680851064,41.575,0.5,0.010638297872340425,0.009890273330674826,0.9616325596904041,0.9762247356698946,2,True,0.5,0.5,0.9762247356698946,0.9994915218107895,47.0,47.5,47.0,True
+six_per_side_quartic,two_rail,QET II + pad I,quadratic,1000,3.4,15.25,16.5,0.22295081967213115,0.7770491803278688,11.85,1.25,0.08196721311475409,0.009839078143139113,0.981329982405252,0.9993391907561118,6,True,0.5,0.5,0.9993391907561118,1.0,15.25,16.5,15.25,True
+six_per_side_quartic,direct_mask,energy_support,quadratic,1,,,,,,,,,,,0.9804775142938311,1,False,0.9999999999999987,0.9999999999999987,0.9804775142938311,0.9999999999999987,2.15,3.25,2.15,False
+six_per_side_quartic,direct_mask,energy_support,quadratic,10,,,,,,,,,,,1.0,7,False,1.0,1.0,1.0,1.0,0.0,1.0,0.0,False
+six_per_side_quartic,direct_mask,energy_support,quadratic,100,,,,,,,,,,,1.0,20,False,1.0,1.0,1.0,1.0,0.0,100.0,0.0,False
+six_per_side_quartic,direct_mask,energy_support,quadratic,1000,,,,,,,,,,,1.0,30,False,1.0,1.0,1.0,1.0,0.0,100.0,0.0,False
+six_per_side_quartic,two_rail,QET energy_support + pad I,quadratic,1,12.5,,,,,,,,0.0086498183343523,,0.6646433745575581,0,False,0.5,0.5,0.6646433745575581,0.6646433745575587,,,52.25,False
+six_per_side_quartic,two_rail,QET energy_support + pad I,quadratic,10,8.35,,,,,,,,0.009970731796356103,,0.8520268581730258,0,False,0.5,0.5,0.8520268581730258,0.8520268581730268,,,52.25,False
+six_per_side_quartic,two_rail,QET energy_support + pad I,quadratic,100,5.425,,,,,,,,0.009890273330674826,,0.9516870371210575,0,False,0.5,0.5,0.9516870371210575,0.9996367923388854,18.75,20.75,18.75,True
+six_per_side_quartic,two_rail,QET energy_support + pad I,quadratic,1000,3.4,14.25,14.75,0.23859649122807017,0.7614035087719299,10.85,0.5,0.03508771929824561,0.009839078143139113,0.9601337585637539,0.9979983256079097,6,True,0.5,0.5,0.9979983256079097,1.0,14.25,25.25,14.25,True
+six_per_side_quartic,direct_mask,I,decoupled,1,100.0,,,,,,,,0.008045151448233145,,0.508045151448232,0,False,0.5080451514482328,0.5080451514482328,0.508045151448232,0.5080451514482331,,,0.00539147154,False
+six_per_side_quartic,direct_mask,I,decoupled,10,,,,,,,,,,,0.5197917820593799,0,False,0.5197917820593818,0.5254261887144843,0.5197917820593799,0.5197917820593827,,,0.00539147154,False
+six_per_side_quartic,direct_mask,I,decoupled,100,,,,,,,,,,,0.563760988802552,0,False,0.5637609888025581,0.5799387017934979,0.563760988802552,0.5637609888025606,,,0.00539147154,False
+six_per_side_quartic,direct_mask,I,decoupled,1000,,,,,,,,,,,0.694527781234656,0,False,0.6945277812346717,0.7388116426766891,0.694527781234656,0.6945277812346792,,,0.00539147154,False
+six_per_side_quartic,two_rail,QET I + pad I,decoupled,1,100.0,,,,,,,,0.0,,0.5,0,False,0.5,0.5,0.5,0.5,,,0.0,False
+six_per_side_quartic,two_rail,QET I + pad I,decoupled,10,100.0,,,,,,,,0.0,,0.5,0,False,0.5,0.5,0.5,0.5,,,0.0,False
+six_per_side_quartic,two_rail,QET I + pad I,decoupled,100,100.0,,,,,,,,0.0,,0.5,0,False,0.5,0.5,0.5,0.5,,,0.0,False
+six_per_side_quartic,two_rail,QET I + pad I,decoupled,1000,100.0,,,,,,,,0.0,,0.5,0,False,0.5,0.5,0.5,0.5,,,0.0,False
+six_per_side_quartic,direct_mask,II,decoupled,1,,,,,,,,,,,0.9860120471836142,1,False,0.9860120471836153,0.9860120471836153,0.9860120471836142,0.9860120471836158,0.0,100.0,0.0,False
+six_per_side_quartic,direct_mask,II,decoupled,10,,,,,,,,,,,0.9999999356152329,3,False,0.9999999356152329,0.9999999999999963,0.9999999356152329,0.9999999356152329,0.0,100.0,0.0,False
+six_per_side_quartic,direct_mask,II,decoupled,100,,,,,,,,,,,1.0,4,False,1.0,1.0,1.0,1.0,0.0,100.0,0.0,False
+six_per_side_quartic,direct_mask,II,decoupled,1000,,,,,,,,,,,1.0,2,False,1.0,1.0,1.0,1.0,0.0,100.0,0.0,False
+six_per_side_quartic,two_rail,QET II + pad I,decoupled,1,100.0,,,,,,,,1.2212453270876722e-15,,0.5,0,False,0.5,0.5,0.5,0.5000000000000012,,,96.0,False
+six_per_side_quartic,two_rail,QET II + pad I,decoupled,10,100.0,,,,,,,,0.0,,0.5000000000000013,0,False,0.5,0.5,0.5000000000000013,0.5000000000000031,,,96.0,False
+six_per_side_quartic,two_rail,QET II + pad I,decoupled,100,100.0,,,,,,,,0.0,,0.5000000000000044,0,False,0.5,0.5,0.5000000000000044,0.5000000000000104,,,94.75,False
+six_per_side_quartic,two_rail,QET II + pad I,decoupled,1000,100.0,,,,,,,,0.0,,0.5000000000000147,0,False,0.5,0.5,0.5000000000000147,0.5000000000000288,,,94.75,False
+six_per_side_quartic,direct_mask,energy_support,decoupled,1,,,,,,,,,,,0.9999999999999973,1,False,0.9999999999999987,0.9999999999999987,0.9999999999999973,0.9999999999999987,0.0,100.0,0.0,False
+six_per_side_quartic,direct_mask,energy_support,decoupled,10,,,,,,,,,,,1.0,2,False,1.0,1.0,1.0,1.0,0.0,100.0,0.0,False
+six_per_side_quartic,direct_mask,energy_support,decoupled,100,,,,,,,,,,,1.0,3,False,1.0,1.0,1.0,1.0,0.0,100.0,0.0,False
+six_per_side_quartic,direct_mask,energy_support,decoupled,1000,,,,,,,,,,,1.0,7,False,1.0,1.0,1.0,1.0,0.0,100.0,0.0,False
+six_per_side_quartic,two_rail,QET energy_support + pad I,decoupled,1,100.0,,,,,,,,1.2212453270876722e-15,,0.5000000000000001,0,False,0.5,0.5,0.5000000000000001,0.5000000000000012,,,96.0,False
+six_per_side_quartic,two_rail,QET energy_support + pad I,decoupled,10,100.0,,,,,,,,0.0,,0.5,0,False,0.5,0.5,0.5,0.5000000000000031,,,96.0,False
+six_per_side_quartic,two_rail,QET energy_support + pad I,decoupled,100,100.0,,,,,,,,0.0,,0.5,0,False,0.5,0.5,0.5,0.5000000000000104,,,94.25,False
+six_per_side_quartic,two_rail,QET energy_support + pad I,decoupled,1000,100.0,,,,,,,,0.0,,0.5,0,False,0.5,0.5,0.5,0.5000000000000288,,,94.25,False
+six_per_side_balanced,direct_mask,I,SYK,1,,,,,,,,,,,0.7888895644129521,0,False,0.5626238926815514,0.5626238926815514,0.7888895644129521,0.7888895644129545,,,77.5,False
+six_per_side_balanced,direct_mask,I,SYK,10,,,,,,,,,,,0.9754379841184371,2,False,0.650935217220642,0.6912113572142592,0.9754379841184371,0.9754379841184383,76.75,78.25,76.75,False
+six_per_side_balanced,direct_mask,I,SYK,100,,,,,,,,,,,0.999999999897851,11,False,0.8951328712513789,0.9456059274343324,0.999999999897851,0.999999999897851,1.475,3.4,1.475,False
+six_per_side_balanced,direct_mask,I,SYK,1000,,,,,,,,,,,1.0,16,False,0.9999648630158421,0.9999999660251492,1.0,1.0,0.0,4.3,0.0,False
+six_per_side_balanced,two_rail,QET I + pad I,SYK,1,5.55,,,,,,,,0.009766147719101781,,0.5425200553386439,0,False,0.5,0.5,0.5425200553386439,0.5425200553386442,,,12.5,False
+six_per_side_balanced,two_rail,QET I + pad I,SYK,10,2.0,,,,,,,,0.009930467307371571,,0.6036367673016728,0,False,0.5,0.5,0.6036367673016728,0.6036367673016736,,,12.5,False
+six_per_side_balanced,two_rail,QET I + pad I,SYK,100,0.975,,,,,,,,0.00989587228383415,,0.8022870741462609,0,False,0.5,0.5,0.8022870741462609,0.8022870741462629,,,12.5,False
+six_per_side_balanced,two_rail,QET I + pad I,SYK,1000,0.575,11.25,13.75,0.05111111111111111,0.9488888888888889,10.675,2.5,0.2222222222222222,0.009384258587061156,0.9594135603041027,0.9963175884726521,1,True,0.5,0.5,0.9963175884726521,0.9964637645775831,11.25,13.75,11.25,True
+six_per_side_balanced,direct_mask,II,SYK,1,,,,,,,,,,,0.9844154929642663,1,False,0.9844154929642688,0.9844154929642688,0.9844154929642663,0.9844154929642688,0.0,0.625,0.0,False
+six_per_side_balanced,direct_mask,II,SYK,10,,,,,,,,,,,0.9999998900639475,5,False,0.9999998900639475,0.9999999999999674,0.9999998900639475,0.9999998900639475,0.0,1.7,0.0,False
+six_per_side_balanced,direct_mask,II,SYK,100,,,,,,,,,,,1.0,14,False,1.0,1.0,1.0,1.0,0.0,100.0,0.0,False
+six_per_side_balanced,direct_mask,II,SYK,1000,,,,,,,,,,,1.0,18,False,1.0,1.0,1.0,1.0,0.0,100.0,0.0,False
+six_per_side_balanced,two_rail,QET II + pad I,SYK,1,3.4,,,,,,,,0.009872507861076296,,0.5746628948746177,0,False,0.5,0.5,0.5746628948746177,0.5746628948746182,,,47.5,False
+six_per_side_balanced,two_rail,QET II + pad I,SYK,10,1.55,,,,,,,,0.009823564475628599,,0.6783864070152531,0,False,0.5,0.5,0.6783864070152531,0.6783864070152541,,,47.5,False
+six_per_side_balanced,two_rail,QET II + pad I,SYK,100,0.975,,,,,,,,0.00989587228383415,,0.9329258170377441,0,False,0.5,0.5,0.9329258170377441,0.9329258170377454,,,47.5,False
+six_per_side_balanced,two_rail,QET II + pad I,SYK,1000,0.575,4.35,6.25,0.13218390804597702,0.867816091954023,3.7749999999999995,1.9000000000000004,0.43678160919540243,0.009384258587061156,0.9512604497060788,0.986575456601268,1,True,0.5,0.5,0.986575456601268,0.9999989705613148,4.35,22.75,4.35,True
+six_per_side_balanced,direct_mask,energy_support,SYK,1,,,,,,,,,,,0.9999999999999954,1,False,0.9999999999999974,0.9999999999999974,0.9999999999999954,0.9999999999999974,0.0,0.725,0.0,False
+six_per_side_balanced,direct_mask,energy_support,SYK,10,,,,,,,,,,,1.0,5,False,1.0,1.0,1.0,1.0,0.0,1.775,0.0,False
+six_per_side_balanced,direct_mask,energy_support,SYK,100,,,,,,,,,,,1.0,14,False,1.0,1.0,1.0,1.0,0.0,100.0,0.0,False
+six_per_side_balanced,direct_mask,energy_support,SYK,1000,,,,,,,,,,,1.0,17,False,1.0,1.0,1.0,1.0,0.0,100.0,0.0,False
+six_per_side_balanced,two_rail,QET energy_support + pad I,SYK,1,3.225,,,,,,,,0.009971507965789828,,0.5768938271228946,0,False,0.5,0.5,0.5768938271228946,0.576893827122895,,,14.0,False
+six_per_side_balanced,two_rail,QET energy_support + pad I,SYK,10,1.55,,,,,,,,0.009823564475628599,,0.6833892517401601,0,False,0.5,0.5,0.6833892517401601,0.6833892517401611,,,14.0,False
+six_per_side_balanced,two_rail,QET energy_support + pad I,SYK,100,0.975,,,,,,,,0.00989587228383415,,0.9386128453078655,0,False,0.5,0.5,0.9386128453078655,0.9386128453078666,,,14.0,False
+six_per_side_balanced,two_rail,QET energy_support + pad I,SYK,1000,0.575,4.125,6.225,0.13939393939393938,0.8606060606060606,3.55,2.0999999999999996,0.509090909090909,0.009384258587061156,0.9502729118946365,0.9925246843330771,2,True,0.5,0.5,0.9925246843330771,0.999999498632265,4.125,39.0,4.125,True
+six_per_side_balanced,direct_mask,I,quadratic,1,,,,,,,,,,,0.9056358054606537,0,False,0.5626238926815521,0.5626238926815521,0.9056358054606537,0.9056358054606546,,,15.5,False
+six_per_side_balanced,direct_mask,I,quadratic,10,,,,,,,,,,,0.999319734645761,4,False,0.6509352172206435,0.6912113572142606,0.999319734645761,0.999319734645761,14.25,16.75,14.25,False
+six_per_side_balanced,direct_mask,I,quadratic,100,,,,,,,,,,,1.0,12,False,0.8951328712513813,0.9456059274343339,1.0,1.0,9.25,12.5,9.25,False
+six_per_side_balanced,direct_mask,I,quadratic,1000,,,,,,,,,,,1.0,20,False,0.9999648630158421,0.9999999660251492,1.0,1.0,0.0,1.75,0.0,False
+six_per_side_balanced,two_rail,QET I + pad I,quadratic,1,13.75,,,,,,,,0.007389872092333327,,0.5402547616770895,0,False,0.5,0.5,0.5402547616770895,0.5402547616770899,,,94.0,False
+six_per_side_balanced,two_rail,QET I + pad I,quadratic,10,10.0,,,,,,,,0.009770944860011399,,0.5982132791978145,0,False,0.5,0.5,0.5982132791978145,0.5982132791978152,,,94.0,False
+six_per_side_balanced,two_rail,QET I + pad I,quadratic,100,8.45,,,,,,,,0.009558354007217496,,0.7894147139261252,0,False,0.5,0.5,0.7894147139261252,0.7894147139261273,,,94.0,False
+six_per_side_balanced,two_rail,QET I + pad I,quadratic,1000,3.4,15.0,17.0,0.22666666666666666,0.7733333333333333,11.6,2.0,0.13333333333333333,0.009839078143139113,0.9701864102206116,0.994605160266816,4,True,0.5,0.5,0.994605160266816,0.9946051602668162,15.0,17.0,15.0,True
+six_per_side_balanced,direct_mask,II,quadratic,1,,,,,,,,,,,0.9844154929642697,1,False,0.9844154929642704,0.9844154929642704,0.9844154929642697,0.9999894742125158,0.0,0.675,0.0,False
+six_per_side_balanced,direct_mask,II,quadratic,10,,,,,,,,,,,0.9999998900639475,4,False,0.9999998900639475,0.9999999999999674,0.9999998900639475,1.0,0.0,1.775,0.0,False
+six_per_side_balanced,direct_mask,II,quadratic,100,,,,,,,,,,,1.0,10,False,1.0,1.0,1.0,1.0,0.0,2.45,0.0,False
+six_per_side_balanced,direct_mask,II,quadratic,1000,,,,,,,,,,,1.0,18,False,1.0,1.0,1.0,1.0,0.0,100.0,0.0,False
+six_per_side_balanced,two_rail,QET II + pad I,quadratic,1,13.75,,,,,,,,0.008476602682170209,,0.6608917724867271,0,False,0.5,0.5,0.6608917724867271,0.6608917724867276,,,52.25,False
+six_per_side_balanced,two_rail,QET II + pad I,quadratic,10,8.5,,,,,,,,0.009775433545926915,,0.8461286920347719,0,False,0.5,0.5,0.8461286920347719,0.8461286920347726,,,52.25,False
+six_per_side_balanced,two_rail,QET II + pad I,quadratic,100,5.425,47.0,48.25,0.11542553191489362,0.8845744680851064,41.575,1.25,0.026595744680851064,0.009890273330674826,0.9553483567241099,0.9736467774136832,1,True,0.5,0.5,0.9736467774136832,0.999513081687615,47.0,48.5,47.0,True
+six_per_side_balanced,two_rail,QET II + pad I,quadratic,1000,3.4,14.75,17.25,0.2305084745762712,0.7694915254237288,11.35,2.5,0.1694915254237288,0.009839078143139113,0.9674352101393454,0.9989106111550548,3,True,0.5,0.5,0.9989106111550548,1.0,14.75,17.75,14.75,True
+six_per_side_balanced,direct_mask,energy_support,quadratic,1,,,,,,,,,,,0.9999999999999981,1,False,0.9999999999999989,0.9999999999999989,0.9999999999999981,0.9999999999999989,0.0,0.775,0.0,False
+six_per_side_balanced,direct_mask,energy_support,quadratic,10,,,,,,,,,,,1.0,4,False,1.0,1.0,1.0,1.0,0.0,1.85,0.0,False
+six_per_side_balanced,direct_mask,energy_support,quadratic,100,,,,,,,,,,,1.0,10,False,1.0,1.0,1.0,1.0,0.0,100.0,0.0,False
+six_per_side_balanced,direct_mask,energy_support,quadratic,1000,,,,,,,,,,,1.0,17,False,1.0,1.0,1.0,1.0,0.0,100.0,0.0,False
+six_per_side_balanced,two_rail,QET energy_support + pad I,quadratic,1,12.5,,,,,,,,0.00862805224919605,,0.6660788631770942,0,False,0.5,0.5,0.6660788631770942,0.6660788631770946,,,52.25,False
+six_per_side_balanced,two_rail,QET energy_support + pad I,quadratic,10,8.35,,,,,,,,0.009970731796356103,,0.8542495293814178,0,False,0.5,0.5,0.8542495293814178,0.8542495293814185,,,52.25,False
+six_per_side_balanced,two_rail,QET energy_support + pad I,quadratic,100,5.425,,,,,,,,0.009890273330674826,,0.9505587572591947,0,False,0.5,0.5,0.9505587572591947,0.9996759690366956,18.75,20.75,18.75,True
+six_per_side_balanced,two_rail,QET energy_support + pad I,quadratic,1000,3.4,14.25,15.75,0.23859649122807017,0.7614035087719299,10.85,1.5,0.10526315789473684,0.009839078143139113,0.9538390487616646,0.9947842254931647,5,True,0.5,0.5,0.9947842254931647,1.0,14.25,23.75,14.25,True
+six_per_side_balanced,direct_mask,I,decoupled,1,,,,,,,,,,,0.8209263947624441,0,False,0.5626238926815518,0.5626238926815518,0.8209263947624441,0.8209263947624452,,,80.75,False
+six_per_side_balanced,direct_mask,I,decoupled,10,,,,,,,,,,,0.9877786156082022,1,False,0.6509352172206427,0.6912113572142599,0.9877786156082022,0.9877786156082026,76.0,85.75,76.0,False
+six_per_side_balanced,direct_mask,I,decoupled,100,,,,,,,,,,,0.9999999999998196,2,False,0.8951328712513802,0.945605927434333,0.9999999999998196,0.9999999999998196,3.55,19.25,3.55,False
+six_per_side_balanced,direct_mask,I,decoupled,1000,,,,,,,,,,,1.0,4,False,0.9999648630158421,0.9999999660251492,1.0,1.0,0.0,24.25,0.0,False
+six_per_side_balanced,two_rail,QET I + pad I,decoupled,1,100.0,,,,,,,,6.661338147750939e-16,,0.5,0,False,0.5,0.5,0.5,0.5000000000000007,,,78.5,False
+six_per_side_balanced,two_rail,QET I + pad I,decoupled,10,100.0,,,,,,,,0.0,,0.5,0,False,0.5,0.5,0.5,0.5000000000000016,,,78.5,False
+six_per_side_balanced,two_rail,QET I + pad I,decoupled,100,100.0,,,,,,,,0.0,,0.5,0,False,0.5,0.5,0.5,0.5000000000000056,,,78.5,False
+six_per_side_balanced,two_rail,QET I + pad I,decoupled,1000,100.0,,,,,,,,0.0,,0.5,0,False,0.5,0.5,0.5,0.5000000000000173,,,78.5,False
+six_per_side_balanced,direct_mask,II,decoupled,1,,,,,,,,,,,0.9844154929642696,1,False,0.9844154929642702,0.9844154929642702,0.9844154929642696,0.9844154929642703,0.0,100.0,0.0,False
+six_per_side_balanced,direct_mask,II,decoupled,10,,,,,,,,,,,0.9999998900639475,2,False,0.9999998900639475,0.9999999999999674,0.9999998900639475,0.9999998900639475,0.0,100.0,0.0,False
+six_per_side_balanced,direct_mask,II,decoupled,100,,,,,,,,,,,1.0,5,False,1.0,1.0,1.0,1.0,0.0,100.0,0.0,False
+six_per_side_balanced,direct_mask,II,decoupled,1000,,,,,,,,,,,1.0,5,False,1.0,1.0,1.0,1.0,0.0,100.0,0.0,False
+six_per_side_balanced,two_rail,QET II + pad I,decoupled,1,100.0,,,,,,,,1.1102230246251565e-15,,0.5000000000000001,0,False,0.5,0.5,0.5000000000000001,0.5000000000000011,,,94.75,False
+six_per_side_balanced,two_rail,QET II + pad I,decoupled,10,100.0,,,,,,,,0.0,,0.5000000000000013,0,False,0.5,0.5,0.5000000000000013,0.5000000000000029,,,94.75,False
+six_per_side_balanced,two_rail,QET II + pad I,decoupled,100,100.0,,,,,,,,0.0,,0.5000000000000044,0,False,0.5,0.5,0.5000000000000044,0.5000000000000104,,,94.75,False
+six_per_side_balanced,two_rail,QET II + pad I,decoupled,1000,100.0,,,,,,,,0.0,,0.5000000000000147,0,False,0.5,0.5,0.5000000000000147,0.5000000000000288,,,94.75,False
+six_per_side_balanced,direct_mask,energy_support,decoupled,1,,,,,,,,,,,0.9999999999999979,1,False,0.9999999999999989,0.9999999999999989,0.9999999999999979,0.9999999999999989,0.0,100.0,0.0,False
+six_per_side_balanced,direct_mask,energy_support,decoupled,10,,,,,,,,,,,1.0,2,False,1.0,1.0,1.0,1.0,0.0,100.0,0.0,False
+six_per_side_balanced,direct_mask,energy_support,decoupled,100,,,,,,,,,,,1.0,3,False,1.0,1.0,1.0,1.0,0.0,100.0,0.0,False
+six_per_side_balanced,direct_mask,energy_support,decoupled,1000,,,,,,,,,,,1.0,7,False,1.0,1.0,1.0,1.0,0.0,100.0,0.0,False
+six_per_side_balanced,two_rail,QET energy_support + pad I,decoupled,1,100.0,,,,,,,,1.2212453270876722e-15,,0.5000000000000001,0,False,0.5,0.5,0.5000000000000001,0.5000000000000012,,,96.0,False
+six_per_side_balanced,two_rail,QET energy_support + pad I,decoupled,10,100.0,,,,,,,,0.0,,0.5000000000000013,0,False,0.5,0.5,0.5000000000000013,0.5000000000000031,,,96.0,False
+six_per_side_balanced,two_rail,QET energy_support + pad I,decoupled,100,100.0,,,,,,,,0.0,,0.5000000000000044,0,False,0.5,0.5,0.5000000000000044,0.5000000000000104,,,94.25,False
+six_per_side_balanced,two_rail,QET energy_support + pad I,decoupled,1000,100.0,,,,,,,,0.0,,0.5000000000000147,0,False,0.5,0.5,0.5000000000000147,0.5000000000000288,,,94.25,False
+eight_per_side_qet_reference,direct_mask,I,SYK,1,,,,,,,,,,,0.6149689713954043,0,False,0.614968971395405,0.614968971395405,0.6149689713954043,0.6149689713954052,,,1e-05,False
+eight_per_side_qet_reference,direct_mask,I,SYK,10,,,,,,,,,,,0.7639115574768562,0,False,0.7639115574768576,0.8243158219602069,0.7639115574768562,0.763911557476858,,,1e-05,False
+eight_per_side_qet_reference,direct_mask,I,SYK,100,,,,,,,,,,,0.9899608673979012,1,False,0.9899608673979017,0.9989352063043764,0.9899608673979012,0.9899608673979017,0.0,100.0,0.0,False
+eight_per_side_qet_reference,direct_mask,I,SYK,1000,,,,,,,,,,,0.9999999999999136,1,False,0.9999999999999136,1.0,0.9999999999999136,0.9999999999999136,0.0,100.0,0.0,False
+eight_per_side_qet_reference,two_rail,QET I + pad I,SYK,1,5.25,,,,,,,,0.009969352448233715,,0.5203432832429289,0,False,0.5,0.5,0.5203432832429289,0.5203432832429291,,,48.75,False
+eight_per_side_qet_reference,two_rail,QET I + pad I,SYK,10,1.85,,,,,,,,0.009963553609732445,,0.5499532130614826,0,False,0.5,0.5,0.5499532130614826,0.5499532130614831,,,48.75,False
+eight_per_side_qet_reference,two_rail,QET I + pad I,SYK,100,0.975,,,,,,,,0.00989587228383415,,0.6576353273951736,0,False,0.5,0.5,0.6576353273951736,0.657635327395175,,,48.75,False
+eight_per_side_qet_reference,two_rail,QET I + pad I,SYK,1000,0.575,,,,,,,,0.009384258587061156,,0.900923826357972,0,False,0.5,0.5,0.900923826357972,0.9009238263579743,,,48.75,False
+eight_per_side_qet_reference,direct_mask,II,SYK,1,,,,,,,,,,,0.6986032578058865,0,False,0.6909086462130357,0.6909086462130357,0.6986032578058865,0.6986032578058878,,,49.0,False
+eight_per_side_qet_reference,direct_mask,II,SYK,10,,,,,,,,,,,0.8994709003498875,0,False,0.8896658883754044,0.9785912706431518,0.8994709003498875,0.8994709003498891,,,49.0,False
+eight_per_side_qet_reference,direct_mask,II,SYK,100,,,,,,,,,,,0.9999624858129987,6,False,0.9999624858129987,0.9999999999957296,0.9999624858129987,0.9999821391920383,0.0,100.0,0.0,False
+eight_per_side_qet_reference,direct_mask,II,SYK,1000,,,,,,,,,,,1.0,1,False,1.0,1.0,1.0,1.0,0.0,100.0,0.0,False
+eight_per_side_qet_reference,two_rail,QET II + pad I,SYK,1,4.275,,,,,,,,0.009984839922928423,,0.5350776891570221,0,False,0.5,0.5,0.5350776891570221,0.5350776891570224,,,49.0,False
+eight_per_side_qet_reference,two_rail,QET II + pad I,SYK,10,1.625,,,,,,,,0.009837944369199936,,0.5857600141211748,0,False,0.5,0.5,0.5857600141211748,0.5857600141211754,,,49.0,False
+eight_per_side_qet_reference,two_rail,QET II + pad I,SYK,100,0.975,,,,,,,,0.00989587228383415,,0.7582443268532871,0,False,0.5,0.5,0.7582443268532871,0.7582443268532888,,,49.0,False
+eight_per_side_qet_reference,two_rail,QET II + pad I,SYK,1000,0.575,10.75,12.0,0.053488372093023255,0.9465116279069767,10.175,1.25,0.11627906976744186,0.009384258587061156,0.9532474451750348,0.9613287860702668,1,True,0.5,0.5,0.9613287860702668,0.9868140138108454,10.75,19.25,10.75,True
+eight_per_side_qet_reference,direct_mask,energy_support,SYK,1,,,,,,,,,,,0.8637887547243359,0,False,0.845122673023062,0.845122673023062,0.8637887547243359,0.863788754724337,,,3.55,False
+eight_per_side_qet_reference,direct_mask,energy_support,SYK,10,,,,,,,,,,,0.9935148704612058,1,False,0.993514870461206,0.9999699219520071,0.9935148704612058,0.9963409187639966,0.0,0.875,0.0,False
+eight_per_side_qet_reference,direct_mask,energy_support,SYK,100,,,,,,,,,,,0.9999999999999996,15,False,0.9999999999999996,1.0,0.9999999999999996,1.0,0.0,100.0,0.0,False
+eight_per_side_qet_reference,direct_mask,energy_support,SYK,1000,,,,,,,,,,,1.0,22,False,1.0,1.0,1.0,1.0,0.0,100.0,0.0,False
+eight_per_side_qet_reference,two_rail,QET energy_support + pad I,SYK,1,2.95,,,,,,,,0.009716736276325966,,0.5556896290153475,0,False,0.5,0.5,0.5556896290153475,0.5556896290153477,,,12.75,False
+eight_per_side_qet_reference,two_rail,QET energy_support + pad I,SYK,10,1.7,,,,,,,,0.009712090965373621,,0.6348070087615065,0,False,0.5,0.5,0.6348070087615065,0.6348070087615072,,,12.75,False
+eight_per_side_qet_reference,two_rail,QET energy_support + pad I,SYK,100,0.975,,,,,,,,0.00989587228383415,,0.8674640910075015,0,False,0.5,0.5,0.8674640910075015,0.8674640910075024,,,12.75,False
+eight_per_side_qet_reference,two_rail,QET energy_support + pad I,SYK,1000,0.575,5.575,6.575,0.10313901345291479,0.8968609865470852,5.0,1.0,0.17937219730941703,0.009384258587061156,0.9502080092595824,0.9666888006497696,1,True,0.5,0.5,0.9666888006497696,0.9997939696257412,5.575,22.25,5.575,True
+eight_per_side_qet_reference,direct_mask,I,quadratic,1,,,,,,,,,,,0.6329953773429834,0,False,0.6149689713954053,0.6149689713954053,0.6329953773429834,0.6329953773429838,,,57.25,False
+eight_per_side_qet_reference,direct_mask,I,quadratic,10,,,,,,,,,,,0.7983188496359311,0,False,0.7639115574768582,0.8243158219602071,0.7983188496359311,0.7983188496359319,,,57.25,False
+eight_per_side_qet_reference,direct_mask,I,quadratic,100,,,,,,,,,,,0.9899608673979019,1,False,0.9899608673979017,0.9989352063043764,0.9899608673979019,0.9965551284294937,0.0,100.0,0.0,False
+eight_per_side_qet_reference,direct_mask,I,quadratic,1000,,,,,,,,,,,0.9999999999999136,1,False,0.9999999999999136,1.0,0.9999999999999136,1.0,0.0,100.0,0.0,False
+eight_per_side_qet_reference,two_rail,QET I + pad I,quadratic,1,15.0,,,,,,,,0.009911505554982769,,0.5382739114117179,0,False,0.5,0.5,0.5382739114117179,0.5382739114117181,,,52.5,False
+eight_per_side_qet_reference,two_rail,QET I + pad I,quadratic,10,11.75,,,,,,,,0.008891115824128049,,0.5934576923545218,0,False,0.5,0.5,0.5934576923545218,0.5934576923545224,,,52.5,False
+eight_per_side_qet_reference,two_rail,QET I + pad I,quadratic,100,5.425,,,,,,,,0.009890273330674826,,0.7777719197723023,0,False,0.5,0.5,0.7777719197723023,0.7777719197723032,,,52.5,False
+eight_per_side_qet_reference,two_rail,QET I + pad I,quadratic,1000,3.4,48.25,51.0,0.07046632124352331,0.9295336787564767,44.85,2.75,0.05699481865284974,0.009839078143139113,0.9505350644421469,0.9682042738372147,1,True,0.5,0.5,0.9682042738372147,0.9923163728302973,48.25,57.75,48.25,True
+eight_per_side_qet_reference,direct_mask,II,quadratic,1,,,,,,,,,,,0.9877126364801242,1,False,0.6909086462130363,0.6909086462130363,0.9877126364801242,0.999997627602869,16.0,20.0,16.0,False
+eight_per_side_qet_reference,direct_mask,II,quadratic,10,,,,,,,,,,,0.9611212837221577,1,False,0.8896658883754052,0.9785912706431523,0.9611212837221577,1.0,8.775,27.25,8.775,False
+eight_per_side_qet_reference,direct_mask,II,quadratic,100,,,,,,,,,,,0.9999624858129987,3,False,0.9999624858129987,0.9999999999957296,0.9999624858129987,1.0,0.0,100.0,0.0,False
+eight_per_side_qet_reference,direct_mask,II,quadratic,1000,,,,,,,,,,,1.0,5,False,1.0,1.0,1.0,1.0,0.0,100.0,0.0,False
+eight_per_side_qet_reference,two_rail,QET II + pad I,quadratic,1,13.0,,,,,,,,0.008869475210883992,,0.6620933405759244,0,False,0.5,0.5,0.6620933405759244,0.6620933405759248,,,53.25,False
+eight_per_side_qet_reference,two_rail,QET II + pad I,quadratic,10,8.35,,,,,,,,0.009970731796356103,,0.8480317910841121,0,False,0.5,0.5,0.8480317910841121,0.8480317910841129,,,53.25,False
+eight_per_side_qet_reference,two_rail,QET II + pad I,quadratic,100,5.425,18.75,19.25,0.28933333333333333,0.7106666666666667,13.325,0.5,0.02666666666666667,0.009890273330674826,0.9504760327078299,0.9511776085591395,1,True,0.5,0.5,0.9511776085591395,0.9995563554589315,18.75,19.25,18.75,True
+eight_per_side_qet_reference,two_rail,QET II + pad I,quadratic,1000,3.4,14.75,22.5,0.2305084745762712,0.7694915254237288,11.35,7.75,0.5254237288135594,0.009839078143139113,0.9579262398338344,0.9999896653497542,2,True,0.5,0.5,0.9999896653497542,1.0,14.75,24.0,14.75,True
+eight_per_side_qet_reference,direct_mask,energy_support,quadratic,1,,,,,,,,,,,0.8451226730230621,0,False,0.8451226730230625,0.8451226730230625,0.8451226730230621,0.8451226730230625,,,0.0,False
+eight_per_side_qet_reference,direct_mask,energy_support,quadratic,10,,,,,,,,,,,0.993514870461206,2,False,0.9935148704612061,0.9999699219520071,0.993514870461206,0.9935148704612061,0.0,12.25,0.0,False
+eight_per_side_qet_reference,direct_mask,energy_support,quadratic,100,,,,,,,,,,,0.9999999999999996,4,False,0.9999999999999996,1.0,0.9999999999999996,0.9999999999999996,0.0,100.0,0.0,False
+eight_per_side_qet_reference,direct_mask,energy_support,quadratic,1000,,,,,,,,,,,1.0,6,False,1.0,1.0,1.0,1.0,0.0,100.0,0.0,False
+eight_per_side_qet_reference,two_rail,QET energy_support + pad I,quadratic,1,13.5,,,,,,,,0.008829506222381656,,0.5630550610036241,0,False,0.5,0.5,0.5630550610036241,0.5630550610036245,,,54.5,False
+eight_per_side_qet_reference,two_rail,QET energy_support + pad I,quadratic,10,8.35,,,,,,,,0.009970731796356103,,0.6519308272140758,0,False,0.5,0.5,0.6519308272140758,0.6519308272140764,,,54.5,False
+eight_per_side_qet_reference,two_rail,QET energy_support + pad I,quadratic,100,5.425,,,,,,,,0.009890273330674826,,0.8967057324048922,0,False,0.5,0.5,0.8967057324048922,0.8967057324048935,,,54.5,False
+eight_per_side_qet_reference,two_rail,QET energy_support + pad I,quadratic,1000,3.4,16.75,20.25,0.20298507462686566,0.7970149253731343,13.35,3.5,0.208955223880597,0.009839078143139113,0.9537112583829025,0.9762759941184926,1,True,0.5,0.5,0.9762759941184926,0.9999687207900781,16.75,21.75,16.75,True
+eight_per_side_qet_reference,direct_mask,I,decoupled,1,,,,,,,,,,,0.6149689713954053,0,False,0.6149689713954053,0.6149689713954053,0.6149689713954053,0.6149689713954054,,,1.9619274e-05,False
+eight_per_side_qet_reference,direct_mask,I,decoupled,10,,,,,,,,,,,0.7639115574768582,0,False,0.7639115574768582,0.8243158219602078,0.7639115574768582,0.7639115574768585,,,1.9619274e-05,False
+eight_per_side_qet_reference,direct_mask,I,decoupled,100,,,,,,,,,,,0.9899608673979017,1,False,0.9899608673979017,0.9989352063043764,0.9899608673979017,0.9899608673979018,0.0,100.0,0.0,False
+eight_per_side_qet_reference,direct_mask,I,decoupled,1000,,,,,,,,,,,0.9999999999999136,1,False,0.9999999999999136,1.0,0.9999999999999136,0.9999999999999136,0.0,100.0,0.0,False
+eight_per_side_qet_reference,two_rail,QET I + pad I,decoupled,1,100.0,,,,,,,,2.220446049250313e-16,,0.5,0,False,0.5,0.5,0.5,0.5000000000000002,,,44.25,False
+eight_per_side_qet_reference,two_rail,QET I + pad I,decoupled,10,100.0,,,,,,,,0.0,,0.5,0,False,0.5,0.5,0.5,0.5,,,0.0,False
+eight_per_side_qet_reference,two_rail,QET I + pad I,decoupled,100,100.0,,,,,,,,0.0,,0.5,0,False,0.5,0.5,0.5,0.5,,,0.0,False
+eight_per_side_qet_reference,two_rail,QET I + pad I,decoupled,1000,100.0,,,,,,,,0.0,,0.5,0,False,0.5,0.5,0.5,0.5,,,0.0,False
+eight_per_side_qet_reference,direct_mask,II,decoupled,1,,,,,,,,,,,0.6909086462130367,0,False,0.690908646213036,0.690908646213036,0.6909086462130367,0.6909086462130372,,,90.75,False
+eight_per_side_qet_reference,direct_mask,II,decoupled,10,,,,,,,,,,,0.8896658883754057,0,False,0.8896658883754047,0.9785912706431512,0.8896658883754057,0.8896658883754063,,,90.75,False
+eight_per_side_qet_reference,direct_mask,II,decoupled,100,,,,,,,,,,,0.9999624858129987,1,False,0.9999624858129987,0.9999999999957296,0.9999624858129987,0.9999624858129987,0.0,100.0,0.0,False
+eight_per_side_qet_reference,direct_mask,II,decoupled,1000,,,,,,,,,,,1.0,1,False,1.0,1.0,1.0,1.0,0.0,100.0,0.0,False
+eight_per_side_qet_reference,two_rail,QET II + pad I,decoupled,1,100.0,,,,,,,,4.440892098500626e-16,,0.5,0,False,0.5,0.5,0.5,0.5000000000000004,,,77.25,False
+eight_per_side_qet_reference,two_rail,QET II + pad I,decoupled,10,100.0,,,,,,,,0.0,,0.5,0,False,0.5,0.5,0.5,0.5,,,0.0,False
+eight_per_side_qet_reference,two_rail,QET II + pad I,decoupled,100,100.0,,,,,,,,0.0,,0.5,0,False,0.5,0.5,0.5,0.5,,,0.0,False
+eight_per_side_qet_reference,two_rail,QET II + pad I,decoupled,1000,100.0,,,,,,,,0.0,,0.5,0,False,0.5,0.5,0.5,0.5,,,0.0,False
+eight_per_side_qet_reference,direct_mask,energy_support,decoupled,1,,,,,,,,,,,0.8885584619009442,0,False,0.8451226730230625,0.8451226730230625,0.8885584619009442,0.8885584619009446,,,46.75,False
+eight_per_side_qet_reference,direct_mask,energy_support,decoupled,10,,,,,,,,,,,0.993514870461206,3,False,0.9935148704612061,0.9999699219520071,0.993514870461206,0.998530808287466,0.0,0.9,0.0,False
+eight_per_side_qet_reference,direct_mask,energy_support,decoupled,100,,,,,,,,,,,0.9999999999999996,23,False,0.9999999999999996,1.0,0.9999999999999996,1.0,0.0,100.0,0.0,False
+eight_per_side_qet_reference,direct_mask,energy_support,decoupled,1000,,,,,,,,,,,1.0,26,False,1.0,1.0,1.0,1.0,0.0,100.0,0.0,False
+eight_per_side_qet_reference,two_rail,QET energy_support + pad I,decoupled,1,100.0,,,,,,,,7.771561172376096e-16,,0.5000000000000002,0,False,0.5,0.5,0.5000000000000002,0.5000000000000008,,,86.75,False
+eight_per_side_qet_reference,two_rail,QET energy_support + pad I,decoupled,10,100.0,,,,,,,,0.0,,0.5,0,False,0.5,0.5,0.5,0.5000000000000019,,,86.75,False
+eight_per_side_qet_reference,two_rail,QET energy_support + pad I,decoupled,100,100.0,,,,,,,,0.0,,0.5,0,False,0.5,0.5,0.5,0.5000000000000062,,,86.75,False
+eight_per_side_qet_reference,two_rail,QET energy_support + pad I,decoupled,1000,100.0,,,,,,,,0.0,,0.5,0,False,0.5,0.5,0.5,0.5000000000000197,,,86.75,False

@@ -1,0 +1,208 @@
+{
+  "configuration": {
+    "nq": 4,
+    "majorana_modes_per_side": 8,
+    "J": 1.0,
+    "seed": 7,
+    "identical_disorder": true,
+    "eta": 1.0,
+    "mu": 0.08719280810474439,
+    "partition": 4,
+    "alice_modes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "bob_modes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "alice_operators_by_bit": [
+      "q0123",
+      "b01"
+    ],
+    "bob_operators_by_bit": [
+      "b45",
+      "q4567"
+    ],
+    "numpy_version": "2.1.0",
+    "scipy_version": "1.14.0"
+  },
+  "controls": {
+    "ground_state_energy": -0.7512589832449714,
+    "spectral_gap": 0.007598331956914173,
+    "minimum_gap": 1e-08,
+    "absolute_tolerance": 1e-10,
+    "residuals": {
+      "H_hermiticity": 0.0,
+      "ground_state_projector_hermiticity": 6.938893903907228e-18,
+      "ground_state_normalization": 1.7763568394002505e-15,
+      "ground_state_eigenpair": 7.64970735660857e-16,
+      "H_theta_symmetry": 4.335559509131367e-16,
+      "ground_state_shifted_Bob_energy": 9.340401715962621e-17,
+      "[A0,A1]": 0.0,
+      "A0_hermiticity": 0.0,
+      "A0_squared_minus_I": 6.661338147750939e-16,
+      "A1_hermiticity": 0.0,
+      "A1_squared_minus_I": 4.440892098500626e-16,
+      "B0_hermiticity": 0.0,
+      "B0_squared_minus_I": 4.440892098500626e-16,
+      "B1_hermiticity": 0.0,
+      "B1_squared_minus_I": 6.661338147750939e-16,
+      "[A0,H_B]": 0.0,
+      "[A0,B0]": 0.0,
+      "[A0,B1]": 0.0,
+      "[A1,H_B]": 0.0,
+      "[A1,B0]": 0.0,
+      "[A1,B1]": 0.0,
+      "[H-H_B,B0]": 0.0,
+      "[H-H_B,B1]": 0.0
+    },
+    "theta_parity": {
+      "A0": 1,
+      "A1": -1,
+      "B0": -1,
+      "B1": 1
+    },
+    "alice_commutator_nonzero_entries": 0
+  },
+  "verification": {
+    "rows": "committed bit in order 0, 1",
+    "columns": "declared bit in order 0, 1",
+    "correlations": [
+      [
+        {
+          "xi": 0.06306009675394342,
+          "kappa": 0.0026622947668439095
+        },
+        {
+          "xi": 0.11852699021575686,
+          "kappa": -1.0408340855860843e-16
+        }
+      ],
+      [
+        {
+          "xi": 0.06306009675394342,
+          "kappa": -4.336808689942018e-18
+        },
+        {
+          "xi": 0.11852699021575686,
+          "kappa": -0.0013302728480387527
+        }
+      ]
+    ],
+    "theta_radians_by_declared_bit": [
+      0.021096658925722538,
+      -0.0056114518485539935
+    ],
+    "final_shifted_bob_energy": [
+      [
+        -2.808692932548427e-05,
+        3.7321851388935796e-06
+      ],
+      [
+        2.806193179044625e-05,
+        -3.7324201920666857e-06
+      ]
+    ],
+    "crossed_minus_honest_energy_by_declared_bit": [
+      5.614886111593052e-05,
+      7.464605330960265e-06
+    ],
+    "fixed_angle_energy_residuals": {
+      "commit_0_declare_0": 9.463390899903945e-17,
+      "commit_0_declare_1": 8.989306559325713e-17,
+      "commit_1_declare_0": 9.179126642805402e-17,
+      "commit_1_declare_1": 8.95275708765169e-17,
+      "honest_optimum_0": 9.463729713082847e-17,
+      "honest_optimum_1": 8.952714736004327e-17
+    },
+    "energy_noise_floor": 1e-13,
+    "honest_crossed_separation_resolved": true
+  },
+  "dual_commit": {
+    "branches": [
+      {
+        "outcomes": [
+          -1,
+          -1
+        ],
+        "probability": 0.19251551430229744,
+        "weighted_final_energies": [
+          -0.0006255121208417839,
+          -0.0006305775793480594
+        ]
+      },
+      {
+        "outcomes": [
+          -1,
+          1
+        ],
+        "probability": 0.19251551430229757,
+        "weighted_final_energies": [
+          -0.000625512120841818,
+          -0.0006305775793480923
+        ]
+      },
+      {
+        "outcomes": [
+          1,
+          -1
+        ],
+        "probability": 0.307484485697703,
+        "weighted_final_energies": [
+          0.0006114686561790521,
+          0.0006287113692520368
+        ]
+      },
+      {
+        "outcomes": [
+          1,
+          1
+        ],
+        "probability": 0.30748448569770304,
+        "weighted_final_energies": [
+          0.0006114686561790651,
+          0.0006287113692520488
+        ]
+      }
+    ],
+    "final_shifted_bob_energy_by_declared_bit": [
+      -2.8086929325484705e-05,
+      -3.732420192066035e-06
+    ],
+    "dual_minus_honest_energy_by_declared_bit": [
+      -4.336808689942018e-19,
+      6.505213034913027e-19
+    ],
+    "joint_measurement_residuals": {
+      "joint_projector_hermiticity_-1_-1": 0.0,
+      "joint_projector_idempotence_-1_-1": 3.3306690738754696e-16,
+      "joint_projector_hermiticity_-1_1": 0.0,
+      "joint_projector_idempotence_-1_1": 3.3306690738754696e-16,
+      "joint_projector_hermiticity_1_-1": 0.0,
+      "joint_projector_idempotence_1_-1": 3.3306690738754696e-16,
+      "joint_projector_hermiticity_1_1": 0.0,
+      "joint_projector_idempotence_1_1": 3.3306690738754696e-16,
+      "joint_projector_completeness": 1.1102230246251565e-16,
+      "total_probability_minus_one": 1.1102230246251565e-15
+    },
+    "marginal_probability_residuals": {
+      "declare_0_outcome_-1": -1.1102230246251565e-16,
+      "declare_0_outcome_1": -1.1102230246251565e-16,
+      "declare_1_outcome_-1": -1.1102230246251565e-16,
+      "declare_1_outcome_1": -1.1102230246251565e-16
+    },
+    "opening_energy_residuals": {
+      "declare_0_minus_honest": -4.336808689942018e-19,
+      "declare_1_minus_honest": 6.505213034913027e-19,
+      "declare_0_outcome_-1": 6.505213034913027e-19,
+      "declare_0_outcome_1": -1.0842021724855044e-18,
+      "declare_1_outcome_-1": 1.0842021724855044e-19,
+      "declare_1_outcome_1": 4.336808689942018e-19
+    }
+  }
+}

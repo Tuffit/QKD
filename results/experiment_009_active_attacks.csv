@@ -1,0 +1,121 @@
+candidate,copies,access,T,inside_certified_prefix,policy,P_guess,resource,claim,K_norm_bound
+profile_1,100000,I,0.072475,True,passive,0.5001232880324147,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_1,100000,I,0.072475,True,two_projective,0.5004875952717891,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_1,100000,I,0.072475,True,two_weak,0.5001763615355169,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_1,100000,I,0.072475,True,three_adaptive_projective,0.502262236009601,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_1,100000,I,0.072475,True,three_adaptive_weak,0.5004411433580201,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_1,100000,I,0.072475,True,coherent_memory,0.5001910053567981,one probe flag qubit,achievable lower bound on early success,
+profile_1,100000,I,0.072475,True,record_only,0.5000154169025115,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_1,100000,I,0.072475,True,early_fixed_local_pulse,0.5010487495872927,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_1,100000,I,0.072475,True,bounded_local_H_1_1,0.5001233612690671,"accessible even Hamiltonian, one preprogrammed switch",achievable lower bound on early success,0.043596404052372195
+profile_1,100000,I,0.072475,True,bounded_local_H_-1_-1,0.5001232154671776,"accessible even Hamiltonian, one preprogrammed switch",achievable lower bound on early success,0.043596404052372195
+profile_1,100000,I,0.072475,True,bounded_local_H_1_-1,0.5001233175721089,"accessible even Hamiltonian, one preprogrammed switch",achievable lower bound on early success,0.043596404052372195
+profile_1,100000,I,0.072475,True,bounded_local_H_-1_1,0.500123259289733,"accessible even Hamiltonian, one preprogrammed switch",achievable lower bound on early success,0.043596404052372195
+profile_1,100000,I,0.139152,True,passive,0.5008714230364255,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_1,100000,I,0.139152,True,two_projective,0.5018331894752486,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_1,100000,I,0.139152,True,two_weak,0.5009887457759289,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_1,100000,I,0.139152,True,three_adaptive_projective,0.5082822931629025,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_1,100000,I,0.139152,True,three_adaptive_weak,0.5017245693091359,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_1,100000,I,0.139152,True,coherent_memory,0.5010239438860978,one probe flag qubit,achievable lower bound on early success,
+profile_1,100000,I,0.139152,True,record_only,0.5001090817236316,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_1,100000,I,0.139152,True,early_fixed_local_pulse,0.5038666192629797,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_1,100000,I,0.139152,True,bounded_local_H_1_1,0.5008724072055875,"accessible even Hamiltonian, one preprogrammed switch",achievable lower bound on early success,0.043596404052372195
+profile_1,100000,I,0.139152,True,bounded_local_H_-1_-1,0.5008704287910217,"accessible even Hamiltonian, one preprogrammed switch",achievable lower bound on early success,0.043596404052372195
+profile_1,100000,I,0.139152,True,bounded_local_H_1_-1,0.5008718179832036,"accessible even Hamiltonian, one preprogrammed switch",achievable lower bound on early success,0.043596404052372195
+profile_1,100000,I,0.139152,True,bounded_local_H_-1_1,0.5008710272469483,"accessible even Hamiltonian, one preprogrammed switch",achievable lower bound on early success,0.043596404052372195
+profile_1,100000,I,0.14495,True,passive,0.5009847948058521,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_1,100000,I,0.14495,True,two_projective,0.501995032183952,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_1,100000,I,0.14495,True,two_weak,0.5011070091052858,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_1,100000,I,0.14495,True,three_adaptive_projective,0.5089797004261845,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_1,100000,I,0.14495,True,three_adaptive_weak,0.5018791504041589,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_1,100000,I,0.14495,True,coherent_memory,0.5011440589121284,one probe flag qubit,achievable lower bound on early success,
+profile_1,100000,I,0.14495,True,record_only,0.500123288032442,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_1,100000,I,0.14495,True,early_fixed_local_pulse,0.5041956088772426,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_1,100000,I,0.14495,True,bounded_local_H_1_1,0.5009859502913254,"accessible even Hamiltonian, one preprogrammed switch",achievable lower bound on early success,0.043596404052372195
+profile_1,100000,I,0.14495,True,bounded_local_H_-1_-1,0.5009836213514549,"accessible even Hamiltonian, one preprogrammed switch",achievable lower bound on early success,0.043596404052372195
+profile_1,100000,I,0.14495,True,bounded_local_H_1_-1,0.50098525816188,"accessible even Hamiltonian, one preprogrammed switch",achievable lower bound on early success,0.043596404052372195
+profile_1,100000,I,0.14495,True,bounded_local_H_-1_1,0.5009843275138427,"accessible even Hamiltonian, one preprogrammed switch",achievable lower bound on early success,0.043596404052372195
+profile_1,100000,I,0.278304,True,passive,0.506931796058943,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_1,100000,I,0.278304,True,two_projective,0.5081656626650931,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_1,100000,I,0.278304,True,two_weak,0.5071128024542401,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_1,100000,I,0.278304,True,three_adaptive_projective,0.532244070372498,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_1,100000,I,0.278304,True,three_adaptive_weak,0.508244534032943,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_1,100000,I,0.278304,True,coherent_memory,0.5071937486153931,one probe flag qubit,achievable lower bound on early success,
+profile_1,100000,I,0.278304,True,record_only,0.5008714230373572,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_1,100000,I,0.278304,True,early_fixed_local_pulse,0.515471550254199,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_1,100000,I,0.278304,True,bounded_local_H_1_1,0.5069473153136367,"accessible even Hamiltonian, one preprogrammed switch",achievable lower bound on early success,0.043596404052372195
+profile_1,100000,I,0.278304,True,bounded_local_H_-1_-1,0.5069158667802499,"accessible even Hamiltonian, one preprogrammed switch",achievable lower bound on early success,0.043596404052372195
+profile_1,100000,I,0.278304,True,bounded_local_H_1_-1,0.5069380464338291,"accessible even Hamiltonian, one preprogrammed switch",achievable lower bound on early success,0.043596404052372195
+profile_1,100000,I,0.278304,True,bounded_local_H_-1_1,0.5069254922201634,"accessible even Hamiltonian, one preprogrammed switch",achievable lower bound on early success,0.043596404052372195
+profile_1,100000,I,0.2899,False,passive,0.5078297485689061,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_1,100000,I,0.2899,False,two_projective,0.5089560133654782,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_1,100000,I,0.2899,False,two_weak,0.5080098487157413,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_1,100000,I,0.2899,False,three_adaptive_projective,0.5348831298764449,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_1,100000,I,0.2899,False,three_adaptive_weak,0.5091394489329835,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_1,100000,I,0.2899,False,coherent_memory,0.5080948242007609,one probe flag qubit,achievable lower bound on early success,
+profile_1,100000,I,0.2899,False,record_only,0.500984794806777,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_1,100000,I,0.2899,False,early_fixed_local_pulse,0.5167879100273365,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_1,100000,I,0.2899,False,bounded_local_H_1_1,0.5078479667120481,"accessible even Hamiltonian, one preprogrammed switch",achievable lower bound on early success,0.043596404052372195
+profile_1,100000,I,0.2899,False,bounded_local_H_-1_-1,0.5078109594719935,"accessible even Hamiltonian, one preprogrammed switch",achievable lower bound on early success,0.043596404052372195
+profile_1,100000,I,0.2899,False,bounded_local_H_1_-1,0.5078370687235494,"accessible even Hamiltonian, one preprogrammed switch",achievable lower bound on early success,0.043596404052372195
+profile_1,100000,I,0.2899,False,bounded_local_H_-1_1,0.507822302746237,"accessible even Hamiltonian, one preprogrammed switch",achievable lower bound on early success,0.043596404052372195
+profile_3,1000,I,0.1475375,True,passive,0.5004417567472841,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_3,1000,I,0.1475375,True,two_projective,0.5001185049266067,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_3,1000,I,0.1475375,True,two_weak,0.5004312430138997,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_3,1000,I,0.1475375,True,three_adaptive_projective,0.5000553940180648,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_3,1000,I,0.1475375,True,three_adaptive_weak,0.5004217553298258,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_3,1000,I,0.1475375,True,coherent_memory,0.5004811856299917,one probe flag qubit,achievable lower bound on early success,
+profile_3,1000,I,0.1475375,True,record_only,0.5001107033942619,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_3,1000,I,0.1475375,True,early_fixed_local_pulse,0.5003204561551945,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_3,1000,I,0.1475375,True,bounded_local_H_1_1,0.5004436154805765,"accessible even Hamiltonian, one preprogrammed switch",achievable lower bound on early success,0.043596404052372195
+profile_3,1000,I,0.1475375,True,bounded_local_H_-1_-1,0.5004398665491046,"accessible even Hamiltonian, one preprogrammed switch",achievable lower bound on early success,0.043596404052372195
+profile_3,1000,I,0.1475375,True,bounded_local_H_1_-1,0.5004424561918424,"accessible even Hamiltonian, one preprogrammed switch",achievable lower bound on early success,0.043596404052372195
+profile_3,1000,I,0.1475375,True,bounded_local_H_-1_1,0.5004410520528733,"accessible even Hamiltonian, one preprogrammed switch",achievable lower bound on early success,0.043596404052372195
+profile_3,1000,I,0.28327199999999997,True,passive,0.5016145880549028,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_3,1000,I,0.28327199999999997,True,two_projective,0.5004621685149067,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_3,1000,I,0.28327199999999997,True,two_weak,0.5015762302902017,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_3,1000,I,0.28327199999999997,True,three_adaptive_projective,0.5002247954082404,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_3,1000,I,0.28327199999999997,True,three_adaptive_weak,0.5015416153584514,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_3,1000,I,0.28327199999999997,True,coherent_memory,0.5017671960739631,one probe flag qubit,achievable lower bound on early success,
+profile_3,1000,I,0.28327199999999997,True,record_only,0.5004072247589376,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_3,1000,I,0.28327199999999997,True,early_fixed_local_pulse,0.5011757278377459,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_3,1000,I,0.28327199999999997,True,bounded_local_H_1_1,0.5016276515258316,"accessible even Hamiltonian, one preprogrammed switch",achievable lower bound on early success,0.043596404052372195
+profile_3,1000,I,0.28327199999999997,True,bounded_local_H_-1_-1,0.5016011003097345,"accessible even Hamiltonian, one preprogrammed switch",achievable lower bound on early success,0.043596404052372195
+profile_3,1000,I,0.28327199999999997,True,bounded_local_H_1_-1,0.5016195087179217,"accessible even Hamiltonian, one preprogrammed switch",achievable lower bound on early success,0.043596404052372195
+profile_3,1000,I,0.28327199999999997,True,bounded_local_H_-1_1,0.5016095963955275,"accessible even Hamiltonian, one preprogrammed switch",achievable lower bound on early success,0.043596404052372195
+profile_3,1000,I,0.295075,True,passive,0.5017501845738268,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_3,1000,I,0.295075,True,two_projective,0.5005038278136956,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_3,1000,I,0.295075,True,two_weak,0.5017086142574885,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_3,1000,I,0.295075,True,three_adaptive_projective,0.5002458452716232,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_3,1000,I,0.295075,True,three_adaptive_weak,0.5016711001641507,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_3,1000,I,0.295075,True,coherent_memory,0.5019166858951074,one probe flag qubit,achievable lower bound on early success,
+profile_3,1000,I,0.295075,True,record_only,0.5004417567472934,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_3,1000,I,0.295075,True,early_fixed_local_pulse,0.5012750380404422,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_3,1000,I,0.295075,True,bounded_local_H_1_1,0.5017649412642912,"accessible even Hamiltonian, one preprogrammed switch",achievable lower bound on early success,0.043596404052372195
+profile_3,1000,I,0.295075,True,bounded_local_H_-1_-1,0.5017349288077497,"accessible even Hamiltonian, one preprogrammed switch",achievable lower bound on early success,0.043596404052372195
+profile_3,1000,I,0.295075,True,bounded_local_H_1_-1,0.5017557429390351,"accessible even Hamiltonian, one preprogrammed switch",achievable lower bound on early success,0.043596404052372195
+profile_3,1000,I,0.295075,True,bounded_local_H_-1_1,0.5017445426667291,"accessible even Hamiltonian, one preprogrammed switch",achievable lower bound on early success,0.043596404052372195
+profile_3,1000,I,0.5665439999999999,True,passive,0.506232716646488,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_3,1000,I,0.5665439999999999,True,two_projective,0.502047750160697,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_3,1000,I,0.5665439999999999,True,two_weak,0.5060857816154639,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_3,1000,I,0.5665439999999999,True,three_adaptive_projective,0.5013979877883231,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_3,1000,I,0.5665439999999999,True,three_adaptive_weak,0.5059531688873005,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_3,1000,I,0.5665439999999999,True,coherent_memory,0.5069988662580767,one probe flag qubit,achievable lower bound on early success,
+profile_3,1000,I,0.5665439999999999,True,record_only,0.5016145880549105,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_3,1000,I,0.5665439999999999,True,early_fixed_local_pulse,0.5046114055649499,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_3,1000,I,0.5665439999999999,True,bounded_local_H_1_1,0.5063358691141319,"accessible even Hamiltonian, one preprogrammed switch",achievable lower bound on early success,0.043596404052372195
+profile_3,1000,I,0.5665439999999999,True,bounded_local_H_-1_-1,0.5061229908595533,"accessible even Hamiltonian, one preprogrammed switch",achievable lower bound on early success,0.043596404052372195
+profile_3,1000,I,0.5665439999999999,True,bounded_local_H_1_-1,0.5062713804068651,"accessible even Hamiltonian, one preprogrammed switch",achievable lower bound on early success,0.043596404052372195
+profile_3,1000,I,0.5665439999999999,True,bounded_local_H_-1_1,0.5061929395445564,"accessible even Hamiltonian, one preprogrammed switch",achievable lower bound on early success,0.043596404052372195
+profile_3,1000,I,0.59015,False,passive,0.5067355251669327,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_3,1000,I,0.59015,False,two_projective,0.5022390570464543,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_3,1000,I,0.59015,False,two_weak,0.5065768797080514,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_3,1000,I,0.59015,False,three_adaptive_projective,0.5015787083256632,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_3,1000,I,0.59015,False,three_adaptive_weak,0.5064336954173252,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_3,1000,I,0.59015,False,coherent_memory,0.5075952474769626,one probe flag qubit,achievable lower bound on early success,
+profile_3,1000,I,0.59015,False,record_only,0.5017501845738436,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_3,1000,I,0.59015,False,early_fixed_local_pulse,0.5049925141151675,classical histories or a fixed pulse,achievable lower bound on early success,
+profile_3,1000,I,0.59015,False,bounded_local_H_1_1,0.5068520012954818,"accessible even Hamiltonian, one preprogrammed switch",achievable lower bound on early success,0.043596404052372195
+profile_3,1000,I,0.59015,False,bounded_local_H_-1_-1,0.5066113380668997,"accessible even Hamiltonian, one preprogrammed switch",achievable lower bound on early success,0.043596404052372195
+profile_3,1000,I,0.59015,False,bounded_local_H_1_-1,0.5067791463681288,"accessible even Hamiltonian, one preprogrammed switch",achievable lower bound on early success,0.043596404052372195
+profile_3,1000,I,0.59015,False,bounded_local_H_-1_1,0.5066905961349699,"accessible even Hamiltonian, one preprogrammed switch",achievable lower bound on early success,0.043596404052372195

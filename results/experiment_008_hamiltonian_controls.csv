@@ -1,0 +1,677 @@
+config,encoding,access,model,scale,laboratory_Jt,effective_Jt,P_guess,assumption,copies
+B,I_nonselective,I,decoupled_after_preparation,1.0,0.0,0.0,0.5000000000000001,Only the post-preparation interaction is removed,
+B,I_nonselective,II,decoupled_after_preparation,1.0,0.0,0.0,0.5000000000000002,Only the post-preparation interaction is removed,
+B,I_nonselective,III,decoupled_after_preparation,1.0,0.0,0.0,0.5000000000000002,Only the post-preparation interaction is removed,
+B,I_nonselective,I,decoupled_after_preparation,1.0,0.01,0.01,0.5000000000000001,Only the post-preparation interaction is removed,
+B,I_nonselective,II,decoupled_after_preparation,1.0,0.01,0.01,0.5000000000000002,Only the post-preparation interaction is removed,
+B,I_nonselective,III,decoupled_after_preparation,1.0,0.01,0.01,0.5007609272027553,Only the post-preparation interaction is removed,
+B,I_nonselective,I,decoupled_after_preparation,1.0,0.1,0.1,0.5000000000000001,Only the post-preparation interaction is removed,
+B,I_nonselective,II,decoupled_after_preparation,1.0,0.1,0.1,0.5000000000000002,Only the post-preparation interaction is removed,
+B,I_nonselective,III,decoupled_after_preparation,1.0,0.1,0.1,0.5075989982578709,Only the post-preparation interaction is removed,
+B,I_nonselective,I,decoupled_after_preparation,1.0,1.0,1.0,0.5,Only the post-preparation interaction is removed,
+B,I_nonselective,II,decoupled_after_preparation,1.0,1.0,1.0,0.5000000000000002,Only the post-preparation interaction is removed,
+B,I_nonselective,III,decoupled_after_preparation,1.0,1.0,1.0,0.5683219573916928,Only the post-preparation interaction is removed,
+B,I_nonselective,I,decoupled_after_preparation,1.0,10.0,10.0,0.5000000000000001,Only the post-preparation interaction is removed,
+B,I_nonselective,II,decoupled_after_preparation,1.0,10.0,10.0,0.5000000000000003,Only the post-preparation interaction is removed,
+B,I_nonselective,III,decoupled_after_preparation,1.0,10.0,10.0,0.6532516154005024,Only the post-preparation interaction is removed,
+B,I_nonselective,I,decoupled_after_preparation,1.0,30.0,30.0,0.5000000000000038,Only the post-preparation interaction is removed,
+B,I_nonselective,II,decoupled_after_preparation,1.0,30.0,30.0,0.5000000000000183,Only the post-preparation interaction is removed,
+B,I_nonselective,III,decoupled_after_preparation,1.0,30.0,30.0,0.6466158496345131,Only the post-preparation interaction is removed,
+B,I_nonselective,I,decoupled_after_preparation,1.0,100.0,100.0,0.5000000000000233,Only the post-preparation interaction is removed,
+B,I_nonselective,II,decoupled_after_preparation,1.0,100.0,100.0,0.5000000000000477,Only the post-preparation interaction is removed,
+B,I_nonselective,III,decoupled_after_preparation,1.0,100.0,100.0,0.6345645720402521,Only the post-preparation interaction is removed,
+B,I_nonselective,I,A_trusted,1.0,0.01,0.01,0.5000001545871525,Prepared system evolves with the published fixed Hamiltonian,
+B,I_nonselective,II,A_trusted,1.0,0.01,0.01,0.500131589536154,Prepared system evolves with the published fixed Hamiltonian,
+B,I_nonselective,III,A_trusted,1.0,0.01,0.01,0.5007609272991759,Prepared system evolves with the published fixed Hamiltonian,
+B,I_nonselective,I,C_full_H_control,2.0,0.005,0.01,0.5000001545871525,Physical encoded system available for uniform H rescaling,
+B,I_nonselective,II,C_full_H_control,2.0,0.005,0.01,0.500131589536154,Physical encoded system available for uniform H rescaling,
+B,I_nonselective,III,C_full_H_control,2.0,0.005,0.01,0.5007609272991759,Physical encoded system available for uniform H rescaling,
+B,I_nonselective,I,C_full_H_control,10.0,0.001,0.01,0.5000001545871525,Physical encoded system available for uniform H rescaling,
+B,I_nonselective,II,C_full_H_control,10.0,0.001,0.01,0.500131589536154,Physical encoded system available for uniform H rescaling,
+B,I_nonselective,III,C_full_H_control,10.0,0.001,0.01,0.5007609272991759,Physical encoded system available for uniform H rescaling,
+B,I_nonselective,I,A_trusted,1.0,0.1,0.1,0.5000154411846786,Prepared system evolves with the published fixed Hamiltonian,
+B,I_nonselective,II,A_trusted,1.0,0.1,0.1,0.5013156452041454,Prepared system evolves with the published fixed Hamiltonian,
+B,I_nonselective,III,A_trusted,1.0,0.1,0.1,0.5075990933531707,Prepared system evolves with the published fixed Hamiltonian,
+B,I_nonselective,I,C_full_H_control,2.0,0.05,0.1,0.5000154411846786,Physical encoded system available for uniform H rescaling,
+B,I_nonselective,II,C_full_H_control,2.0,0.05,0.1,0.5013156452041454,Physical encoded system available for uniform H rescaling,
+B,I_nonselective,III,C_full_H_control,2.0,0.05,0.1,0.5075990933531707,Physical encoded system available for uniform H rescaling,
+B,I_nonselective,I,C_full_H_control,10.0,0.01,0.1,0.5000154411846786,Physical encoded system available for uniform H rescaling,
+B,I_nonselective,II,C_full_H_control,10.0,0.01,0.1,0.5013156452041454,Physical encoded system available for uniform H rescaling,
+B,I_nonselective,III,C_full_H_control,10.0,0.01,0.1,0.5075990933531707,Physical encoded system available for uniform H rescaling,
+B,I_nonselective,I,A_trusted,1.0,1.0,1.0,0.5013795100595886,Prepared system evolves with the published fixed Hamiltonian,
+B,I_nonselective,II,A_trusted,1.0,1.0,1.0,0.5126055898480766,Prepared system evolves with the published fixed Hamiltonian,
+B,I_nonselective,III,A_trusted,1.0,1.0,1.0,0.568648990043415,Prepared system evolves with the published fixed Hamiltonian,
+B,I_nonselective,I,C_full_H_control,2.0,0.5,1.0,0.5013795100595886,Physical encoded system available for uniform H rescaling,
+B,I_nonselective,II,C_full_H_control,2.0,0.5,1.0,0.5126055898480766,Physical encoded system available for uniform H rescaling,
+B,I_nonselective,III,C_full_H_control,2.0,0.5,1.0,0.568648990043415,Physical encoded system available for uniform H rescaling,
+B,I_nonselective,I,C_full_H_control,10.0,0.1,1.0,0.5013795100595886,Physical encoded system available for uniform H rescaling,
+B,I_nonselective,II,C_full_H_control,10.0,0.1,1.0,0.5126055898480766,Physical encoded system available for uniform H rescaling,
+B,I_nonselective,III,C_full_H_control,10.0,0.1,1.0,0.5686489900434151,Physical encoded system available for uniform H rescaling,
+B,I_nonselective,I,A_trusted,1.0,3.0,3.0,0.5076235489577196,Prepared system evolves with the published fixed Hamiltonian,
+B,I_nonselective,II,A_trusted,1.0,3.0,3.0,0.5372744528736025,Prepared system evolves with the published fixed Hamiltonian,
+B,I_nonselective,III,A_trusted,1.0,3.0,3.0,0.6443333412432337,Prepared system evolves with the published fixed Hamiltonian,
+B,I_nonselective,I,C_full_H_control,2.0,1.5,3.0,0.5076235489577196,Physical encoded system available for uniform H rescaling,
+B,I_nonselective,II,C_full_H_control,2.0,1.5,3.0,0.5372744528736025,Physical encoded system available for uniform H rescaling,
+B,I_nonselective,III,C_full_H_control,2.0,1.5,3.0,0.6443333412432337,Physical encoded system available for uniform H rescaling,
+B,I_nonselective,I,C_full_H_control,10.0,0.3,3.0,0.5076235489577197,Physical encoded system available for uniform H rescaling,
+B,I_nonselective,II,C_full_H_control,10.0,0.3,3.0,0.5372744528736025,Physical encoded system available for uniform H rescaling,
+B,I_nonselective,III,C_full_H_control,10.0,0.3,3.0,0.6443333412432337,Physical encoded system available for uniform H rescaling,
+B,II_unitary,I,decoupled_after_preparation,1.0,0.0,0.0,0.5000000000000001,Only the post-preparation interaction is removed,
+B,II_unitary,II,decoupled_after_preparation,1.0,0.0,0.0,0.5000000000000003,Only the post-preparation interaction is removed,
+B,II_unitary,III,decoupled_after_preparation,1.0,0.0,0.0,0.5000000000000002,Only the post-preparation interaction is removed,
+B,II_unitary,I,decoupled_after_preparation,1.0,0.01,0.01,0.5000000000000001,Only the post-preparation interaction is removed,
+B,II_unitary,II,decoupled_after_preparation,1.0,0.01,0.01,0.5000000000000003,Only the post-preparation interaction is removed,
+B,II_unitary,III,decoupled_after_preparation,1.0,0.01,0.01,0.5015218544055106,Only the post-preparation interaction is removed,
+B,II_unitary,I,decoupled_after_preparation,1.0,0.1,0.1,0.5000000000000001,Only the post-preparation interaction is removed,
+B,II_unitary,II,decoupled_after_preparation,1.0,0.1,0.1,0.5000000000000003,Only the post-preparation interaction is removed,
+B,II_unitary,III,decoupled_after_preparation,1.0,0.1,0.1,0.5151979965157418,Only the post-preparation interaction is removed,
+B,II_unitary,I,decoupled_after_preparation,1.0,1.0,1.0,0.5000000000000002,Only the post-preparation interaction is removed,
+B,II_unitary,II,decoupled_after_preparation,1.0,1.0,1.0,0.5000000000000003,Only the post-preparation interaction is removed,
+B,II_unitary,III,decoupled_after_preparation,1.0,1.0,1.0,0.6366439147833856,Only the post-preparation interaction is removed,
+B,II_unitary,I,decoupled_after_preparation,1.0,10.0,10.0,0.5000000000000001,Only the post-preparation interaction is removed,
+B,II_unitary,II,decoupled_after_preparation,1.0,10.0,10.0,0.5000000000000004,Only the post-preparation interaction is removed,
+B,II_unitary,III,decoupled_after_preparation,1.0,10.0,10.0,0.8065032308010047,Only the post-preparation interaction is removed,
+B,II_unitary,I,decoupled_after_preparation,1.0,30.0,30.0,0.5000000000000002,Only the post-preparation interaction is removed,
+B,II_unitary,II,decoupled_after_preparation,1.0,30.0,30.0,0.5000000000000007,Only the post-preparation interaction is removed,
+B,II_unitary,III,decoupled_after_preparation,1.0,30.0,30.0,0.7932316992690263,Only the post-preparation interaction is removed,
+B,II_unitary,I,decoupled_after_preparation,1.0,100.0,100.0,0.5000000000000497,Only the post-preparation interaction is removed,
+B,II_unitary,II,decoupled_after_preparation,1.0,100.0,100.0,0.5000000000001018,Only the post-preparation interaction is removed,
+B,II_unitary,III,decoupled_after_preparation,1.0,100.0,100.0,0.7691291440804903,Only the post-preparation interaction is removed,
+B,II_unitary,I,A_trusted,1.0,0.01,0.01,0.5000003091743052,Prepared system evolves with the published fixed Hamiltonian,
+B,II_unitary,II,A_trusted,1.0,0.01,0.01,0.5002631790723081,Prepared system evolves with the published fixed Hamiltonian,
+B,II_unitary,III,A_trusted,1.0,0.01,0.01,0.5015218545983519,Prepared system evolves with the published fixed Hamiltonian,
+B,II_unitary,I,C_full_H_control,2.0,0.005,0.01,0.5000003091743052,Physical encoded system available for uniform H rescaling,
+B,II_unitary,II,C_full_H_control,2.0,0.005,0.01,0.5002631790723081,Physical encoded system available for uniform H rescaling,
+B,II_unitary,III,C_full_H_control,2.0,0.005,0.01,0.5015218545983519,Physical encoded system available for uniform H rescaling,
+B,II_unitary,I,C_full_H_control,10.0,0.001,0.01,0.5000003091743052,Physical encoded system available for uniform H rescaling,
+B,II_unitary,II,C_full_H_control,10.0,0.001,0.01,0.5002631790723081,Physical encoded system available for uniform H rescaling,
+B,II_unitary,III,C_full_H_control,10.0,0.001,0.01,0.5015218545983519,Physical encoded system available for uniform H rescaling,
+B,II_unitary,I,A_trusted,1.0,0.1,0.1,0.5000308823693572,Prepared system evolves with the published fixed Hamiltonian,
+B,II_unitary,II,A_trusted,1.0,0.1,0.1,0.5026312904082908,Prepared system evolves with the published fixed Hamiltonian,
+B,II_unitary,III,A_trusted,1.0,0.1,0.1,0.5151981867063413,Prepared system evolves with the published fixed Hamiltonian,
+B,II_unitary,I,C_full_H_control,2.0,0.05,0.1,0.5000308823693572,Physical encoded system available for uniform H rescaling,
+B,II_unitary,II,C_full_H_control,2.0,0.05,0.1,0.5026312904082908,Physical encoded system available for uniform H rescaling,
+B,II_unitary,III,C_full_H_control,2.0,0.05,0.1,0.5151981867063413,Physical encoded system available for uniform H rescaling,
+B,II_unitary,I,C_full_H_control,10.0,0.01,0.1,0.5000308823693572,Physical encoded system available for uniform H rescaling,
+B,II_unitary,II,C_full_H_control,10.0,0.01,0.1,0.5026312904082908,Physical encoded system available for uniform H rescaling,
+B,II_unitary,III,C_full_H_control,10.0,0.01,0.1,0.5151981867063413,Physical encoded system available for uniform H rescaling,
+B,II_unitary,I,A_trusted,1.0,1.0,1.0,0.5027590201191772,Prepared system evolves with the published fixed Hamiltonian,
+B,II_unitary,II,A_trusted,1.0,1.0,1.0,0.5252111796961532,Prepared system evolves with the published fixed Hamiltonian,
+B,II_unitary,III,A_trusted,1.0,1.0,1.0,0.6372979800868301,Prepared system evolves with the published fixed Hamiltonian,
+B,II_unitary,I,C_full_H_control,2.0,0.5,1.0,0.5027590201191772,Physical encoded system available for uniform H rescaling,
+B,II_unitary,II,C_full_H_control,2.0,0.5,1.0,0.5252111796961532,Physical encoded system available for uniform H rescaling,
+B,II_unitary,III,C_full_H_control,2.0,0.5,1.0,0.6372979800868301,Physical encoded system available for uniform H rescaling,
+B,II_unitary,I,C_full_H_control,10.0,0.1,1.0,0.5027590201191772,Physical encoded system available for uniform H rescaling,
+B,II_unitary,II,C_full_H_control,10.0,0.1,1.0,0.5252111796961532,Physical encoded system available for uniform H rescaling,
+B,II_unitary,III,C_full_H_control,10.0,0.1,1.0,0.6372979800868301,Physical encoded system available for uniform H rescaling,
+B,II_unitary,I,A_trusted,1.0,3.0,3.0,0.5152470979154392,Prepared system evolves with the published fixed Hamiltonian,
+B,II_unitary,II,A_trusted,1.0,3.0,3.0,0.5745489057472051,Prepared system evolves with the published fixed Hamiltonian,
+B,II_unitary,III,A_trusted,1.0,3.0,3.0,0.7886666824864677,Prepared system evolves with the published fixed Hamiltonian,
+B,II_unitary,I,C_full_H_control,2.0,1.5,3.0,0.5152470979154392,Physical encoded system available for uniform H rescaling,
+B,II_unitary,II,C_full_H_control,2.0,1.5,3.0,0.5745489057472051,Physical encoded system available for uniform H rescaling,
+B,II_unitary,III,C_full_H_control,2.0,1.5,3.0,0.7886666824864677,Physical encoded system available for uniform H rescaling,
+B,II_unitary,I,C_full_H_control,10.0,0.3,3.0,0.5152470979154392,Physical encoded system available for uniform H rescaling,
+B,II_unitary,II,C_full_H_control,10.0,0.3,3.0,0.5745489057472051,Physical encoded system available for uniform H rescaling,
+B,II_unitary,III,C_full_H_control,10.0,0.3,3.0,0.7886666824864677,Physical encoded system available for uniform H rescaling,
+B,III_opposite_A0,I,decoupled_after_preparation,1.0,0.0,0.0,0.5000000000000001,Only the post-preparation interaction is removed,
+B,III_opposite_A0,II,decoupled_after_preparation,1.0,0.0,0.0,0.5000000000000002,Only the post-preparation interaction is removed,
+B,III_opposite_A0,III,decoupled_after_preparation,1.0,0.0,0.0,0.5000000000000002,Only the post-preparation interaction is removed,
+B,III_opposite_A0,I,decoupled_after_preparation,1.0,0.01,0.01,0.5,Only the post-preparation interaction is removed,
+B,III_opposite_A0,II,decoupled_after_preparation,1.0,0.01,0.01,0.5000000000000002,Only the post-preparation interaction is removed,
+B,III_opposite_A0,III,decoupled_after_preparation,1.0,0.01,0.01,0.5015215164412207,Only the post-preparation interaction is removed,
+B,III_opposite_A0,I,decoupled_after_preparation,1.0,0.1,0.1,0.5000000000000001,Only the post-preparation interaction is removed,
+B,III_opposite_A0,II,decoupled_after_preparation,1.0,0.1,0.1,0.5000000000000002,Only the post-preparation interaction is removed,
+B,III_opposite_A0,III,decoupled_after_preparation,1.0,0.1,0.1,0.5152435612996321,Only the post-preparation interaction is removed,
+B,III_opposite_A0,I,decoupled_after_preparation,1.0,1.0,1.0,0.5000000000000001,Only the post-preparation interaction is removed,
+B,III_opposite_A0,II,decoupled_after_preparation,1.0,1.0,1.0,0.5000000000000002,Only the post-preparation interaction is removed,
+B,III_opposite_A0,III,decoupled_after_preparation,1.0,1.0,1.0,0.6638481034120471,Only the post-preparation interaction is removed,
+B,III_opposite_A0,I,decoupled_after_preparation,1.0,10.0,10.0,0.5000000000000001,Only the post-preparation interaction is removed,
+B,III_opposite_A0,II,decoupled_after_preparation,1.0,10.0,10.0,0.5000000000000006,Only the post-preparation interaction is removed,
+B,III_opposite_A0,III,decoupled_after_preparation,1.0,10.0,10.0,0.717091674757716,Only the post-preparation interaction is removed,
+B,III_opposite_A0,I,decoupled_after_preparation,1.0,30.0,30.0,0.5000000000000003,Only the post-preparation interaction is removed,
+B,III_opposite_A0,II,decoupled_after_preparation,1.0,30.0,30.0,0.5000000000000011,Only the post-preparation interaction is removed,
+B,III_opposite_A0,III,decoupled_after_preparation,1.0,30.0,30.0,0.7294075357621809,Only the post-preparation interaction is removed,
+B,III_opposite_A0,I,decoupled_after_preparation,1.0,100.0,100.0,0.5000000000000405,Only the post-preparation interaction is removed,
+B,III_opposite_A0,II,decoupled_after_preparation,1.0,100.0,100.0,0.5000000000001519,Only the post-preparation interaction is removed,
+B,III_opposite_A0,III,decoupled_after_preparation,1.0,100.0,100.0,0.7536637113085611,Only the post-preparation interaction is removed,
+B,III_opposite_A0,I,A_trusted,1.0,0.01,0.01,0.5000003562212908,Prepared system evolves with the published fixed Hamiltonian,
+B,III_opposite_A0,II,A_trusted,1.0,0.01,0.01,0.5003401282759753,Prepared system evolves with the published fixed Hamiltonian,
+B,III_opposite_A0,III,A_trusted,1.0,0.01,0.01,0.5015215175241503,Prepared system evolves with the published fixed Hamiltonian,
+B,III_opposite_A0,I,C_full_H_control,2.0,0.005,0.01,0.5000003562212908,Physical encoded system available for uniform H rescaling,
+B,III_opposite_A0,II,C_full_H_control,2.0,0.005,0.01,0.5003401282759753,Physical encoded system available for uniform H rescaling,
+B,III_opposite_A0,III,C_full_H_control,2.0,0.005,0.01,0.5015215175241503,Physical encoded system available for uniform H rescaling,
+B,III_opposite_A0,I,C_full_H_control,10.0,0.001,0.01,0.5000003562212908,Physical encoded system available for uniform H rescaling,
+B,III_opposite_A0,II,C_full_H_control,10.0,0.001,0.01,0.5003401282759753,Physical encoded system available for uniform H rescaling,
+B,III_opposite_A0,III,C_full_H_control,10.0,0.001,0.01,0.5015215175241503,Physical encoded system available for uniform H rescaling,
+B,III_opposite_A0,I,A_trusted,1.0,0.1,0.1,0.5000355478515969,Prepared system evolves with the published fixed Hamiltonian,
+B,III_opposite_A0,II,A_trusted,1.0,0.1,0.1,0.5034214509698067,Prepared system evolves with the published fixed Hamiltonian,
+B,III_opposite_A0,III,A_trusted,1.0,0.1,0.1,0.5152446077024312,Prepared system evolves with the published fixed Hamiltonian,
+B,III_opposite_A0,I,C_full_H_control,2.0,0.05,0.1,0.5000355478515969,Physical encoded system available for uniform H rescaling,
+B,III_opposite_A0,II,C_full_H_control,2.0,0.05,0.1,0.5034214509698067,Physical encoded system available for uniform H rescaling,
+B,III_opposite_A0,III,C_full_H_control,2.0,0.05,0.1,0.5152446077024312,Physical encoded system available for uniform H rescaling,
+B,III_opposite_A0,I,C_full_H_control,10.0,0.01,0.1,0.5000355478515969,Physical encoded system available for uniform H rescaling,
+B,III_opposite_A0,II,C_full_H_control,10.0,0.01,0.1,0.5034214509698067,Physical encoded system available for uniform H rescaling,
+B,III_opposite_A0,III,C_full_H_control,10.0,0.01,0.1,0.5152446077024312,Physical encoded system available for uniform H rescaling,
+B,III_opposite_A0,I,A_trusted,1.0,1.0,1.0,0.5029755020156073,Prepared system evolves with the published fixed Hamiltonian,
+B,III_opposite_A0,II,A_trusted,1.0,1.0,1.0,0.5443555729734384,Prepared system evolves with the published fixed Hamiltonian,
+B,III_opposite_A0,III,A_trusted,1.0,1.0,1.0,0.6627143557093412,Prepared system evolves with the published fixed Hamiltonian,
+B,III_opposite_A0,I,C_full_H_control,2.0,0.5,1.0,0.5029755020156073,Physical encoded system available for uniform H rescaling,
+B,III_opposite_A0,II,C_full_H_control,2.0,0.5,1.0,0.5443555729734384,Physical encoded system available for uniform H rescaling,
+B,III_opposite_A0,III,C_full_H_control,2.0,0.5,1.0,0.6627143557093412,Physical encoded system available for uniform H rescaling,
+B,III_opposite_A0,I,C_full_H_control,10.0,0.1,1.0,0.5029755020156073,Physical encoded system available for uniform H rescaling,
+B,III_opposite_A0,II,C_full_H_control,10.0,0.1,1.0,0.5443555729734384,Physical encoded system available for uniform H rescaling,
+B,III_opposite_A0,III,C_full_H_control,10.0,0.1,1.0,0.6627143557093413,Physical encoded system available for uniform H rescaling,
+B,III_opposite_A0,I,A_trusted,1.0,3.0,3.0,0.5210190345548711,Prepared system evolves with the published fixed Hamiltonian,
+B,III_opposite_A0,II,A_trusted,1.0,3.0,3.0,0.6083154935038679,Prepared system evolves with the published fixed Hamiltonian,
+B,III_opposite_A0,III,A_trusted,1.0,3.0,3.0,0.7337158016855833,Prepared system evolves with the published fixed Hamiltonian,
+B,III_opposite_A0,I,C_full_H_control,2.0,1.5,3.0,0.5210190345548711,Physical encoded system available for uniform H rescaling,
+B,III_opposite_A0,II,C_full_H_control,2.0,1.5,3.0,0.6083154935038679,Physical encoded system available for uniform H rescaling,
+B,III_opposite_A0,III,C_full_H_control,2.0,1.5,3.0,0.7337158016855833,Physical encoded system available for uniform H rescaling,
+B,III_opposite_A0,I,C_full_H_control,10.0,0.3,3.0,0.5210190345548711,Physical encoded system available for uniform H rescaling,
+B,III_opposite_A0,II,C_full_H_control,10.0,0.3,3.0,0.6083154935038679,Physical encoded system available for uniform H rescaling,
+B,III_opposite_A0,III,C_full_H_control,10.0,0.3,3.0,0.7337158016855833,Physical encoded system available for uniform H rescaling,
+B,IV_public_outcome,I,decoupled_after_preparation,1.0,0.0,0.0,0.5788179212392195,Only the post-preparation interaction is removed,
+B,IV_public_outcome,II,decoupled_after_preparation,1.0,0.0,0.0,0.62281302887054,Only the post-preparation interaction is removed,
+B,IV_public_outcome,III,decoupled_after_preparation,1.0,0.0,0.0,0.7109879460845365,Only the post-preparation interaction is removed,
+B,IV_public_outcome,I,decoupled_after_preparation,1.0,0.01,0.01,0.5788179212392195,Only the post-preparation interaction is removed,
+B,IV_public_outcome,II,decoupled_after_preparation,1.0,0.01,0.01,0.62281302887054,Only the post-preparation interaction is removed,
+B,IV_public_outcome,III,decoupled_after_preparation,1.0,0.01,0.01,0.710809452454376,Only the post-preparation interaction is removed,
+B,IV_public_outcome,I,decoupled_after_preparation,1.0,0.1,0.1,0.5788179212392195,Only the post-preparation interaction is removed,
+B,IV_public_outcome,II,decoupled_after_preparation,1.0,0.1,0.1,0.62281302887054,Only the post-preparation interaction is removed,
+B,IV_public_outcome,III,decoupled_after_preparation,1.0,0.1,0.1,0.7088943098618398,Only the post-preparation interaction is removed,
+B,IV_public_outcome,I,decoupled_after_preparation,1.0,1.0,1.0,0.5788179212392195,Only the post-preparation interaction is removed,
+B,IV_public_outcome,II,decoupled_after_preparation,1.0,1.0,1.0,0.62281302887054,Only the post-preparation interaction is removed,
+B,IV_public_outcome,III,decoupled_after_preparation,1.0,1.0,1.0,0.6813150089046307,Only the post-preparation interaction is removed,
+B,IV_public_outcome,I,decoupled_after_preparation,1.0,10.0,10.0,0.5788179212392196,Only the post-preparation interaction is removed,
+B,IV_public_outcome,II,decoupled_after_preparation,1.0,10.0,10.0,0.6228130288705401,Only the post-preparation interaction is removed,
+B,IV_public_outcome,III,decoupled_after_preparation,1.0,10.0,10.0,0.7606004506496591,Only the post-preparation interaction is removed,
+B,IV_public_outcome,I,decoupled_after_preparation,1.0,30.0,30.0,0.5788179212392194,Only the post-preparation interaction is removed,
+B,IV_public_outcome,II,decoupled_after_preparation,1.0,30.0,30.0,0.62281302887054,Only the post-preparation interaction is removed,
+B,IV_public_outcome,III,decoupled_after_preparation,1.0,30.0,30.0,0.7311785367652925,Only the post-preparation interaction is removed,
+B,IV_public_outcome,I,decoupled_after_preparation,1.0,100.0,100.0,0.5788179212393373,Only the post-preparation interaction is removed,
+B,IV_public_outcome,II,decoupled_after_preparation,1.0,100.0,100.0,0.6228130288706556,Only the post-preparation interaction is removed,
+B,IV_public_outcome,III,decoupled_after_preparation,1.0,100.0,100.0,0.7416475620474037,Only the post-preparation interaction is removed,
+B,IV_public_outcome,I,A_trusted,1.0,0.01,0.01,0.5788179212392195,Prepared system evolves with the published fixed Hamiltonian,
+B,IV_public_outcome,II,A_trusted,1.0,0.01,0.01,0.6228231788614914,Prepared system evolves with the published fixed Hamiltonian,
+B,IV_public_outcome,III,A_trusted,1.0,0.01,0.01,0.7108092171038936,Prepared system evolves with the published fixed Hamiltonian,
+B,IV_public_outcome,I,C_full_H_control,2.0,0.005,0.01,0.5788179212392195,Physical encoded system available for uniform H rescaling,
+B,IV_public_outcome,II,C_full_H_control,2.0,0.005,0.01,0.6228231788614914,Physical encoded system available for uniform H rescaling,
+B,IV_public_outcome,III,C_full_H_control,2.0,0.005,0.01,0.7108092171038936,Physical encoded system available for uniform H rescaling,
+B,IV_public_outcome,I,C_full_H_control,10.0,0.001,0.01,0.5788179212392195,Physical encoded system available for uniform H rescaling,
+B,IV_public_outcome,II,C_full_H_control,10.0,0.001,0.01,0.6228231788614914,Physical encoded system available for uniform H rescaling,
+B,IV_public_outcome,III,C_full_H_control,10.0,0.001,0.01,0.7108092171038936,Physical encoded system available for uniform H rescaling,
+B,IV_public_outcome,I,A_trusted,1.0,0.1,0.1,0.5788179212392195,Prepared system evolves with the published fixed Hamiltonian,
+B,IV_public_outcome,II,A_trusted,1.0,0.1,0.1,0.6229160323723444,Prepared system evolves with the published fixed Hamiltonian,
+B,IV_public_outcome,III,A_trusted,1.0,0.1,0.1,0.7088710819501491,Prepared system evolves with the published fixed Hamiltonian,
+B,IV_public_outcome,I,C_full_H_control,2.0,0.05,0.1,0.5788179212392195,Physical encoded system available for uniform H rescaling,
+B,IV_public_outcome,II,C_full_H_control,2.0,0.05,0.1,0.6229160323723444,Physical encoded system available for uniform H rescaling,
+B,IV_public_outcome,III,C_full_H_control,2.0,0.05,0.1,0.7088710819501491,Physical encoded system available for uniform H rescaling,
+B,IV_public_outcome,I,C_full_H_control,10.0,0.01,0.1,0.5788179212392195,Physical encoded system available for uniform H rescaling,
+B,IV_public_outcome,II,C_full_H_control,10.0,0.01,0.1,0.6229160323723445,Physical encoded system available for uniform H rescaling,
+B,IV_public_outcome,III,C_full_H_control,10.0,0.01,0.1,0.7088710819501491,Physical encoded system available for uniform H rescaling,
+B,IV_public_outcome,I,A_trusted,1.0,1.0,1.0,0.5788179212392195,Prepared system evolves with the published fixed Hamiltonian,
+B,IV_public_outcome,II,A_trusted,1.0,1.0,1.0,0.6227615660748355,Prepared system evolves with the published fixed Hamiltonian,
+B,IV_public_outcome,III,A_trusted,1.0,1.0,1.0,0.6795549815830308,Prepared system evolves with the published fixed Hamiltonian,
+B,IV_public_outcome,I,C_full_H_control,2.0,0.5,1.0,0.5788179212392195,Physical encoded system available for uniform H rescaling,
+B,IV_public_outcome,II,C_full_H_control,2.0,0.5,1.0,0.6227615660748355,Physical encoded system available for uniform H rescaling,
+B,IV_public_outcome,III,C_full_H_control,2.0,0.5,1.0,0.6795549815830308,Physical encoded system available for uniform H rescaling,
+B,IV_public_outcome,I,C_full_H_control,10.0,0.1,1.0,0.5788179212392194,Physical encoded system available for uniform H rescaling,
+B,IV_public_outcome,II,C_full_H_control,10.0,0.1,1.0,0.6227615660748353,Physical encoded system available for uniform H rescaling,
+B,IV_public_outcome,III,C_full_H_control,10.0,0.1,1.0,0.6795549815830308,Physical encoded system available for uniform H rescaling,
+B,IV_public_outcome,I,A_trusted,1.0,3.0,3.0,0.5788179212392195,Prepared system evolves with the published fixed Hamiltonian,
+B,IV_public_outcome,II,A_trusted,1.0,3.0,3.0,0.6222050678970077,Prepared system evolves with the published fixed Hamiltonian,
+B,IV_public_outcome,III,A_trusted,1.0,3.0,3.0,0.7443233552517445,Prepared system evolves with the published fixed Hamiltonian,
+B,IV_public_outcome,I,C_full_H_control,2.0,1.5,3.0,0.5788179212392195,Physical encoded system available for uniform H rescaling,
+B,IV_public_outcome,II,C_full_H_control,2.0,1.5,3.0,0.6222050678970077,Physical encoded system available for uniform H rescaling,
+B,IV_public_outcome,III,C_full_H_control,2.0,1.5,3.0,0.7443233552517445,Physical encoded system available for uniform H rescaling,
+B,IV_public_outcome,I,C_full_H_control,10.0,0.3,3.0,0.5788179212392194,Physical encoded system available for uniform H rescaling,
+B,IV_public_outcome,II,C_full_H_control,10.0,0.3,3.0,0.6222050678970077,Physical encoded system available for uniform H rescaling,
+B,IV_public_outcome,III,C_full_H_control,10.0,0.3,3.0,0.7443233552517446,Physical encoded system available for uniform H rescaling,
+B,III_opposite_A0,I,B_restricted_Bob_pulse,1.0,0.01,0.01,0.5000003121194725,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,III_opposite_A0,I,B_restricted_Bob_pulse,1.0,0.01,0.01,0.5000007686420014,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,III_opposite_A0,I,B_restricted_Bob_pulse,1.0,0.01,0.01,0.5000024858122254,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,III_opposite_A0,I,B_restricted_Bob_pulse,1.0,0.01,0.01,0.5000078768023117,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,III_opposite_A0,I,B_restricted_Bob_pulse,1.0,0.01,0.01,0.500024904159276,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,III_opposite_A0,I,B_restricted_Bob_pulse,1.0,0.01,0.01,0.5000787517690297,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,III_opposite_A0,I,B_restricted_Bob_pulse,1.0,0.01,0.01,0.500249035413715,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,III_opposite_A0,I,B_restricted_Bob_pulse,1.0,0.1,0.1,0.5000311611258775,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,III_opposite_A0,I,B_restricted_Bob_pulse,1.0,0.1,0.1,0.5000772079409147,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,III_opposite_A0,I,B_restricted_Bob_pulse,1.0,0.1,0.1,0.500249146870496,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,III_opposite_A0,I,B_restricted_Bob_pulse,1.0,0.1,0.1,0.5007864518677108,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,III_opposite_A0,I,B_restricted_Bob_pulse,1.0,0.1,0.1,0.5024863036448131,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,III_opposite_A0,I,B_restricted_Bob_pulse,1.0,0.1,0.1,0.5078620687966867,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,III_opposite_A0,I,B_restricted_Bob_pulse,1.0,0.1,0.1,0.524847507324506,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,III_opposite_A0,I,B_restricted_Bob_pulse,1.0,0.5,0.5,0.500749162834457,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,III_opposite_A0,I,B_restricted_Bob_pulse,1.0,0.5,0.5,0.5019018516332623,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,III_opposite_A0,I,B_restricted_Bob_pulse,1.0,0.5,0.5,0.5059801791171155,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,III_opposite_A0,I,B_restricted_Bob_pulse,1.0,0.5,0.5,0.5189120436998815,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,III_opposite_A0,I,B_restricted_Bob_pulse,1.0,0.5,0.5,0.55959358702615,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,III_opposite_A0,I,B_restricted_Bob_pulse,1.0,0.5,0.5,0.6823014733274679,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,III_opposite_A0,I,B_restricted_Bob_pulse,1.0,0.5,0.5,0.933111564849089,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,III_opposite_A0,I,B_restricted_Bob_pulse,1.0,1.0,1.0,0.5026675080115179,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,III_opposite_A0,I,B_restricted_Bob_pulse,1.0,1.0,1.0,0.5069263436473077,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,III_opposite_A0,I,B_restricted_Bob_pulse,1.0,1.0,1.0,0.5214143816822863,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,III_opposite_A0,I,B_restricted_Bob_pulse,1.0,1.0,1.0,0.5672554295051943,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,III_opposite_A0,I,B_restricted_Bob_pulse,1.0,1.0,1.0,0.7039125712257777,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,III_opposite_A0,I,B_restricted_Bob_pulse,1.0,1.0,1.0,0.9548672949478068,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,III_opposite_A0,I,B_restricted_Bob_pulse,1.0,1.0,1.0,0.9999999576692743,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,III_opposite_A0,II,B_restricted_Bob_pulse,1.0,0.01,0.01,0.5003401250915668,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,III_opposite_A0,II,B_restricted_Bob_pulse,1.0,0.01,0.01,0.5009245608512066,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,III_opposite_A0,II,B_restricted_Bob_pulse,1.0,0.01,0.01,0.5029149407781208,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,III_opposite_A0,II,B_restricted_Bob_pulse,1.0,0.01,0.01,0.5092115280553695,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,III_opposite_A0,II,B_restricted_Bob_pulse,1.0,0.01,0.01,0.5291080427546311,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,III_opposite_A0,II,B_restricted_Bob_pulse,1.0,0.01,0.01,0.5913177469715551,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,III_opposite_A0,II,B_restricted_Bob_pulse,1.0,0.01,0.01,0.7673922447176533,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,III_opposite_A0,II,B_restricted_Bob_pulse,1.0,0.1,0.1,0.5034183087733646,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,III_opposite_A0,II,B_restricted_Bob_pulse,1.0,0.1,0.1,0.5093024559442968,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,III_opposite_A0,II,B_restricted_Bob_pulse,1.0,0.1,0.1,0.5291278270729861,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,III_opposite_A0,II,B_restricted_Bob_pulse,1.0,0.1,0.1,0.5916159585046237,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,III_opposite_A0,II,B_restricted_Bob_pulse,1.0,0.1,0.1,0.768137367578992,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,III_opposite_A0,II,B_restricted_Bob_pulse,1.0,0.1,0.1,0.9897488448136584,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,III_opposite_A0,II,B_restricted_Bob_pulse,1.0,0.1,0.1,0.9999999999998823,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,III_opposite_A0,II,B_restricted_Bob_pulse,1.0,0.5,0.5,0.5187341832481105,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,III_opposite_A0,II,B_restricted_Bob_pulse,1.0,0.5,0.5,0.550662053954999,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,III_opposite_A0,II,B_restricted_Bob_pulse,1.0,0.5,0.5,0.6527818356663841,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,III_opposite_A0,II,B_restricted_Bob_pulse,1.0,0.5,0.5,0.8925190861568911,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,III_opposite_A0,II,B_restricted_Bob_pulse,1.0,0.5,0.5,0.9999560416852893,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,III_opposite_A0,II,B_restricted_Bob_pulse,1.0,0.5,0.5,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,III_opposite_A0,II,B_restricted_Bob_pulse,1.0,0.5,0.5,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,III_opposite_A0,II,B_restricted_Bob_pulse,1.0,1.0,1.0,0.5427187665012733,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,III_opposite_A0,II,B_restricted_Bob_pulse,1.0,1.0,1.0,0.6081604946836152,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,III_opposite_A0,II,B_restricted_Bob_pulse,1.0,1.0,1.0,0.8097199789372289,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,III_opposite_A0,II,B_restricted_Bob_pulse,1.0,1.0,1.0,0.9972285867648909,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,III_opposite_A0,II,B_restricted_Bob_pulse,1.0,1.0,1.0,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,III_opposite_A0,II,B_restricted_Bob_pulse,1.0,1.0,1.0,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,III_opposite_A0,II,B_restricted_Bob_pulse,1.0,1.0,1.0,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,III_opposite_A0,III,B_restricted_Bob_pulse,1.0,0.01,0.01,0.5015215177056331,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,III_opposite_A0,III,B_restricted_Bob_pulse,1.0,0.01,0.01,0.5039393653310902,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,III_opposite_A0,III,B_restricted_Bob_pulse,1.0,0.01,0.01,0.5122723496225072,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,III_opposite_A0,III,B_restricted_Bob_pulse,1.0,0.01,0.01,0.5387299584970533,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,III_opposite_A0,III,B_restricted_Bob_pulse,1.0,0.01,0.01,0.6207678800479651,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,III_opposite_A0,III,B_restricted_Bob_pulse,1.0,0.01,0.01,0.8345739061073483,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,III_opposite_A0,III,B_restricted_Bob_pulse,1.0,0.01,0.01,0.9989474526351498,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,III_opposite_A0,III,B_restricted_Bob_pulse,1.0,0.1,0.1,0.5152447922818347,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,III_opposite_A0,III,B_restricted_Bob_pulse,1.0,0.1,0.1,0.539429697043456,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,III_opposite_A0,III,B_restricted_Bob_pulse,1.0,0.1,0.1,0.62097025675861,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,III_opposite_A0,III,B_restricted_Bob_pulse,1.0,0.1,0.1,0.8350967308378314,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,III_opposite_A0,III,B_restricted_Bob_pulse,1.0,0.1,0.1,0.9989689533422805,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,III_opposite_A0,III,B_restricted_Bob_pulse,1.0,0.1,0.1,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,III_opposite_A0,III,B_restricted_Bob_pulse,1.0,0.1,0.1,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,III_opposite_A0,III,B_restricted_Bob_pulse,1.0,0.5,0.5,0.5790481209302865,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,III_opposite_A0,III,B_restricted_Bob_pulse,1.0,0.5,0.5,0.6979808987220875,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,III_opposite_A0,III,B_restricted_Bob_pulse,1.0,0.5,0.5,0.9452866921484735,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,III_opposite_A0,III,B_restricted_Bob_pulse,1.0,0.5,0.5,0.9999998009473365,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,III_opposite_A0,III,B_restricted_Bob_pulse,1.0,0.5,0.5,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,III_opposite_A0,III,B_restricted_Bob_pulse,1.0,0.5,0.5,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,III_opposite_A0,III,B_restricted_Bob_pulse,1.0,0.5,0.5,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,III_opposite_A0,III,B_restricted_Bob_pulse,1.0,1.0,1.0,0.6629872856345523,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,III_opposite_A0,III,B_restricted_Bob_pulse,1.0,1.0,1.0,0.8609992812404108,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,III_opposite_A0,III,B_restricted_Bob_pulse,1.0,1.0,1.0,0.9996223583120074,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,III_opposite_A0,III,B_restricted_Bob_pulse,1.0,1.0,1.0,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,III_opposite_A0,III,B_restricted_Bob_pulse,1.0,1.0,1.0,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,III_opposite_A0,III,B_restricted_Bob_pulse,1.0,1.0,1.0,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,III_opposite_A0,III,B_restricted_Bob_pulse,1.0,1.0,1.0,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,III_opposite_A1,I,B_restricted_Bob_pulse,1.0,0.01,0.01,0.5000002194946441,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,III_opposite_A1,I,B_restricted_Bob_pulse,1.0,0.01,0.01,0.500000614373676,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,III_opposite_A1,I,B_restricted_Bob_pulse,1.0,0.01,0.01,0.5000019466451504,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,III_opposite_A1,I,B_restricted_Bob_pulse,1.0,0.01,0.01,0.500006139917229,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,III_opposite_A1,I,B_restricted_Bob_pulse,1.0,0.01,0.01,0.500019413408183,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,III_opposite_A1,I,B_restricted_Bob_pulse,1.0,0.01,0.01,0.5000613892974939,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,III_opposite_A1,I,B_restricted_Bob_pulse,1.0,0.01,0.01,0.5001941305068012,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,III_opposite_A1,I,B_restricted_Bob_pulse,1.0,0.1,0.1,0.5000219579671822,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,III_opposite_A1,I,B_restricted_Bob_pulse,1.0,0.1,0.1,0.5000614865436077,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,III_opposite_A1,I,B_restricted_Bob_pulse,1.0,0.1,0.1,0.5001947594201298,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,III_opposite_A1,I,B_restricted_Bob_pulse,1.0,0.1,0.1,0.5006141888186333,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,III_opposite_A1,I,B_restricted_Bob_pulse,1.0,0.1,0.1,0.5019423716729707,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,III_opposite_A1,I,B_restricted_Bob_pulse,1.0,0.1,0.1,0.5061420436433826,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,III_opposite_A1,I,B_restricted_Bob_pulse,1.0,0.1,0.1,0.5194159989085332,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,III_opposite_A1,I,B_restricted_Bob_pulse,1.0,0.5,0.5,0.5005551249731119,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,III_opposite_A1,I,B_restricted_Bob_pulse,1.0,0.5,0.5,0.5015580076841353,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,III_opposite_A1,I,B_restricted_Bob_pulse,1.0,0.5,0.5,0.5049253941288201,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,III_opposite_A1,I,B_restricted_Bob_pulse,1.0,0.5,0.5,0.5155411050829629,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,III_opposite_A1,I,B_restricted_Bob_pulse,1.0,0.5,0.5,0.5490255524028886,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,III_opposite_A1,I,B_restricted_Bob_pulse,1.0,0.5,0.5,0.6515799545416183,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,III_opposite_A1,I,B_restricted_Bob_pulse,1.0,0.5,0.5,0.8910238139861295,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,III_opposite_A1,I,B_restricted_Bob_pulse,1.0,1.0,1.0,0.5023232363319938,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,III_opposite_A1,I,B_restricted_Bob_pulse,1.0,1.0,1.0,0.5062816013046454,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,III_opposite_A1,I,B_restricted_Bob_pulse,1.0,1.0,1.0,0.5200000876729697,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,III_opposite_A1,I,B_restricted_Bob_pulse,1.0,1.0,1.0,0.5630465228465553,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,III_opposite_A1,I,B_restricted_Bob_pulse,1.0,1.0,1.0,0.6920806319748717,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,III_opposite_A1,I,B_restricted_Bob_pulse,1.0,1.0,1.0,0.9437101823765723,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,III_opposite_A1,I,B_restricted_Bob_pulse,1.0,1.0,1.0,0.9999997383924053,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,III_opposite_A1,II,B_restricted_Bob_pulse,1.0,0.01,0.01,0.5003694035565125,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,III_opposite_A1,II,B_restricted_Bob_pulse,1.0,0.01,0.01,0.5009091200905845,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,III_opposite_A1,II,B_restricted_Bob_pulse,1.0,0.01,0.01,0.5029401630632631,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,III_opposite_A1,II,B_restricted_Bob_pulse,1.0,0.01,0.01,0.5093177829760684,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,III_opposite_A1,II,B_restricted_Bob_pulse,1.0,0.01,0.01,0.529447656160653,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,III_opposite_A1,II,B_restricted_Bob_pulse,1.0,0.01,0.01,0.5923645574442311,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,III_opposite_A1,II,B_restricted_Bob_pulse,1.0,0.01,0.01,0.7699879369804518,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,III_opposite_A1,II,B_restricted_Bob_pulse,1.0,0.1,0.1,0.5036956509833128,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,III_opposite_A1,II,B_restricted_Bob_pulse,1.0,0.1,0.1,0.5090984857765725,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,III_opposite_A1,II,B_restricted_Bob_pulse,1.0,0.1,0.1,0.5294010085529576,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,III_opposite_A1,II,B_restricted_Bob_pulse,1.0,0.1,0.1,0.5924158596702459,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,III_opposite_A1,II,B_restricted_Bob_pulse,1.0,0.1,0.1,0.7700944010086892,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,III_opposite_A1,II,B_restricted_Bob_pulse,1.0,0.1,0.1,0.9902899461431685,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,III_opposite_A1,II,B_restricted_Bob_pulse,1.0,0.1,0.1,0.9999999999999274,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,III_opposite_A1,II,B_restricted_Bob_pulse,1.0,0.5,0.5,0.5186048010606245,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,III_opposite_A1,II,B_restricted_Bob_pulse,1.0,0.5,0.5,0.5458503990359038,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,III_opposite_A1,II,B_restricted_Bob_pulse,1.0,0.5,0.5,0.6451764873869049,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,III_opposite_A1,II,B_restricted_Bob_pulse,1.0,0.5,0.5,0.8804649692643687,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,III_opposite_A1,II,B_restricted_Bob_pulse,1.0,0.5,0.5,0.9999013088071604,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,III_opposite_A1,II,B_restricted_Bob_pulse,1.0,0.5,0.5,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,III_opposite_A1,II,B_restricted_Bob_pulse,1.0,0.5,0.5,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,III_opposite_A1,II,B_restricted_Bob_pulse,1.0,1.0,1.0,0.537588793232262,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,III_opposite_A1,II,B_restricted_Bob_pulse,1.0,1.0,1.0,0.5922613746732089,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,III_opposite_A1,II,B_restricted_Bob_pulse,1.0,1.0,1.0,0.7745260450596119,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,III_opposite_A1,II,B_restricted_Bob_pulse,1.0,1.0,1.0,0.9913742778583947,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,III_opposite_A1,II,B_restricted_Bob_pulse,1.0,1.0,1.0,0.9999999999999745,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,III_opposite_A1,II,B_restricted_Bob_pulse,1.0,1.0,1.0,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,III_opposite_A1,II,B_restricted_Bob_pulse,1.0,1.0,1.0,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,III_opposite_A1,III,B_restricted_Bob_pulse,1.0,0.008576958986,0.008576958986,0.5025439369748129,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,III_opposite_A1,III,B_restricted_Bob_pulse,1.0,0.008576958986,0.008576958986,0.5062604221555717,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,III_opposite_A1,III,B_restricted_Bob_pulse,1.0,0.008576958986,0.008576958986,0.5202389860056782,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,III_opposite_A1,III,B_restricted_Bob_pulse,1.0,0.008576958986,0.008576958986,0.5638972968798894,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,III_opposite_A1,III,B_restricted_Bob_pulse,1.0,0.008576958986,0.008576958986,0.6945502192181352,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,III_opposite_A1,III,B_restricted_Bob_pulse,1.0,0.008576958986,0.008576958986,0.946185342560506,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,III_opposite_A1,III,B_restricted_Bob_pulse,1.0,0.008576958986,0.008576958986,0.9999998189826611,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,III_opposite_A1,III,B_restricted_Bob_pulse,1.0,0.01,0.01,0.502965997216076,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,III_opposite_A1,III,B_restricted_Bob_pulse,1.0,0.01,0.01,0.5072990193835232,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,III_opposite_A1,III,B_restricted_Bob_pulse,1.0,0.01,0.01,0.5235933203425389,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,III_opposite_A1,III,B_restricted_Bob_pulse,1.0,0.01,0.01,0.5743839799283412,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,III_opposite_A1,III,B_restricted_Bob_pulse,1.0,0.01,0.01,0.7234781753847513,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,III_opposite_A1,III,B_restricted_Bob_pulse,1.0,0.01,0.01,0.9696642845722616,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,III_opposite_A1,III,B_restricted_Bob_pulse,1.0,0.01,0.01,0.9999999985041036,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,III_opposite_A1,III,B_restricted_Bob_pulse,1.0,0.1,0.1,0.5296015306911921,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,III_opposite_A1,III,B_restricted_Bob_pulse,1.0,0.1,0.1,0.5725115623579309,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,III_opposite_A1,III,B_restricted_Bob_pulse,1.0,0.1,0.1,0.7227730841640573,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,III_opposite_A1,III,B_restricted_Bob_pulse,1.0,0.1,0.1,0.969495321558407,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,III_opposite_A1,III,B_restricted_Bob_pulse,1.0,0.1,0.1,0.9999999984439263,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,III_opposite_A1,III,B_restricted_Bob_pulse,1.0,0.1,0.1,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,III_opposite_A1,III,B_restricted_Bob_pulse,1.0,0.1,0.1,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,III_opposite_A1,III,B_restricted_Bob_pulse,1.0,0.5,0.5,0.640946818965612,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,III_opposite_A1,III,B_restricted_Bob_pulse,1.0,0.5,0.5,0.8132258592755863,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,III_opposite_A1,III,B_restricted_Bob_pulse,1.0,0.5,0.5,0.9979901583016018,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,III_opposite_A1,III,B_restricted_Bob_pulse,1.0,0.5,0.5,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,III_opposite_A1,III,B_restricted_Bob_pulse,1.0,0.5,0.5,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,III_opposite_A1,III,B_restricted_Bob_pulse,1.0,0.5,0.5,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,III_opposite_A1,III,B_restricted_Bob_pulse,1.0,0.5,0.5,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,III_opposite_A1,III,B_restricted_Bob_pulse,1.0,1.0,1.0,0.7420835481075003,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,III_opposite_A1,III,B_restricted_Bob_pulse,1.0,1.0,1.0,0.9447173465735769,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,III_opposite_A1,III,B_restricted_Bob_pulse,1.0,1.0,1.0,0.9999998750504051,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,III_opposite_A1,III,B_restricted_Bob_pulse,1.0,1.0,1.0,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,III_opposite_A1,III,B_restricted_Bob_pulse,1.0,1.0,1.0,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,III_opposite_A1,III,B_restricted_Bob_pulse,1.0,1.0,1.0,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,III_opposite_A1,III,B_restricted_Bob_pulse,1.0,1.0,1.0,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,II_unitary,I,B_restricted_Bob_pulse,1.0,0.01,0.01,0.5000002133917765,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,II_unitary,I,B_restricted_Bob_pulse,1.0,0.01,0.01,0.5000005756940886,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,II_unitary,I,B_restricted_Bob_pulse,1.0,0.01,0.01,0.5000018406784552,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,II_unitary,I,B_restricted_Bob_pulse,1.0,0.01,0.01,0.5000058245702927,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,II_unitary,I,B_restricted_Bob_pulse,1.0,0.01,0.01,0.5000184238420056,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,II_unitary,I,B_restricted_Bob_pulse,1.0,0.01,0.01,0.5000582607322186,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,II_unitary,I,B_restricted_Bob_pulse,1.0,0.01,0.01,0.5001842371121274,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,II_unitary,I,B_restricted_Bob_pulse,1.0,0.1,0.1,0.5000213211911297,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,II_unitary,I,B_restricted_Bob_pulse,1.0,0.1,0.1,0.5000575211456819,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,II_unitary,I,B_restricted_Bob_pulse,1.0,0.1,0.1,0.5001839104428533,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,II_unitary,I,B_restricted_Bob_pulse,1.0,0.1,0.1,0.5005819577523216,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,II_unitary,I,B_restricted_Bob_pulse,1.0,0.1,0.1,0.5018408051691855,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,II_unitary,I,B_restricted_Bob_pulse,1.0,0.1,0.1,0.5058209662837132,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,II_unitary,I,B_restricted_Bob_pulse,1.0,0.1,0.1,0.5184015897907872,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,II_unitary,I,B_restricted_Bob_pulse,1.0,0.5,0.5,0.5005224591660684,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,II_unitary,I,B_restricted_Bob_pulse,1.0,0.5,0.5,0.5014099728163475,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,II_unitary,I,B_restricted_Bob_pulse,1.0,0.5,0.5,0.504502359821908,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,II_unitary,I,B_restricted_Bob_pulse,1.0,0.5,0.5,0.5142598725958181,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,II_unitary,I,B_restricted_Bob_pulse,1.0,0.5,0.5,0.5449981597897675,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,II_unitary,I,B_restricted_Bob_pulse,1.0,0.5,0.5,0.6396225193096388,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,II_unitary,I,B_restricted_Bob_pulse,1.0,0.5,0.5,0.870836685829697,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,II_unitary,I,B_restricted_Bob_pulse,1.0,1.0,1.0,0.5019766853856987,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,II_unitary,I,B_restricted_Bob_pulse,1.0,1.0,1.0,0.5053603080632413,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,II_unitary,I,B_restricted_Bob_pulse,1.0,1.0,1.0,0.5170220314513732,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,II_unitary,I,B_restricted_Bob_pulse,1.0,1.0,1.0,0.5535436089410088,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,II_unitary,I,B_restricted_Bob_pulse,1.0,1.0,1.0,0.6648166612942317,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,II_unitary,I,B_restricted_Bob_pulse,1.0,1.0,1.0,0.9108463108355227,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,II_unitary,I,B_restricted_Bob_pulse,1.0,1.0,1.0,0.9999896117212747,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,II_unitary,II,B_restricted_Bob_pulse,1.0,0.01,0.01,0.5002631787427387,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,II_unitary,II,B_restricted_Bob_pulse,1.0,0.01,0.01,0.5006478607087409,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,II_unitary,II,B_restricted_Bob_pulse,1.0,0.01,0.01,0.5020952305999652,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,II_unitary,II,B_restricted_Bob_pulse,1.0,0.01,0.01,0.506640078993494,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,II_unitary,II,B_restricted_Bob_pulse,1.0,0.01,0.01,0.5209894599882859,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,II_unitary,II,B_restricted_Bob_pulse,1.0,0.01,0.01,0.5660980212814061,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,II_unitary,II,B_restricted_Bob_pulse,1.0,0.01,0.01,0.7006801332427737,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,II_unitary,II,B_restricted_Bob_pulse,1.0,0.1,0.1,0.5026309815916864,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,II_unitary,II,B_restricted_Bob_pulse,1.0,0.1,0.1,0.5064936835631542,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,II_unitary,II,B_restricted_Bob_pulse,1.0,0.1,0.1,0.520983926164071,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,II_unitary,II,B_restricted_Bob_pulse,1.0,0.1,0.1,0.5660951984037915,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,II_unitary,II,B_restricted_Bob_pulse,1.0,0.1,0.1,0.7006231005934672,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,II_unitary,II,B_restricted_Bob_pulse,1.0,0.1,0.1,0.951943972950521,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,II_unitary,II,B_restricted_Bob_pulse,1.0,0.1,0.1,0.9999999287609244,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,II_unitary,II,B_restricted_Bob_pulse,1.0,0.5,0.5,0.5130490414563305,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,II_unitary,II,B_restricted_Bob_pulse,1.0,0.5,0.5,0.5326756753216872,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,II_unitary,II,B_restricted_Bob_pulse,1.0,0.5,0.5,0.6027471790587662,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,II_unitary,II,B_restricted_Bob_pulse,1.0,0.5,0.5,0.7954585308590381,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,II_unitary,II,B_restricted_Bob_pulse,1.0,0.5,0.5,0.995483708427856,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,II_unitary,II,B_restricted_Bob_pulse,1.0,0.5,0.5,0.9999999999999999,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,II_unitary,II,B_restricted_Bob_pulse,1.0,0.5,0.5,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,II_unitary,II,B_restricted_Bob_pulse,1.0,1.0,1.0,0.5253532492723321,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,II_unitary,II,B_restricted_Bob_pulse,1.0,1.0,1.0,0.5645172513799602,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,II_unitary,II,B_restricted_Bob_pulse,1.0,1.0,1.0,0.6946378663456574,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,II_unitary,II,B_restricted_Bob_pulse,1.0,1.0,1.0,0.9459355028678745,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,II_unitary,II,B_restricted_Bob_pulse,1.0,1.0,1.0,0.9999998109379867,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,II_unitary,II,B_restricted_Bob_pulse,1.0,1.0,1.0,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,II_unitary,II,B_restricted_Bob_pulse,1.0,1.0,1.0,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,II_unitary,III,B_restricted_Bob_pulse,1.0,0.01,0.01,0.5015218547907015,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,II_unitary,III,B_restricted_Bob_pulse,1.0,0.01,0.01,0.5037468351085923,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,II_unitary,III,B_restricted_Bob_pulse,1.0,0.01,0.01,0.5121158513724002,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,II_unitary,III,B_restricted_Bob_pulse,1.0,0.01,0.01,0.5383431282498838,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,II_unitary,III,B_restricted_Bob_pulse,1.0,0.01,0.01,0.6195792296325731,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,II_unitary,III,B_restricted_Bob_pulse,1.0,0.01,0.01,0.8321032326011386,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,II_unitary,III,B_restricted_Bob_pulse,1.0,0.01,0.01,0.9988316274467254,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,II_unitary,III,B_restricted_Bob_pulse,1.0,0.1,0.1,0.5151983798201392,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,II_unitary,III,B_restricted_Bob_pulse,1.0,0.1,0.1,0.5375213743268168,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,II_unitary,III,B_restricted_Bob_pulse,1.0,0.1,0.1,0.6195671403450375,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,II_unitary,III,B_restricted_Bob_pulse,1.0,0.1,0.1,0.8318721882444581,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,II_unitary,III,B_restricted_Bob_pulse,1.0,0.1,0.1,0.9988189981859981,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,II_unitary,III,B_restricted_Bob_pulse,1.0,0.1,0.1,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,II_unitary,III,B_restricted_Bob_pulse,1.0,0.1,0.1,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,II_unitary,III,B_restricted_Bob_pulse,1.0,0.5,0.5,0.573736946813107,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,II_unitary,III,B_restricted_Bob_pulse,1.0,0.5,0.5,0.678216004881045,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,II_unitary,III,B_restricted_Bob_pulse,1.0,0.5,0.5,0.9313986049323042,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,II_unitary,III,B_restricted_Bob_pulse,1.0,0.5,0.5,0.9999986312444473,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,II_unitary,III,B_restricted_Bob_pulse,1.0,0.5,0.5,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,II_unitary,III,B_restricted_Bob_pulse,1.0,0.5,0.5,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,II_unitary,III,B_restricted_Bob_pulse,1.0,0.5,0.5,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,II_unitary,III,B_restricted_Bob_pulse,1.0,1.0,1.0,0.637453884648923,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,II_unitary,III,B_restricted_Bob_pulse,1.0,1.0,1.0,0.8107999576523067,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,II_unitary,III,B_restricted_Bob_pulse,1.0,1.0,1.0,0.9974298669256554,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,II_unitary,III,B_restricted_Bob_pulse,1.0,1.0,1.0,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,II_unitary,III,B_restricted_Bob_pulse,1.0,1.0,1.0,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,II_unitary,III,B_restricted_Bob_pulse,1.0,1.0,1.0,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,II_unitary,III,B_restricted_Bob_pulse,1.0,1.0,1.0,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,IV_public_outcome,I,B_restricted_Bob_pulse,1.0,0.01,0.01,0.5788179212392194,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,IV_public_outcome,I,B_restricted_Bob_pulse,1.0,0.01,0.01,0.6955252685669808,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,IV_public_outcome,I,B_restricted_Bob_pulse,1.0,0.01,0.01,0.9456093137779558,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,IV_public_outcome,I,B_restricted_Bob_pulse,1.0,0.01,0.01,0.999999814041221,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,IV_public_outcome,I,B_restricted_Bob_pulse,1.0,0.01,0.01,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,IV_public_outcome,I,B_restricted_Bob_pulse,1.0,0.01,0.01,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,IV_public_outcome,I,B_restricted_Bob_pulse,1.0,0.01,0.01,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,IV_public_outcome,I,B_restricted_Bob_pulse,1.0,0.1,0.1,0.5788179212392194,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,IV_public_outcome,I,B_restricted_Bob_pulse,1.0,0.1,0.1,0.6955252685669805,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,IV_public_outcome,I,B_restricted_Bob_pulse,1.0,0.1,0.1,0.9456093137779558,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,IV_public_outcome,I,B_restricted_Bob_pulse,1.0,0.1,0.1,0.999999814041221,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,IV_public_outcome,I,B_restricted_Bob_pulse,1.0,0.1,0.1,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,IV_public_outcome,I,B_restricted_Bob_pulse,1.0,0.1,0.1,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,IV_public_outcome,I,B_restricted_Bob_pulse,1.0,0.1,0.1,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,IV_public_outcome,I,B_restricted_Bob_pulse,1.0,0.5,0.5,0.5788179212392195,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,IV_public_outcome,I,B_restricted_Bob_pulse,1.0,0.5,0.5,0.6955252685669806,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,IV_public_outcome,I,B_restricted_Bob_pulse,1.0,0.5,0.5,0.9456093137779558,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,IV_public_outcome,I,B_restricted_Bob_pulse,1.0,0.5,0.5,0.999999814041221,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,IV_public_outcome,I,B_restricted_Bob_pulse,1.0,0.5,0.5,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,IV_public_outcome,I,B_restricted_Bob_pulse,1.0,0.5,0.5,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,IV_public_outcome,I,B_restricted_Bob_pulse,1.0,0.5,0.5,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,IV_public_outcome,I,B_restricted_Bob_pulse,1.0,1.0,1.0,0.5788179212392194,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,IV_public_outcome,I,B_restricted_Bob_pulse,1.0,1.0,1.0,0.6955252685669805,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,IV_public_outcome,I,B_restricted_Bob_pulse,1.0,1.0,1.0,0.9456093137779558,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,IV_public_outcome,I,B_restricted_Bob_pulse,1.0,1.0,1.0,0.999999814041221,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,IV_public_outcome,I,B_restricted_Bob_pulse,1.0,1.0,1.0,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,IV_public_outcome,I,B_restricted_Bob_pulse,1.0,1.0,1.0,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,IV_public_outcome,I,B_restricted_Bob_pulse,1.0,1.0,1.0,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,IV_public_outcome,II,B_restricted_Bob_pulse,1.0,0.01,0.01,0.6228236273581446,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,IV_public_outcome,II,B_restricted_Bob_pulse,1.0,0.01,0.01,0.7920484970104075,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,IV_public_outcome,II,B_restricted_Bob_pulse,1.0,0.01,0.01,0.9939901718350947,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,IV_public_outcome,II,B_restricted_Bob_pulse,1.0,0.01,0.01,0.9999999999999991,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,IV_public_outcome,II,B_restricted_Bob_pulse,1.0,0.01,0.01,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,IV_public_outcome,II,B_restricted_Bob_pulse,1.0,0.01,0.01,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,IV_public_outcome,II,B_restricted_Bob_pulse,1.0,0.01,0.01,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,IV_public_outcome,II,B_restricted_Bob_pulse,1.0,0.1,0.1,0.6229128084243224,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,IV_public_outcome,II,B_restricted_Bob_pulse,1.0,0.1,0.1,0.7922372822298249,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,IV_public_outcome,II,B_restricted_Bob_pulse,1.0,0.1,0.1,0.9940500752890726,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,IV_public_outcome,II,B_restricted_Bob_pulse,1.0,0.1,0.1,0.9999999999999991,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,IV_public_outcome,II,B_restricted_Bob_pulse,1.0,0.1,0.1,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,IV_public_outcome,II,B_restricted_Bob_pulse,1.0,0.1,0.1,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,IV_public_outcome,II,B_restricted_Bob_pulse,1.0,0.1,0.1,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,IV_public_outcome,II,B_restricted_Bob_pulse,1.0,0.5,0.5,0.6230970671531418,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,IV_public_outcome,II,B_restricted_Bob_pulse,1.0,0.5,0.5,0.7926226432499929,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,IV_public_outcome,II,B_restricted_Bob_pulse,1.0,0.5,0.5,0.9941638743178675,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,IV_public_outcome,II,B_restricted_Bob_pulse,1.0,0.5,0.5,0.9999999999999991,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,IV_public_outcome,II,B_restricted_Bob_pulse,1.0,0.5,0.5,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,IV_public_outcome,II,B_restricted_Bob_pulse,1.0,0.5,0.5,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,IV_public_outcome,II,B_restricted_Bob_pulse,1.0,0.5,0.5,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,IV_public_outcome,II,B_restricted_Bob_pulse,1.0,1.0,1.0,0.6223183336442941,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,IV_public_outcome,II,B_restricted_Bob_pulse,1.0,1.0,1.0,0.7908740462309505,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,IV_public_outcome,II,B_restricted_Bob_pulse,1.0,1.0,1.0,0.9937373131771562,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,IV_public_outcome,II,B_restricted_Bob_pulse,1.0,1.0,1.0,0.9999999999999984,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,IV_public_outcome,II,B_restricted_Bob_pulse,1.0,1.0,1.0,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,IV_public_outcome,II,B_restricted_Bob_pulse,1.0,1.0,1.0,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,IV_public_outcome,II,B_restricted_Bob_pulse,1.0,1.0,1.0,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,IV_public_outcome,III,B_restricted_Bob_pulse,1.0,0.01,0.01,0.7108092349748255,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,IV_public_outcome,III,B_restricted_Bob_pulse,1.0,0.01,0.01,0.935114870019822,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,IV_public_outcome,III,B_restricted_Bob_pulse,1.0,0.01,0.01,0.9999985587724609,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,IV_public_outcome,III,B_restricted_Bob_pulse,1.0,0.01,0.01,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,IV_public_outcome,III,B_restricted_Bob_pulse,1.0,0.01,0.01,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,IV_public_outcome,III,B_restricted_Bob_pulse,1.0,0.01,0.01,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,IV_public_outcome,III,B_restricted_Bob_pulse,1.0,0.01,0.01,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,IV_public_outcome,III,B_restricted_Bob_pulse,1.0,0.1,0.1,0.7088728103007997,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,IV_public_outcome,III,B_restricted_Bob_pulse,1.0,0.1,0.1,0.9328109027156268,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,IV_public_outcome,III,B_restricted_Bob_pulse,1.0,0.1,0.1,0.9999980029954945,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,IV_public_outcome,III,B_restricted_Bob_pulse,1.0,0.1,0.1,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,IV_public_outcome,III,B_restricted_Bob_pulse,1.0,0.1,0.1,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,IV_public_outcome,III,B_restricted_Bob_pulse,1.0,0.1,0.1,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,IV_public_outcome,III,B_restricted_Bob_pulse,1.0,0.1,0.1,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,IV_public_outcome,III,B_restricted_Bob_pulse,1.0,0.5,0.5,0.6950759387164888,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,IV_public_outcome,III,B_restricted_Bob_pulse,1.0,0.5,0.5,0.904653725317139,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,IV_public_outcome,III,B_restricted_Bob_pulse,1.0,0.5,0.5,0.999984155697561,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,IV_public_outcome,III,B_restricted_Bob_pulse,1.0,0.5,0.5,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,IV_public_outcome,III,B_restricted_Bob_pulse,1.0,0.5,0.5,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,IV_public_outcome,III,B_restricted_Bob_pulse,1.0,0.5,0.5,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,IV_public_outcome,III,B_restricted_Bob_pulse,1.0,0.5,0.5,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,IV_public_outcome,III,B_restricted_Bob_pulse,1.0,1.0,1.0,0.6796286782326522,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,IV_public_outcome,III,B_restricted_Bob_pulse,1.0,1.0,1.0,0.8853262454901774,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,IV_public_outcome,III,B_restricted_Bob_pulse,1.0,1.0,1.0,0.99990584474035,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,IV_public_outcome,III,B_restricted_Bob_pulse,1.0,1.0,1.0,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,IV_public_outcome,III,B_restricted_Bob_pulse,1.0,1.0,1.0,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,IV_public_outcome,III,B_restricted_Bob_pulse,1.0,1.0,1.0,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,IV_public_outcome,III,B_restricted_Bob_pulse,1.0,1.0,1.0,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,I_nonselective,I,B_restricted_Bob_pulse,1.0,0.01,0.01,0.5000001066958881,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,I_nonselective,I,B_restricted_Bob_pulse,1.0,0.01,0.01,0.5000002878469942,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,I_nonselective,I,B_restricted_Bob_pulse,1.0,0.01,0.01,0.5000009203396565,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,I_nonselective,I,B_restricted_Bob_pulse,1.0,0.01,0.01,0.5000029122866989,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,I_nonselective,I,B_restricted_Bob_pulse,1.0,0.01,0.01,0.5000092119245207,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,I_nonselective,I,B_restricted_Bob_pulse,1.0,0.01,0.01,0.5000291303805303,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,I_nonselective,I,B_restricted_Bob_pulse,1.0,0.01,0.01,0.5000921186019455,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,I_nonselective,I,B_restricted_Bob_pulse,1.0,0.1,0.1,0.5000106605955649,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,I_nonselective,I,B_restricted_Bob_pulse,1.0,0.1,0.1,0.5000287600736386,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,I_nonselective,I,B_restricted_Bob_pulse,1.0,0.1,0.1,0.5000919595101858,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,I_nonselective,I,B_restricted_Bob_pulse,1.0,0.1,0.1,0.5002909943228482,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,I_nonselective,I,B_restricted_Bob_pulse,1.0,0.1,0.1,0.50092043788179,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,I_nonselective,I,B_restricted_Bob_pulse,1.0,0.1,0.1,0.5029106005639654,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,I_nonselective,I,B_restricted_Bob_pulse,1.0,0.1,0.1,0.5092033828066962,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,I_nonselective,I,B_restricted_Bob_pulse,1.0,0.5,0.5,0.5002612295830342,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,I_nonselective,I,B_restricted_Bob_pulse,1.0,0.5,0.5,0.5007046825719992,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,I_nonselective,I,B_restricted_Bob_pulse,1.0,0.5,0.5,0.5022538966488831,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,I_nonselective,I,B_restricted_Bob_pulse,1.0,0.5,0.5,0.5071319241321361,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,I_nonselective,I,B_restricted_Bob_pulse,1.0,0.5,0.5,0.5225438400328897,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,I_nonselective,I,B_restricted_Bob_pulse,1.0,0.5,0.5,0.5709498349189774,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,I_nonselective,I,B_restricted_Bob_pulse,1.0,0.5,0.5,0.7140962014392053,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,I_nonselective,I,B_restricted_Bob_pulse,1.0,1.0,1.0,0.5009883426928493,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,I_nonselective,I,B_restricted_Bob_pulse,1.0,1.0,1.0,0.5026765396488869,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,I_nonselective,I,B_restricted_Bob_pulse,1.0,1.0,1.0,0.5085178999938101,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,I_nonselective,I,B_restricted_Bob_pulse,1.0,1.0,1.0,0.526861649747181,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,I_nonselective,I,B_restricted_Bob_pulse,1.0,1.0,1.0,0.5843887427511889,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,I_nonselective,I,B_restricted_Bob_pulse,1.0,1.0,1.0,0.7498355040704973,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,I_nonselective,I,B_restricted_Bob_pulse,1.0,1.0,1.0,0.9834670289081484,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,I_nonselective,II,B_restricted_Bob_pulse,1.0,0.01,0.01,0.5001315893713694,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,I_nonselective,II,B_restricted_Bob_pulse,1.0,0.01,0.01,0.5003239597281859,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,I_nonselective,II,B_restricted_Bob_pulse,1.0,0.01,0.01,0.5010477106056503,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,I_nonselective,II,B_restricted_Bob_pulse,1.0,0.01,0.01,0.5033203513018234,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,I_nonselective,II,B_restricted_Bob_pulse,1.0,0.01,0.01,0.510497926161928,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,I_nonselective,II,B_restricted_Bob_pulse,1.0,0.01,0.01,0.5331635371937828,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,I_nonselective,II,B_restricted_Bob_pulse,1.0,0.01,0.01,0.6037936208746446,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,I_nonselective,II,B_restricted_Bob_pulse,1.0,0.1,0.1,0.5013154907958433,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,I_nonselective,II,B_restricted_Bob_pulse,1.0,0.1,0.1,0.5032497766773432,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,I_nonselective,II,B_restricted_Bob_pulse,1.0,0.1,0.1,0.5105017767587439,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,I_nonselective,II,B_restricted_Bob_pulse,1.0,0.1,0.1,0.5331481399047758,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,I_nonselective,II,B_restricted_Bob_pulse,1.0,0.1,0.1,0.6037659487318914,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,I_nonselective,II,B_restricted_Bob_pulse,1.0,0.1,0.1,0.7972952756644898,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,I_nonselective,II,B_restricted_Bob_pulse,1.0,0.1,0.1,0.9957433759212704,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,I_nonselective,II,B_restricted_Bob_pulse,1.0,0.5,0.5,0.5065245207281652,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,I_nonselective,II,B_restricted_Bob_pulse,1.0,0.5,0.5,0.5164045464184017,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,I_nonselective,II,B_restricted_Bob_pulse,1.0,0.5,0.5,0.5519750809155864,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,I_nonselective,II,B_restricted_Bob_pulse,1.0,0.5,0.5,0.6601247498502452,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,I_nonselective,II,B_restricted_Bob_pulse,1.0,0.5,0.5,0.9041150879571092,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,I_nonselective,II,B_restricted_Bob_pulse,1.0,0.5,0.5,0.999981693688263,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,I_nonselective,II,B_restricted_Bob_pulse,1.0,0.5,0.5,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,I_nonselective,II,B_restricted_Bob_pulse,1.0,1.0,1.0,0.5126766246361661,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,I_nonselective,II,B_restricted_Bob_pulse,1.0,1.0,1.0,0.5324615282265255,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,I_nonselective,II,B_restricted_Bob_pulse,1.0,1.0,1.0,0.6004108797094599,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,I_nonselective,II,B_restricted_Bob_pulse,1.0,1.0,1.0,0.789037390836328,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,I_nonselective,II,B_restricted_Bob_pulse,1.0,1.0,1.0,0.9944470709724358,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,I_nonselective,II,B_restricted_Bob_pulse,1.0,1.0,1.0,0.9999999999999996,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,I_nonselective,II,B_restricted_Bob_pulse,1.0,1.0,1.0,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,I_nonselective,III,B_restricted_Bob_pulse,1.0,0.01,0.01,0.5007609273953507,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,I_nonselective,III,B_restricted_Bob_pulse,1.0,0.01,0.01,0.5018728181789165,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,I_nonselective,III,B_restricted_Bob_pulse,1.0,0.01,0.01,0.5060566711120631,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,I_nonselective,III,B_restricted_Bob_pulse,1.0,0.01,0.01,0.5191892198901865,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,I_nonselective,III,B_restricted_Bob_pulse,1.0,0.01,0.01,0.5604810609330286,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,I_nonselective,III,B_restricted_Bob_pulse,1.0,0.01,0.01,0.684831601007378,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,I_nonselective,III,B_restricted_Bob_pulse,1.0,0.01,0.01,0.9359773969194363,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,I_nonselective,III,B_restricted_Bob_pulse,1.0,0.1,0.1,0.5075991899100698,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,I_nonselective,III,B_restricted_Bob_pulse,1.0,0.1,0.1,0.5187180146192001,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,I_nonselective,III,B_restricted_Bob_pulse,1.0,0.1,0.1,0.5603224149777213,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,I_nonselective,III,B_restricted_Bob_pulse,1.0,0.1,0.1,0.6846535595844037,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,I_nonselective,III,B_restricted_Bob_pulse,1.0,0.1,0.1,0.9357336713390353,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,I_nonselective,III,B_restricted_Bob_pulse,1.0,0.1,0.1,0.9999992317446522,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,I_nonselective,III,B_restricted_Bob_pulse,1.0,0.1,0.1,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,I_nonselective,III,B_restricted_Bob_pulse,1.0,0.5,0.5,0.5368684734065534,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,I_nonselective,III,B_restricted_Bob_pulse,1.0,0.5,0.5,0.5904830899273047,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,I_nonselective,III,B_restricted_Bob_pulse,1.0,0.5,0.5,0.770103190721977,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,I_nonselective,III,B_restricted_Bob_pulse,1.0,0.5,0.5,0.990239779072214,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,I_nonselective,III,B_restricted_Bob_pulse,1.0,0.5,0.5,0.9999999999999232,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,I_nonselective,III,B_restricted_Bob_pulse,1.0,0.5,0.5,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,I_nonselective,III,B_restricted_Bob_pulse,1.0,0.5,0.5,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,I_nonselective,III,B_restricted_Bob_pulse,1.0,1.0,1.0,0.5687269423244615,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,I_nonselective,III,B_restricted_Bob_pulse,1.0,1.0,1.0,0.6669516956076869,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,I_nonselective,III,B_restricted_Bob_pulse,1.0,1.0,1.0,0.9167775933689712,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,I_nonselective,III,B_restricted_Bob_pulse,1.0,1.0,1.0,0.999993722025623,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,I_nonselective,III,B_restricted_Bob_pulse,1.0,1.0,1.0,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,I_nonselective,III,B_restricted_Bob_pulse,1.0,1.0,1.0,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,I_nonselective,III,B_restricted_Bob_pulse,1.0,1.0,1.0,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,matched_support_unitary,I,B_restricted_Bob_pulse,1.0,0.675,0.675,0.5006385207939339,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,matched_support_unitary,I,B_restricted_Bob_pulse,1.0,0.675,0.675,0.5016864019029776,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,matched_support_unitary,I,B_restricted_Bob_pulse,1.0,0.675,0.675,0.5052758481682704,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,matched_support_unitary,I,B_restricted_Bob_pulse,1.0,0.675,0.675,0.516636988201645,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,matched_support_unitary,I,B_restricted_Bob_pulse,1.0,0.675,0.675,0.5524699421760694,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,matched_support_unitary,I,B_restricted_Bob_pulse,1.0,0.675,0.675,0.6617061556985843,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,matched_support_unitary,I,B_restricted_Bob_pulse,1.0,0.675,0.675,0.9064254000743196,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,III_opposite_A1,III,B_restricted_Bob_pulse,1.0,3.625,3.625,0.7674688633544084,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,III_opposite_A1,III,B_restricted_Bob_pulse,1.0,3.625,3.625,0.9646613473267653,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,III_opposite_A1,III,B_restricted_Bob_pulse,1.0,3.625,3.625,0.9999999970765912,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,III_opposite_A1,III,B_restricted_Bob_pulse,1.0,3.625,3.625,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,III_opposite_A1,III,B_restricted_Bob_pulse,1.0,3.625,3.625,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,III_opposite_A1,III,B_restricted_Bob_pulse,1.0,3.625,3.625,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,III_opposite_A1,III,B_restricted_Bob_pulse,1.0,3.625,3.625,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000
+B,matched_support_unitary,I,B_restricted_Bob_pulse,1.0,66.7916666666665,66.7916666666665,0.5698907552802601,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1
+B,matched_support_unitary,I,B_restricted_Bob_pulse,1.0,66.7916666666665,66.7916666666665,0.6698386199327829,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10
+B,matched_support_unitary,I,B_restricted_Bob_pulse,1.0,66.7916666666665,66.7916666666665,0.920204888729782,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100
+B,matched_support_unitary,I,B_restricted_Bob_pulse,1.0,66.7916666666665,66.7916666666665,0.9999955763905926,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000
+B,matched_support_unitary,I,B_restricted_Bob_pulse,1.0,66.7916666666665,66.7916666666665,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",10000
+B,matched_support_unitary,I,B_restricted_Bob_pulse,1.0,66.7916666666665,66.7916666666665,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",100000
+B,matched_support_unitary,I,B_restricted_Bob_pulse,1.0,66.7916666666665,66.7916666666665,1.0,"Fixed accessible even pulse, with H and Alice subsystem unchanged",1000000

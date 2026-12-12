@@ -16,7 +16,7 @@ def pauli_on_site(op: scipy.sparse.csr_matrix, site: int, n_qubits: int) -> scip
     I=paulis["I"]
     chain=[I]*n_qubits
     chain[site]=op
-    result=reduce(scipy.sparse.kron,chain)
+    result=reduce(lambda left, right: scipy.sparse.kron(left, right, format='csr'), chain)
     return result
 
 def jw_string(site: int, op: str, n_qubits: int) -> csr_matrix:
@@ -24,7 +24,9 @@ def jw_string(site: int, op: str, n_qubits: int) -> csr_matrix:
     I, Z = paulis["I"], paulis["Z"]
     terminal = paulis[op]
     chain = [Z if k < site else (terminal if k == site else I) for k in range(n_qubits)]
-    return reduce(scipy.sparse.kron, chain)
+    # Keep Pauli strings sparse throughout: the default dense-block format can
+    # turn subsequent products of Majoranas into dense-block multiplications.
+    return reduce(lambda left, right: scipy.sparse.kron(left, right, format='csr'), chain)
 
 
 def majorana_operators(n_qubits:int) -> list[scipy.sparse.csr_matrix]:

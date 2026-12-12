@@ -1,0 +1,27 @@
+{
+  "dynamics": "SYK",
+  "candidate": "D",
+  "clock": 0.575,
+  "copies": 1000,
+  "access": "all_accessible",
+  "announcements": "keep genuine m",
+  "accessible_CQ_D_upper": 0.01876851718703097,
+  "forced_correct_honest": 0.9522998043570561,
+  "crossed_accept_lower": 0.931231482812969,
+  "binding_violation_lower": 0.8812314828129688,
+  "consistency_epsilon_lower": 0.883531287170025,
+  "transcript_scope": "fixed c, public iid swaps included in the state; bounds on averaged correctness",
+  "archived_SDP_lower": 0.9000952212020252,
+  "archived_SDP_upper": 0.9015553103659562,
+  "continuous_passive_lock": 0.5654166666666667,
+  "absolute_errors": {
+    "accessible_CQ_D_upper": 0.0,
+    "forced_correct_honest": 0.0,
+    "crossed_accept_lower": 0.0,
+    "binding_violation_lower": 0.0,
+    "consistency_epsilon_lower": 0.0,
+    "archived_sdp_dual": 0.0,
+    "archived_sdp_primal": 3.3306690738754696e-16,
+    "continuous_passive_lock": 0.0
+  }
+}

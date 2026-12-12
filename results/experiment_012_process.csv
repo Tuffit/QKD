@@ -1,0 +1,4 @@
+key,dynamics,candidate,first_clock,clock,copies,scope,P_guess_lower,P_guess_upper_restricted,primal_dual_gap,solver_status
+SYK_0.003440213263_occupation,SYK,A,0.0017201066315,0.003440213263,1,"one coherent QND occupation probe with memory, final occupation readout; upper is for this class only",0.4999999999999996,0.5000000000065404,6.54090202168503e-12,optimal
+quadratic_0.006749448574_occupation,quadratic,A,0.003374724287,0.006749448574,1,"one coherent QND occupation probe with memory, final occupation readout; upper is for this class only",0.49999999999999994,0.5000000000470268,4.702690064072015e-11,optimal
+decoupled_0.004306717068_occupation,decoupled,A,0.002153358534,0.004306717068,1,"one coherent QND occupation probe with memory, final occupation readout; upper is for this class only",0.4999999999999997,0.5,3.4432981884104056e-16,optimal

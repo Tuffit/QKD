@@ -1,0 +1,69 @@
+suite,dynamics,clock,access,copies,method,lower,upper
+reference,SYK,0.0,I,1000,passive accessible algebra,0.5,0.5
+reference,SYK,0.0,II,1000,passive accessible algebra,0.5000000000000173,0.5
+reference,SYK,0.0,full deposit,1,global Helstrom,0.9999999999999978,0.9999999999999978
+reference,SYK,0.575,I,1000,passive accessible algebra,0.504880866122328,0.5072652802131541
+reference,SYK,0.575,II,1000,passive accessible algebra,0.6060714008587442,0.7349737581266644
+reference,SYK,0.575,full deposit,1,global Helstrom,0.999999999999998,0.999999999999998
+reference,SYK,0.575,I,1000,"one parity-preserving bilinear pulse, then Helstrom",0.5066566563275998,
+local_keys,SYK,0.0,I,1000,passive accessible algebra,0.5,0.5
+local_keys,SYK,0.0,II,1000,passive accessible algebra,0.5000000000000169,0.5
+local_keys,SYK,0.0,full deposit,1,global Helstrom,0.9993986690115427,0.9993986690115427
+local_keys,SYK,0.575,I,1000,passive accessible algebra,0.5051672939764608,0.5076752584844663
+local_keys,SYK,0.575,II,1000,passive accessible algebra,0.6064080034144037,0.735105107467876
+local_keys,SYK,0.575,full deposit,1,global Helstrom,0.9993986690115431,0.9993986690115431
+local_keys,SYK,0.575,I,1000,"one parity-preserving bilinear pulse, then Helstrom",0.5070501948943191,
+masked_keys,SYK,0.0,I,1000,passive accessible algebra,0.5,0.5
+masked_keys,SYK,0.0,II,1000,passive accessible algebra,0.5000000000000133,0.5
+masked_keys,SYK,0.0,full deposit,1,global Helstrom,0.9998606752718232,0.9998606752718232
+masked_keys,SYK,0.575,I,1000,passive accessible algebra,0.5037893349165187,0.5059173333308468
+masked_keys,SYK,0.575,II,1000,passive accessible algebra,0.5877241607876171,0.6870801351258906
+masked_keys,SYK,0.575,full deposit,1,global Helstrom,0.9998606752718229,0.9998606752718229
+masked_keys,SYK,0.575,I,1000,"one parity-preserving bilinear pulse, then Helstrom",0.5037690915783184,
+reference,quadratic,0.0,I,1000,passive accessible algebra,0.5,0.5
+reference,quadratic,0.0,II,1000,passive accessible algebra,0.5000000000000147,0.5
+reference,quadratic,0.0,full deposit,1,global Helstrom,0.9999999999999986,0.9999999999999986
+reference,quadratic,0.575,I,1000,passive accessible algebra,0.5000337064353317,0.5000433176737796
+reference,quadratic,0.575,II,1000,passive accessible algebra,0.588406200966759,0.7089314557262136
+reference,quadratic,0.575,full deposit,1,global Helstrom,0.9999999999999984,0.9999999999999984
+reference,quadratic,0.575,I,1000,"one parity-preserving bilinear pulse, then Helstrom",0.5000321628648209,
+local_keys,quadratic,0.0,I,1000,passive accessible algebra,0.5,0.5
+local_keys,quadratic,0.0,II,1000,passive accessible algebra,0.5000000000000147,0.5
+local_keys,quadratic,0.0,full deposit,1,global Helstrom,0.9993986690115434,0.9993986690115434
+local_keys,quadratic,0.575,I,1000,passive accessible algebra,0.5000311875552526,0.500040180155017
+local_keys,quadratic,0.575,II,1000,passive accessible algebra,0.5897419298527801,0.712344318095658
+local_keys,quadratic,0.575,full deposit,1,global Helstrom,0.9993986690115433,0.9993986690115433
+local_keys,quadratic,0.575,I,1000,"one parity-preserving bilinear pulse, then Helstrom",0.5000301062346827,
+masked_keys,quadratic,0.0,I,1000,passive accessible algebra,0.5,0.5
+masked_keys,quadratic,0.0,II,1000,passive accessible algebra,0.5,0.5
+masked_keys,quadratic,0.0,full deposit,1,global Helstrom,0.9998606752718238,0.9998606752718238
+masked_keys,quadratic,0.575,I,1000,passive accessible algebra,0.5000330462253053,0.5000421166602576
+masked_keys,quadratic,0.575,II,1000,passive accessible algebra,0.5799110262309353,0.6743220847406214
+masked_keys,quadratic,0.575,full deposit,1,global Helstrom,0.9998606752718237,0.9998606752718237
+masked_keys,quadratic,0.575,I,1000,"one parity-preserving bilinear pulse, then Helstrom",0.5000319883519534,
+reference,decoupled,0.0,I,1000,passive accessible algebra,0.5,0.5
+reference,decoupled,0.0,II,1000,passive accessible algebra,0.5000000000000177,0.5
+reference,decoupled,0.0,full deposit,1,global Helstrom,0.9999999999999982,0.9999999999999982
+reference,decoupled,0.575,I,1000,passive accessible algebra,0.5,0.5
+reference,decoupled,0.575,II,1000,passive accessible algebra,0.5000000000000173,0.5
+reference,decoupled,0.575,full deposit,1,global Helstrom,0.9999999999999982,0.9999999999999982
+reference,decoupled,0.575,I,1000,"one parity-preserving bilinear pulse, then Helstrom",0.5000000000000173,
+local_keys,decoupled,0.0,I,1000,passive accessible algebra,0.5,0.5
+local_keys,decoupled,0.0,II,1000,passive accessible algebra,0.5000000000000189,0.5
+local_keys,decoupled,0.0,full deposit,1,global Helstrom,0.9993986690115434,0.9993986690115434
+local_keys,decoupled,0.575,I,1000,passive accessible algebra,0.5,0.5
+local_keys,decoupled,0.575,II,1000,passive accessible algebra,0.5000000000000189,0.5
+local_keys,decoupled,0.575,full deposit,1,global Helstrom,0.999398669011543,0.999398669011543
+local_keys,decoupled,0.575,I,1000,"one parity-preserving bilinear pulse, then Helstrom",0.5000000000000197,
+masked_keys,decoupled,0.0,I,1000,passive accessible algebra,0.5,0.5
+masked_keys,decoupled,0.0,II,1000,passive accessible algebra,0.5000000000000133,0.5
+masked_keys,decoupled,0.0,full deposit,1,global Helstrom,0.9998606752718235,0.9998606752718235
+masked_keys,decoupled,0.575,I,1000,passive accessible algebra,0.5,0.5
+masked_keys,decoupled,0.575,II,1000,passive accessible algebra,0.5000000000000133,0.5
+masked_keys,decoupled,0.575,full deposit,1,global Helstrom,0.9998606752718238,0.9998606752718238
+masked_keys,decoupled,0.575,I,1000,"one parity-preserving bilinear pulse, then Helstrom",0.5,
+reference,SYK,0.575,I,1000,passive,0.5048808661223312,
+reference,SYK,0.575,I,1000,two_projective,0.5019585126140601,
+reference,SYK,0.575,I,1000,three_adaptive_projective,0.501422183540494,
+reference,SYK,0.575,I,1000,three_adaptive_weak,0.5047011436193749,
+reference,SYK,0.575,I,1000,coherent_memory,0.5055873298350019,
