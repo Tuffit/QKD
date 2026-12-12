@@ -1,0 +1,13 @@
+candidate,K,retained,clock,strategy,achievable
+A,8,6,0.575,disclosed audit bit,1.0
+A,1000,900,0.575,disclosed audit bit,1.0
+A,1100,1000,0.575,disclosed audit bit,1.0
+B,8,6,0.575,fixed pad bilinear pulse then Helstrom on retained,0.5005240749359481
+B,1000,900,0.575,fixed pad bilinear pulse then Helstrom on retained,0.5066882511907049
+B,1100,1000,0.575,fixed pad bilinear pulse then Helstrom on retained,0.5070501948943191
+C,8,6,0.575,fixed pad bilinear pulse then Helstrom on retained,0.5005240749359481
+C,1000,900,0.575,fixed pad bilinear pulse then Helstrom on retained,0.5066882511907049
+C,1100,1000,0.575,fixed pad bilinear pulse then Helstrom on retained,0.5070501948943191
+D,8,6,0.575,fixed pad bilinear pulse then Helstrom on retained,0.5005240749359481
+D,1000,900,0.575,fixed pad bilinear pulse then Helstrom on retained,0.5066882511907049
+D,1100,1000,0.575,fixed pad bilinear pulse then Helstrom on retained,0.5070501948943191

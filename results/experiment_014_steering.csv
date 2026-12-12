@@ -1,0 +1,2 @@
+dynamics,scope,p0_joint,p1_joint,lower,upper,gap,status
+SYK,"fixed public audited site; physical 2x2 pad span, no postselection",0.9052844048920199,0.9052844338487567,0.8105688387407766,0.8105688838178553,4.507707873635525e-08,optimal

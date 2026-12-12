@@ -1,0 +1,13 @@
+K,audit,global_commitment,committed_shares_opposite,physical_global_opposite,audit_digests,global_digest,early_retained_relation,opposite_global_digest_valid,role_swap_valid,salt_used_by_force
+4,"0,1",e73b50733b2b574373072cf35120fb3b59030a750917e83da8ca2bb2964a0140,False,True,True,True,True,False,False,False
+4,"0,2",e73b50733b2b574373072cf35120fb3b59030a750917e83da8ca2bb2964a0140,False,True,True,True,True,False,False,False
+4,"0,3",e73b50733b2b574373072cf35120fb3b59030a750917e83da8ca2bb2964a0140,False,True,True,True,True,False,False,False
+4,"1,2",e73b50733b2b574373072cf35120fb3b59030a750917e83da8ca2bb2964a0140,False,True,True,True,True,False,False,False
+4,"1,3",e73b50733b2b574373072cf35120fb3b59030a750917e83da8ca2bb2964a0140,False,True,True,True,True,False,False,False
+4,"2,3",e73b50733b2b574373072cf35120fb3b59030a750917e83da8ca2bb2964a0140,False,True,True,True,True,False,False,False
+4,"0,1",4810efe851a7a30848baba56b74498d4b4cb36b9abb797918c6de307867ad576,True,True,True,True,False,False,False,False
+4,"0,2",4810efe851a7a30848baba56b74498d4b4cb36b9abb797918c6de307867ad576,True,True,True,True,False,False,False,False
+4,"0,3",4810efe851a7a30848baba56b74498d4b4cb36b9abb797918c6de307867ad576,True,True,True,True,False,False,False,False
+4,"1,2",4810efe851a7a30848baba56b74498d4b4cb36b9abb797918c6de307867ad576,True,True,True,True,False,False,False,False
+4,"1,3",4810efe851a7a30848baba56b74498d4b4cb36b9abb797918c6de307867ad576,True,True,True,True,False,False,False,False
+4,"2,3",4810efe851a7a30848baba56b74498d4b4cb36b9abb797918c6de307867ad576,True,True,True,True,False,False,False,False
