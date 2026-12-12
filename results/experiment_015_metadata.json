@@ -1,0 +1,24 @@
+{
+  "revision": "34a5c8099cf4a4fbb7c65b87b36fb81c8f377a8e",
+  "seeds": [
+    7,
+    1301,
+    1302
+  ],
+  "composite_preparations": 1000,
+  "growth_rows": 972,
+  "readout_rows": 324,
+  "validation": {
+    "initial_basis_word": 3.3306690738754696e-16,
+    "parseval": 7.66053886991358e-15,
+    "Hermitian_coefficients": 1.1102230246251565e-16,
+    "parity": 3.8437965656703385e-29,
+    "commutator_projection": 9.992007221626409e-16,
+    "quadratic_generator": 6.938893903907228e-18,
+    "quadratic_degree": 4.4501435117244563e-29,
+    "quadratic_wedge": 3.05907061766238e-16,
+    "decoupled_opposite_support": 9.340400521419408e-29,
+    "archived_release": 1.0103029524088925e-14
+  },
+  "scope": "fixed 16-Majorana timed pad, reference state inputs, exact density reductions and infinite-temperature operator statistics"
+}
