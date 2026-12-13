@@ -1,0 +1,276 @@
+{
+  "revision": "a657fc7d94c491b9a799e37716b4a6a0062ce6c6",
+  "validation": {
+    "018_archive": 0.0,
+    "017_archive": 0.0,
+    "systematic_rank": 0.0,
+    "diameter_exact": 0.0,
+    "erasure_rank": 0.0,
+    "decoder_outcome_partition": 0.0,
+    "full_Fock_link_norm": 6.661338147750939e-16,
+    "complement_equality": 0.0,
+    "preparation_odd": 0.0,
+    "joint_product_norm": 8.881784197001252e-16,
+    "joint_exact_cq": 6.661338147750939e-16,
+    "joint_exact_pair": 8.881784197001252e-16,
+    "joint_passive_below_active": 8.881784197001252e-16,
+    "joint_active_below_proof": 1.0496030999048456e-16,
+    "joint_instrument_normalization": 3.1086244689504383e-15,
+    "capture_mem_density": 0.0,
+    "capture_mem_stability": 0.0,
+    "unconditional_vs_guesses": 0.0,
+    "canonical_roundtrip": 0.0,
+    "all_sizes_PST": 1.3766765505351941e-14,
+    "full_link_cap": 0.0,
+    "complete_crossing": 5.119460411151522e-12,
+    "independent_complete_crossing": 1.844080443902385e-12,
+    "analytic_uncoded_clock": 9.325162864115555e-11,
+    "certified_endpoint": 1.609823385706477e-14,
+    "017_general_endpoint": 6.63358257213531e-15,
+    "parasite_full_device": 3.0470919722553865e-15,
+    "parasite_hybrid": 3.0470919722553865e-15,
+    "channel_or_cap_residual": 3.2208680167400416e-11,
+    "channel_normalization": 1.1102230246251565e-16,
+    "reliability_normalization": 2.220446049250313e-16,
+    "block_union_bound": 0.0,
+    "symbol_union_bound": 0.0
+  },
+  "tolerance": 1e-08,
+  "runtime_s": 29.02502263599999,
+  "precision": "float64 and complex128",
+  "python": "3.11.0",
+  "numpy": "2.1.0",
+  "scipy": "1.14.0",
+  "matplotlib": "3.11.2",
+  "gmax": 1.0,
+  "hbar": 1.0,
+  "payloads": [
+    1,
+    8,
+    32,
+    64,
+    128,
+    256,
+    257,
+    512
+  ],
+  "lengths": [
+    4,
+    8,
+    16,
+    24,
+    32,
+    48,
+    64,
+    96,
+    128
+  ],
+  "targets": [
+    0.95,
+    0.99,
+    0.999,
+    0.9999
+  ],
+  "eps_pair": [
+    0.1,
+    0.02,
+    0.01,
+    0.001,
+    1e-06
+  ],
+  "codes": [
+    "uncoded",
+    "repeat2",
+    "repeat3",
+    "repeat5",
+    "parity8",
+    "hamming4"
+  ],
+  "physical_hopping": "two identical rails, full link norm 2*|J|",
+  "heldout_seeds": [
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "robust_lengths": [
+    8,
+    32,
+    64,
+    128
+  ],
+  "robust_payloads": [
+    32,
+    128,
+    256,
+    257,
+    512
+  ],
+  "scenarios": [
+    [
+      "links",
+      [
+        0.001,
+        0.005,
+        0.01,
+        0.02,
+        0.05,
+        0.1
+      ]
+    ],
+    [
+      "onsite",
+      [
+        0.01,
+        0.05
+      ]
+    ],
+    [
+      "clock",
+      [
+        0.001,
+        0.005,
+        0.01,
+        0.02
+      ]
+    ],
+    [
+      "calibration",
+      [
+        0.005,
+        0.02
+      ]
+    ],
+    [
+      "preparation",
+      [
+        0.001,
+        0.01
+      ]
+    ],
+    [
+      "detector",
+      [
+        0.001,
+        0.01
+      ]
+    ],
+    [
+      "particle loss",
+      [
+        0.001,
+        0.005
+      ]
+    ],
+    [
+      "dephasing",
+      [
+        0.001,
+        0.005
+      ]
+    ],
+    [
+      "parasitic",
+      [
+        0.0001,
+        0.001,
+        0.005
+      ]
+    ],
+    [
+      "shared preparation fault",
+      [
+        0.001,
+        0.01
+      ]
+    ],
+    [
+      "shared detector fault",
+      [
+        0.001,
+        0.01
+      ]
+    ]
+  ],
+  "link_levels": [
+    0.001,
+    0.005,
+    0.01,
+    0.02,
+    0.05,
+    0.1
+  ],
+  "reschedule_grid": [
+    0.85,
+    1.15,
+    61
+  ],
+  "ideal_plot_grid": "153 full-period samples, 241 samples near first perfect transfer, exact recovery-window endpoints",
+  "joint_scope": "two L=2 chains, product Fock snapshots and selected joint boundary instruments",
+  "demo_seeds": [
+    20020,
+    20021
+  ],
+  "parasitic_per_chain_norm": [
+    0.0,
+    1e-09,
+    1e-08,
+    1e-07,
+    1e-06,
+    1e-05,
+    0.0001,
+    0.001,
+    0.005,
+    0.01
+  ],
+  "stress": "independent ternary probability (.998001,.000999,.001) at frozen clock",
+  "table_rows": {
+    "ideal": 8640,
+    "curves": 4812,
+    "robust": 6600,
+    "channel_draws": 1690,
+    "parasites": 720,
+    "pareto": 576,
+    "joint": 144,
+    "archive": 2,
+    "demo": 12
+  },
+  "figures": [
+    "experiment_020_figures/01_architecture.pdf",
+    "experiment_020_figures/01_architecture.png",
+    "experiment_020_figures/02_correctness.pdf",
+    "experiment_020_figures/02_correctness.png",
+    "experiment_020_figures/03_security.pdf",
+    "experiment_020_figures/03_security.png",
+    "experiment_020_figures/04_transition.pdf",
+    "experiment_020_figures/04_transition.png",
+    "experiment_020_figures/05_codes.pdf",
+    "experiment_020_figures/05_codes.png",
+    "experiment_020_figures/06_disorder.pdf",
+    "experiment_020_figures/06_disorder.png",
+    "experiment_020_figures/07_parasitic.pdf",
+    "experiment_020_figures/07_parasitic.png",
+    "experiment_020_figures/08_pareto.pdf",
+    "experiment_020_figures/08_pareto.png"
+  ]
+}
