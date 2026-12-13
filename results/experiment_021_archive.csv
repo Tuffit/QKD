@@ -1,0 +1,16 @@
+reference,observable,archived,replay,method
+014 projective GHZ reference,accept and force opposite,1.0,1.000000000000008,minimum over six subsets using archived effects compressed to the two-dimensional witness
+014 parity-cat audit,admit,0.9500000000000015,0.9500000000000015,archived parity effect on the audited pair of a three-register cat witness
+014 collective bound,all snapshot verifiers gap lower,0.8342557873475512,,historical value only
+012 collective bound,consistency gap lower,0.883531287170025,,historical value only
+013 collective bound,consistency gap lower,0.8827313472820107,,historical value only
+020 uncoded ideal,Tcert,54.472967591611805,54.472967591611805,"same chain, encoding and decoder"
+020 uncoded ideal,Tcomplete95,100.41705190701,100.41705190701,"same chain, encoding and decoder"
+020 uncoded ideal,nominal_complete,1.0,1.0,"same chain, encoding and decoder"
+020 uncoded shared inversion,complete,0.99,0.99,"condition on the common fault, then decode"
+020 uncoded shared inversion,undetected,0.01,0.01,"condition on the common fault, then decode"
+020 hamming4 ideal,Tcert,53.87360161939308,53.87360161939308,"same chain, encoding and decoder"
+020 hamming4 ideal,Tcomplete95,98.50611959680379,98.50611959680379,"same chain, encoding and decoder"
+020 hamming4 ideal,nominal_complete,1.0,1.0,"same chain, encoding and decoder"
+020 hamming4 shared inversion,complete,0.99,0.99,"condition on the common fault, then decode"
+020 hamming4 shared inversion,undetected,0.01,0.01,"condition on the common fault, then decode"

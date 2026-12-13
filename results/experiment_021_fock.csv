@@ -1,0 +1,6 @@
+test,source_only,full_projector,parity_only,exact_release,full_state_dimension
+honest,1.0,1.0,1.0,0.9999999999999993,16
+inverted,0.0,0.0,1.0,0.0,16
+extra background two excitations,1.0,0.0,1.0,1.0000000000000004,16
+extra source excitation plus background,0.0,0.0,1.0,0.0,16
+wrong codeword symbol,0.0,0.0,1.0,0.0,16

@@ -1,0 +1,8 @@
+architecture,ideal_K4_joint_upper,early_classical_TV,trust,demonstrated_witness_joint
+"Masked exact PST, uncoded or Hamming",0.16666666666666666,0.0,"fixed ideal labels, authenticated router, initialized bulk, clock, isolation and ideal detectors",
+Unmasked exact PST,0.16666666666666666,1.0,same physical assumptions with preimage disclosure at audit,
+014 projective GHZ witness,,0.0,"archival parity control invariant under global inversion, with TV for clear audit messages alone",1.0
+No physical admission,,0.0,"ideal fixed labels alone, no link to physical state",1.0
+Trusted full preparation,0.0,0.0,"trusted plaintext preparation and ideal functionality, isolated PST transfer",
+012 operator controls,,,protected custody with a verification effect that can pass an inconsistent preparation,
+013 preparation-key controls,,,voluntary preparation key can disagree with the unverified physical deposit,

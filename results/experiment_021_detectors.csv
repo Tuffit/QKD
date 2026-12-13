@@ -1,0 +1,7 @@
+code,scenario,audit_accepts,decision,distinct_valid,rejected
+uncoded,all outputs inverted,True,failed,0,2
+uncoded,honest audit detector inversion,False,recovered,1,0
+uncoded,inverted physical symbols with inverted audit detector,True,failed,0,2
+hamming4,all outputs inverted,True,failed,0,2
+hamming4,honest audit detector inversion,False,recovered,1,0
+hamming4,inverted physical symbols with inverted audit detector,True,failed,0,2

@@ -1,0 +1,27 @@
+code,test,audit_accepts,membership_on_inspected,retained_attempted,scope,decision,distinct_valid,rejected
+uncoded,honest,True,True,2,release counterfactual if audit aborts,recovered,1,0
+uncoded,valid alternate codewords,False,True,2,release counterfactual if audit aborts,failed,0,2
+uncoded,one valid alternate codeword,True,True,2,release counterfactual if audit aborts,recovered,1,1
+uncoded,wrong or erased symbol,True,True,2,release counterfactual if audit aborts,recovered,1,1
+uncoded,erasure on every source,False,False,2,release counterfactual if audit aborts,failed,0,2
+uncoded,all outputs inverted,True,True,2,release counterfactual if audit aborts,failed,0,2
+uncoded,honest audit detector inversion,False,True,2,release counterfactual if audit aborts,recovered,1,0
+uncoded,inverted physical symbols with inverted audit detector,True,True,2,release counterfactual if audit aborts,failed,0,2
+uncoded,intentionally nonbinding validator,,,,forced-decoder unit control,binding failure,2,0
+hamming4,honest,True,True,2,release counterfactual if audit aborts,recovered,1,0
+hamming4,valid alternate codewords,False,True,2,release counterfactual if audit aborts,failed,0,2
+hamming4,one valid alternate codeword,True,True,2,release counterfactual if audit aborts,recovered,1,1
+hamming4,wrong or erased symbol,True,True,2,release counterfactual if audit aborts,recovered,1,0
+hamming4,erasure on every source,False,False,2,release counterfactual if audit aborts,recovered,1,0
+hamming4,all outputs inverted,True,True,2,release counterfactual if audit aborts,failed,0,2
+hamming4,honest audit detector inversion,False,False,2,release counterfactual if audit aborts,recovered,1,0
+hamming4,inverted physical symbols with inverted audit detector,True,True,2,release counterfactual if audit aborts,failed,0,2
+hamming4,intentionally nonbinding validator,,,,forced-decoder unit control,binding failure,2,0
+both,second challenge,,,,software transcript guard,blocked by transcript guard,,
+both,cross-opening,,,,software transcript guard,blocked by transcript guard,,
+both,false mask,,,,software transcript guard,blocked by transcript guard,,
+both,identifier swap,,,,software transcript guard,blocked by transcript guard,,
+both,duplicate identifier,,,,software transcript guard,blocked by transcript guard,,
+both,retained source inspection,,,,software transcript guard,blocked by transcript guard,,
+both,refusal,,,,software transcript guard,incomplete and not accepted,,
+both,postchallenge substitution,,,,authenticated physical custody assumption,excluded by the ideal router model,,
