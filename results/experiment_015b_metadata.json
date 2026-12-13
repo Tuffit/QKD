@@ -1,0 +1,86 @@
+{
+  "revision": "752f45b7beccb02ccf0eae11cdf7156b10621d59",
+  "heldout_seeds": [
+    37,
+    41,
+    43,
+    47,
+    53,
+    59,
+    61,
+    67,
+    71,
+    73,
+    79,
+    83,
+    89,
+    97,
+    101,
+    103,
+    107,
+    109,
+    113,
+    127
+  ],
+  "preliminary_seed": 7,
+  "preliminary_strengths": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "heldout_strengths": [
+    0.0,
+    0.5,
+    1.0
+  ],
+  "fixed_access": "I: 12,13,14,15",
+  "thresholds": {
+    "passive": 0.51,
+    "decoding": 0.95,
+    "duration": 0.5
+  },
+  "archived_profile_009_copies": 100000,
+  "profile_015_pad_only_copies": 1000,
+  "rms_target": "centered SYK Hilbert-Schmidt RMS for same profile and seed",
+  "global_clock_control": "uniform scaling of original H on mapped sample times",
+  "heldout_certificates": "not computed; held-out statistics use sampled passive bounds",
+  "fixed_fit": "009 seed 7 uses original grid/search; others first two windows, offsets 0 and .125",
+  "validation": {
+    "009_archive": 0.0,
+    "015_archive": 0.0,
+    "density_psd": 0.0,
+    "density_hermiticity": 2.7755575615628914e-17,
+    "fidelity_procrustes": 1.3673957799387182e-15,
+    "cq_normalization": 6.661338147750939e-15,
+    "helstrom_rule": 1.3600232051658168e-15,
+    "transcript_contractivity": 1.1102230246251565e-16,
+    "inter_side_coefficients": 1.9081958235744878e-17,
+    "prepared_input_unchanged": 0.0,
+    "operator_parseval": 1.5543122344752192e-15,
+    "inside_subset_of_touch": 0.0,
+    "transition_reconstruction": 8.674928418906498e-12,
+    "moment_parseval": 4.440892098500626e-16,
+    "between_sample_bound": 0.0,
+    "matched_rms": 2.7200464103316335e-15
+  },
+  "rows": {
+    "archive": 5,
+    "paired_reference": 3,
+    "sweep": 260,
+    "operators": 1049,
+    "curves": 18180,
+    "certificates": 1800,
+    "clock_only": 130,
+    "heldout_pairs": 34,
+    "prediction": 56
+  },
+  "runtime_seconds": 55.469232245,
+  "figures": [
+    "experiment_015b_interaction.png",
+    "experiment_015b_growth_vs_access.png",
+    "experiment_015b_energy_timing.png",
+    "experiment_015b_heldout.png"
+  ]
+}
