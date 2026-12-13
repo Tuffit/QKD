@@ -1,0 +1,9 @@
+case,observation,scope
+public main hash,"one of two known preimages matches, TV=1",before challenge
+one public retained masked-value receipt and its opened mask,"one of two known preimages matches, TV=1",main digest withheld from the test
+hash disconnect after admission,recovered,257-bit Hamming black-box execution
+ideal disconnect after admission,recovered,257-bit Hamming black-box execution
+session namespace,same identifier admitted by a different registry,outside one persistent supervisor
+all retained outputs erased,failed,ideal comparator has the correct private witness
+large binary64 clock origin,"origin=2^61, elapsed=0.0, released=True","numerical scheduling counterexample in 022, outside exact real clock"
+secret-dependent voluntary delivery,"flags=[False, True] at t=1, TV=1","outside common side information, includes a voluntary disclosure in one world"

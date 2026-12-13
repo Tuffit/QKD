@@ -1,0 +1,5 @@
+width,n,minimum,diameter,full_rank_masks,full_rank_outside_radius,ternary_patterns,accepted_patterns,all_inverted_index,decoder_mismatches,encoder_mismatches
+1,5,4,4,30,4,243,102,1,0,0
+2,6,4,4,54,12,729,312,-1,0,0
+3,7,4,4,92,28,2187,904,-1,0,0
+4,8,4,8,149,56,6561,2512,15,0,0

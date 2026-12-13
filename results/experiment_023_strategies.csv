@@ -1,0 +1,22 @@
+model,strategy,L,copies,time,observed,bound,trials,scope,max_off_input_number_weight,fermionic_reference_modes,optimizer_converged
+017 ordered pulses,forward,3,1,0.5,0.00024160938097419736,0.25,1,in scope,,,
+017 ordered pulses,reverse,3,1,0.5,0.0,0.0,1,in scope,,,
+017/018 bypass,retained source visible,3,1,0.0,1.0,0.0,1,outside access model,,,
+017 ordered local path,opposite Z inputs,3,1,0.001,1.9999986666670214e-06,2e-06,1,in scope,,,
+017 ordered local path,opposite Z inputs,3,1,0.1,0.019867021714736942,0.020000000000000004,1,in scope,,,
+isolation direct perturbation,opposite Z inputs,3,1,0.001,0.0019999986666669333,0.002,1,perturbation bound only,,,
+isolation direct perturbation,opposite Z inputs,3,1,0.1,0.19866933079506124,0.2,1,perturbation bound only,,,
+018 quadratic bulk,passive,2,1,0.33,0.026978828235806527,0.33,1,in scope,,1,
+018 quadratic bulk,projective,2,1,0.33,0.026978828235806527,0.33,1,in scope,,1,
+018 quadratic bulk,"joint even pulses, coherent memory and adaptive readout",2,1,0.33,0.017911937994354143,0.33,160,in scope,0.9773806136849696,1,
+018 quadratic bulk,optimized pair rotations and feedback,2,1,0.33,0.02697882811519136,0.33,425,in scope,,1,False
+018 quadratic bulk,passive,3,1,1.148912529307606,0.024374176976063956,0.33,1,in scope,,1,
+018 quadratic bulk,projective,3,1,1.148912529307606,0.024374176976063956,0.33,1,in scope,,1,
+018 quadratic bulk,"joint even pulses, coherent memory and adaptive readout",3,1,1.148912529307606,0.022229948712779765,0.33,160,in scope,0.9684090383060421,1,
+018 quadratic bulk,optimized pair rotations and feedback,3,1,1.148912529307606,0.02437417695252774,0.33,446,in scope,,1,False
+018 quadratic bulk,passive,2,2,0.165,0.013535529385777886,0.33,1,in scope,,0,
+018 quadratic bulk,projective,2,2,0.165,0.013535529385777791,0.33,1,in scope,,0,
+018 quadratic bulk,"joint even pulses, coherent memory and adaptive readout",2,2,0.165,0.006898523864953055,0.33,160,in scope,0.9933683488100976,0,
+017 pairing in protected bulk,passive,3,1,0.406201920231798,0.00041639909550055486,0.33000000000000007,1,017 only,,0,
+017 pairing in protected bulk,projective,3,1,0.406201920231798,0.0004165777247442121,0.33000000000000007,1,017 only,,0,
+017 pairing in protected bulk,"joint even pulses, coherent memory and adaptive readout",3,1,0.406201920231798,0.00032593632934054554,0.33000000000000007,160,017 only,0.9318275604143323,0,

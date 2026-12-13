@@ -1,0 +1,5 @@
+case,accept,correct_if_read,joint_bad_on_flag,model
+"honest, shared detector inversion",True,False,True,one common flag with fixed inversion pattern
+"inverted deposit, audit-only inversion",True,False,True,one common flag with fixed inversion pattern
+"inverted deposit, both detectors inverted",True,True,False,one common flag with fixed inversion pattern
+shared preparation inversion,False,False,False,one common flag with fixed inversion pattern
