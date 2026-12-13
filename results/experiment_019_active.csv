@@ -1,0 +1,1306 @@
+model,length,majoranas_per_cell,strength,family,geometry,placement,preparation,seed,clock,strategy,guess,rigorous_upper,retained_record_bits,retained_qubits
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.0,single occupation,0.5,0.5,1,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.0,repeated projective,0.5,0.5,2,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.0,adaptive occupation and parity,0.5,0.5,2,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.0,boundary pulse,0.5,0.5,0,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.0,coherent memory,0.5,0.5,0,1
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.02000000000000001,single occupation,0.5000499983333556,0.51,1,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.02000000000000001,repeated projective,0.5000166659876645,0.51,2,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.02000000000000001,adaptive occupation and parity,0.5000277769341676,0.51,2,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.02000000000000001,boundary pulse,0.5000409810348304,0.51,0,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.02000000000000001,coherent memory,0.5000551756093328,0.51,0,1
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.20433175862999617,single occupation,0.5052008005227325,0.6021658793149981,1,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.20433175862999617,repeated projective,0.501732258241161,0.6021658793149981,2,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.20433175862999617,adaptive occupation and parity,0.5028902289382986,0.6021658793149981,2,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.20433175862999617,boundary pulse,0.5042628258396675,0.6021658793149981,0,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.20433175862999617,coherent memory,0.5057369593511379,0.6021658793149981,0,1
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.21373243849752205,single occupation,0.5056884899346527,0.606866219248761,1,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.21373243849752205,repeated projective,0.5018945572053668,0.606866219248761,2,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.21373243849752205,adaptive occupation and parity,0.5031613438303204,0.606866219248761,2,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.21373243849752205,boundary pulse,0.504662559499472,0.606866219248761,0,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.21373243849752205,coherent memory,0.5062746778769696,0.606866219248761,0,1
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.2231331183650479,single occupation,0.5061977696753845,0.6115665591825239,1,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.2231331183650479,repeated projective,0.5020640157912927,0.6115665591825239,2,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.2231331183650479,adaptive occupation and parity,0.5034444781718393,0.6115665591825239,2,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.2231331183650479,boundary pulse,0.5050799896294917,0.6115665591825239,0,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.2231331183650479,coherent memory,0.5068361559956469,0.6115665591825239,0,1
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.23253379823257378,single occupation,0.506728594738792,0.6162668991162868,1,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.23253379823257378,repeated projective,0.5022406156808824,0.6162668991162868,2,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.23253379823257378,adaptive occupation and parity,0.5037396091799948,0.6162668991162868,2,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.23253379823257378,boundary pulse,0.5055150793405364,0.6162668991162868,0,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.23253379823257378,coherent memory,0.5074213381079538,0.6162668991162868,0,1
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.24193447810009963,single occupation,0.507280918214733,0.6209672390500498,1,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.24193447810009963,repeated projective,0.5024243377827603,0.6209672390500498,2,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.24193447810009963,adaptive occupation and parity,0.5040467131079043,0.6209672390500498,2,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.24193447810009963,boundary pulse,0.5059677901828009,0.6209672390500498,0,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.24193447810009963,coherent memory,0.5080301662657124,0.6209672390500498,0,1
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.2513351579676255,single occupation,0.5078546912932048,0.6256675789838128,1,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.2513351579676255,repeated projective,0.5026151622341243,0.6256675789838128,2,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.2513351579676255,adaptive occupation and parity,0.5043657652467394,0.6256675789838128,2,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.2513351579676255,boundary pulse,0.5064380821492634,0.6256675789838128,0,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.2513351579676255,coherent memory,0.5086625801773085,0.6256675789838128,0,1
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.26073583783515136,single occupation,0.5084498632686578,0.6303679189175757,1,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.26073583783515136,repeated projective,0.502813068402715,0.6303679189175757,2,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.26073583783515136,adaptive occupation and parity,0.5046967399278848,0.6303679189175757,2,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.26073583783515136,boundary pulse,0.5069259136792207,0.6303679189175757,0,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.26073583783515136,coherent memory,0.5093185172134409,0.6303679189175757,0,1
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.2701365177026772,single occupation,0.509066381544476,0.6350682588513386,1,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.2701365177026772,repeated projective,0.503018034888862,0.6350682588513386,2,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.2701365177026772,adaptive occupation and parity,0.505039610525183,0.6350682588513386,2,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.2701365177026772,boundary pulse,0.5074312416619606,0.6350682588513386,0,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.2701365177026772,coherent memory,0.5099979124130956,0.6350682588513386,0,1
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.2795371975702031,single occupation,0.5097041916376255,0.6397685987851016,1,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.2795371975702031,repeated projective,0.5032300395276049,0.6397685987851016,2,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.2795371975702031,adaptive occupation and parity,0.5053943494572603,0.6397685987851016,2,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.2795371975702031,boundary pulse,0.5079540214405724,0.6397685987851016,0,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.2795371975702031,coherent memory,0.5107006984897423,0.6397685987851016,0,1
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.288937877437729,single occupation,0.5103632371834691,0.6444689387188645,1,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.288937877437729,repeated projective,0.5034490593908924,0.6444689387188645,2,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.288937877437729,adaptive occupation and parity,0.5057609281899383,0.6444689387188645,2,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.288937877437729,boundary pulse,0.5084942068158931,0.6444689387188645,0,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.288937877437729,coherent memory,0.5114268058377553,0.6444689387188645,0,1
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.2983385573052548,single occupation,0.5110434599407474,0.6491692786526274,1,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.2983385573052548,repeated projective,0.5036750707898551,0.6491692786526274,2,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.2983385573052548,adaptive occupation and parity,0.5061393172387281,0.6491692786526274,2,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.2983385573052548,boundary pulse,0.5090517500505896,0.6491692786526274,0,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.2983385573052548,coherent memory,0.5121761625390551,0.6491692786526274,0,1
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.30773923717278073,single occupation,0.5117447997967257,0.6538696185863904,1,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.30773923717278073,repeated projective,0.5039080492771558,0.6538696185863904,2,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.30773923717278073,adaptive occupation and parity,0.5065294861714064,0.6538696185863904,2,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.30773923717278073,boundary pulse,0.5096266018733782,0.6538696185863904,0,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.30773923717278073,coherent memory,0.5129486943699729,0.6538696185863904,0,1
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.3171399170403066,single occupation,0.512467194772506,0.6585699585201533,1,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.3171399170403066,repeated projective,0.5041479696494136,0.6585699585201533,2,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.3171399170403066,adaptive occupation and parity,0.506931403610676,0.6585699585201533,2,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.3171399170403066,boundary pulse,0.5102187114833782,0.6585699585201533,0,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.3171399170403066,coherent memory,0.5137443248083371,0.6585699585201533,0,1
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.32654059690783244,single occupation,0.5132105810285053,0.6632702984539163,1,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.32654059690783244,repeated projective,0.5043948059497039,0.6632702984539163,2,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.32654059690783244,adaptive occupation and parity,0.5073450372369085,0.6632702984539163,2,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.32654059690783244,boundary pulse,0.5108280265546014,0.6632702984539163,0,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.32654059690783244,coherent memory,0.5145629750407794,0.6632702984539163,0,1
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.33594127677535834,single occupation,0.5139748928700952,0.6679706383876791,1,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.33594127677535834,repeated projective,0.5046485314701337,0.6679706383876791,2,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.33594127677535834,adaptive occupation and parity,0.507770353790968,0.6679706383876791,2,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.33594127677535834,boundary pulse,0.5114544932405766,0.6679706383876791,0,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.33594127677535834,coherent memory,0.5154045639702616,0.6679706383876791,0,1
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.34534195664288414,single occupation,0.5147600627534099,0.6726709783214421,1,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.34534195664288414,repeated projective,0.5049091187544905,0.6726709783214421,2,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.34534195664288414,adaptive occupation and parity,0.5082073190771191,0.6726709783214421,2,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.34534195664288414,boundary pulse,0.5120980561791074,0.6726709783214421,0,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.34534195664288414,coherent memory,0.5162690082238228,0.6726709783214421,0,1
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.35474263651041005,single occupation,0.5155660212913133,0.677371318255205,1,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.35474263651041005,repeated projective,0.5051765396009669,0.677371318255205,2,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.35474263651041005,adaptive occupation and parity,0.5086558979660148,0.677371318255205,2,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.35474263651041005,boundary pulse,0.5127586584971655,0.677371318255205,0,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.35474263651041005,coherent memory,0.517156222160545,0.677371318255205,0,1
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.6283185307179586,single occupation,0.5477457514062631,0.8141592653589793,1,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.6283185307179586,repeated projective,0.515797607816731,0.8141592653589793,2,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.6283185307179586,adaptive occupation and parity,0.5266044256114059,0.8141592653589793,2,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.6283185307179586,boundary pulse,0.5391347105006865,0.8141592653589793,0,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,0.6283185307179586,coherent memory,0.5524795993579567,0.8141592653589793,0,1
+engineered,2,4,0.0,none,engineered,all,vacuum,7,1.2566370614359172,single occupation,0.6727457514062629,1.0,1,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,1.2566370614359172,repeated projective,0.5558210192926637,1.0,2,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,1.2566370614359172,adaptive occupation and parity,0.5971796934978063,1.0,2,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,1.2566370614359172,boundary pulse,0.6415907127313714,1.0,0,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,1.2566370614359172,coherent memory,0.6874999999999998,1.0,0,1
+engineered,2,4,0.0,none,engineered,all,vacuum,7,1.884955592153876,single occupation,0.8272542485937366,1.0,1,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,1.884955592153876,repeated projective,0.6011271242968683,1.0,2,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,1.884955592153876,adaptive occupation and parity,0.6874999999999998,1.0,2,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,1.884955592153876,boundary pulse,0.768233296191368,1.0,0,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,1.884955592153876,coherent memory,0.8472375442859618,1.0,0,1
+engineered,2,4,0.0,none,engineered,all,vacuum,7,2.5132741228718345,single occupation,0.9522542485937366,1.0,1,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,2.5132741228718345,repeated projective,0.6294197405935544,1.0,2,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,2.5132741228718345,adaptive occupation and parity,0.7674857985020112,1.0,2,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,2.5132741228718345,boundary pulse,0.8706892984220531,1.0,0,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,2.5132741228718345,coherent memory,0.9642224426409934,1.0,0,1
+engineered,2,4,0.0,none,engineered,all,vacuum,7,3.141592653589793,single occupation,1.0,1.0,1,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,3.141592653589793,repeated projective,0.625,1.0,2,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,3.141592653589793,adaptive occupation and parity,0.8124999999999998,1.0,2,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,3.141592653589793,boundary pulse,0.9098240089227398,1.0,0,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,3.141592653589793,coherent memory,1.0,1.0,0,1
+engineered,2,4,0.0,none,engineered,all,vacuum,7,3.769911184307752,single occupation,0.9522542485937371,1.0,1,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,3.769911184307752,repeated projective,0.5863728757031317,1.0,2,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,3.769911184307752,adaptive occupation and parity,0.8125000000000002,1.0,2,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,3.769911184307752,boundary pulse,0.8706892984220533,1.0,0,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,3.769911184307752,coherent memory,0.9908813728906053,1.0,0,1
+engineered,2,4,0.0,none,engineered,all,vacuum,7,4.39822971502571,single occupation,0.9787598752215523,1.0,1,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,4.39822971502571,repeated projective,0.5282926162966863,1.0,2,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,4.39822971502571,adaptive occupation and parity,0.775561066388412,1.0,2,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,4.39822971502571,boundary pulse,0.7682332961913685,1.0,0,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,4.39822971502571,coherent memory,0.9926881390158456,1.0,0,1
+engineered,2,4,0.0,none,engineered,all,vacuum,7,5.026548245743669,single occupation,0.9954406864453026,1.0,1,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,5.026548245743669,repeated projective,0.5228295164801372,1.0,2,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,5.026548245743669,adaptive occupation and parity,0.7244389336115883,1.0,2,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,5.026548245743669,boundary pulse,0.6415907127313719,1.0,0,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,5.026548245743669,coherent memory,0.9979806042568246,1.0,0,1
+engineered,2,4,0.0,none,engineered,all,vacuum,7,5.654866776461628,single occupation,0.9997005669253539,1.0,1,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,5.654866776461628,repeated projective,0.5386271242968685,1.0,2,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,5.654866776461628,adaptive occupation and parity,0.6875000000000002,1.0,2,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,5.654866776461628,boundary pulse,0.539134710500687,1.0,0,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,5.654866776461628,coherent memory,0.9998541104249812,1.0,0,1
+engineered,2,4,0.0,none,engineered,all,vacuum,7,6.283185307179586,single occupation,1.0000000000000002,1.0,1,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,6.283185307179586,repeated projective,0.5000000000000004,1.0,2,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,6.283185307179586,adaptive occupation and parity,0.6874999999999998,1.0,2,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,6.283185307179586,boundary pulse,0.5,1.0,0,0
+engineered,2,4,0.0,none,engineered,all,vacuum,7,6.283185307179586,coherent memory,1.0000000000000002,1.0,0,1
+engineered,3,8,0.0,none,engineered,all,vacuum,7,0.0,single occupation,0.5,0.5,1,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,0.0,repeated projective,0.5,0.5,2,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,0.0,adaptive occupation and parity,0.5,0.5,2,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,0.0,boundary pulse,0.5,0.5,0,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,0.0,coherent memory,0.5,0.5,0,1
+engineered,3,8,0.0,none,engineered,all,vacuum,7,0.282842712474619,single occupation,0.5000496676648699,0.51,1,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,0.282842712474619,repeated projective,0.5000275767744333,0.51,2,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,0.282842712474619,adaptive occupation and parity,0.5000251367953717,0.51,2,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,0.282842712474619,boundary pulse,0.500043124210084,0.51,0,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,0.282842712474619,coherent memory,0.500053514103609,0.51,0,1
+engineered,3,8,0.0,none,engineered,all,vacuum,7,0.785141353393445,single occupation,0.502819771357165,0.5770558681010614,1,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,0.785141353393445,repeated projective,0.5015593142720967,0.5770558681010614,2,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,0.785141353393445,adaptive occupation and parity,0.5014257230651868,0.5770558681010614,2,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,0.785141353393445,boundary pulse,0.5024482812452253,0.5770558681010614,0,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,0.785141353393445,coherent memory,0.5030338742069282,0.5770558681010614,0,1
+engineered,3,8,0.0,none,engineered,all,vacuum,7,0.8212633080200532,single occupation,0.5033592376905979,0.5843091776375051,1,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,0.8212633080200532,repeated projective,0.5018568162773568,0.5843091776375051,2,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,0.8212633080200532,adaptive occupation and parity,0.5016983129258136,0.5843091776375051,2,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,0.8212633080200532,boundary pulse,0.5029166757138825,0.5843091776375051,0,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,0.8212633080200532,coherent memory,0.50361374123875,0.5843091776375051,0,1
+engineered,3,8,0.0,none,engineered,all,vacuum,7,0.8573852626466614,single occupation,0.50397015644669,0.5918886860754606,1,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,0.8573852626466614,repeated projective,0.5021934875201126,0.5918886860754606,2,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,0.8573852626466614,adaptive occupation and parity,0.502006958688542,0.5918886860754606,2,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,0.8573852626466614,boundary pulse,0.5034471091226397,0.5918886860754606,0,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,0.8573852626466614,coherent memory,0.504270249787208,0.5918886860754606,0,1
+engineered,3,8,0.0,none,engineered,all,vacuum,7,0.8885765876316732,single occupation,0.5045593135546974,0.5986960440108936,1,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,0.8885765876316732,repeated projective,0.5025179457970627,0.5986960440108936,2,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,0.8885765876316732,adaptive occupation and parity,0.5023045647623929,0.5986960440108936,2,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,0.8885765876316732,boundary pulse,0.5039586478665029,0.5986960440108936,0,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,0.8885765876316732,coherent memory,0.504903220478243,0.5986960440108936,0,1
+engineered,3,8,0.0,none,engineered,all,vacuum,7,0.8935072172732695,single occupation,0.5046579210860686,0.5997943934149277,1,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,0.8935072172732695,repeated projective,0.5025722303680423,0.5997943934149277,2,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,0.8935072172732695,adaptive occupation and parity,0.5023543711099657,0.5997943934149277,2,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,0.8935072172732695,boundary pulse,0.5040442643719265,0.5997943934149277,0,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,0.8935072172732695,coherent memory,0.505009147146061,0.5997943934149277,0,1
+engineered,3,8,0.0,none,engineered,all,vacuum,7,0.9296291718998777,single occupation,0.5054279868183517,0.6080262996559066,1,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,0.9296291718998777,repeated projective,0.502995970131385,0.6080262996559066,2,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,0.9296291718998777,adaptive occupation and parity,0.5027432900432792,0.6080262996559066,2,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,0.9296291718998777,boundary pulse,0.5047128779760575,0.6080262996559066,0,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,0.9296291718998777,coherent memory,0.5058362390894927,0.6080262996559066,0,1
+engineered,3,8,0.0,none,engineered,all,vacuum,7,0.9657511265264858,single occupation,0.5062858516400073,0.616584404798397,1,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,0.9657511265264858,repeated projective,0.5034676438220372,0.616584404798397,2,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,0.9657511265264858,adaptive occupation and parity,0.50317647474444,0.616584404798397,2,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,0.9657511265264858,boundary pulse,0.5054577235992536,0.616584404798397,0,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,0.9657511265264858,coherent memory,0.50675736889115,0.616584404798397,0,1
+engineered,3,8,0.0,none,engineered,all,vacuum,7,1.001873081153094,single occupation,0.5072370370925904,0.6254687088423994,1,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,1.001873081153094,repeated projective,0.5039901887700071,0.6254687088423994,2,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,1.001873081153094,adaptive occupation and parity,0.503656694046414,0.6254687088423994,2,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,1.001873081153094,boundary pulse,0.5062835953488808,0.6254687088423994,0,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,1.001873081153094,coherent memory,0.5077783960427471,0.6254687088423994,0,1
+engineered,3,8,0.0,none,engineered,all,vacuum,7,1.037995035779702,single occupation,0.5082870687947537,0.6346792117879132,1,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,1.037995035779702,repeated projective,0.5045665311310916,0.6346792117879132,2,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,1.037995035779702,adaptive occupation and parity,0.5041867164298095,0.6346792117879132,2,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,1.037995035779702,boundary pulse,0.5071952908722664,0.6346792117879132,0,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,1.037995035779702,coherent memory,0.5089051747323058,0.6346792117879132,0,1
+engineered,3,8,0.0,none,engineered,all,vacuum,7,1.0741169904063104,single occupation,0.5094414568021259,0.6442159136349388,1,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,1.0741169904063104,repeated projective,0.5051995743200342,0.6442159136349388,2,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,1.0741169904063104,adaptive occupation and parity,0.5047693000185413,0.6442159136349388,2,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,1.0741169904063104,boundary pulse,0.508197594304061,0.6442159136349388,0,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,1.0741169904063104,coherent memory,0.510143532142893,0.6442159136349388,0,1
+engineered,3,8,0.0,none,engineered,all,vacuum,7,1.1102389450329184,single occupation,0.5107056758497095,0.654078814383476,1,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,1.1102389450329184,repeated projective,0.5058921874037179,0.654078814383476,2,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,1.1102389450329184,adaptive occupation and parity,0.5054071825294241,0.654078814383476,2,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,1.1102389450329184,boundary pulse,0.5092952591115961,0.654078814383476,0,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,1.1102389450329184,coherent memory,0.5114992466333541,0.654078814383476,0,1
+engineered,3,8,0.0,none,engineered,all,vacuum,7,1.1463608996595265,single occupation,0.5120851455318539,0.6642679140335249,1,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,1.1463608996595265,repeated projective,0.5066471934891486,0.6642679140335249,2,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,1.1463608996595265,adaptive occupation and parity,0.5061030712047725,0.6642679140335249,2,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,1.1463608996595265,boundary pulse,0.5104929908860427,0.6642679140335249,0,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,1.1463608996595265,coherent memory,0.5129780258630137,0.6642679140335249,0,1
+engineered,3,8,0.0,none,engineered,all,vacuum,7,1.1824828542861348,single occupation,0.5135852104751287,0.6747832125850856,1,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,1.1824828542861348,repeated projective,0.5074673581410858,0.6747832125850856,2,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,1.1824828542861348,adaptive occupation and parity,0.5068596327571812,0.6747832125850856,2,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,1.1824828542861348,boundary pulse,0.5117954301274045,0.6747832125850856,0,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,1.1824828542861348,coherent memory,0.5145854849226195,0.6747832125850856,0,1
+engineered,3,8,0.0,none,engineered,all,vacuum,7,1.2186048089127428,single occupation,0.5152111205595354,0.6856247100381578,1,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,1.2186048089127428,repeated projective,0.5083553778641868,0.6856247100381578,2,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,1.2186048089127428,adaptive occupation and parity,0.5076794833556784,0.6856247100381578,2,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,1.2186048089127428,boundary pulse,0.5132071350714813,0.6856247100381578,0,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,1.2186048089127428,coherent memory,0.5163271245339607,0.6856247100381578,0,1
+engineered,3,8,0.0,none,engineered,all,vacuum,7,1.254726763539351,single occupation,0.5169680112434687,0.6967924063927419,1,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,1.254726763539351,repeated projective,0.5093138686844373,0.6967924063927419,2,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,1.254726763539351,adaptive occupation and parity,0.5085651786823785,0.6967924063927419,2,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,1.254726763539351,boundary pulse,0.5147325646069134,0.6967924063927419,0,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,1.254726763539351,coherent memory,0.5182083093805678,0.6967924063927419,0,1
+engineered,3,8,0.0,none,engineered,all,vacuum,7,1.2908487181659591,single occupation,0.5188608840476574,0.7082863016488375,1,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,1.2908487181659591,repeated projective,0.5103453548644519,0.7082863016488375,2,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,1.2908487181659591,adaptive occupation and parity,0.5095192040886207,0.7082863016488375,2,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,1.2908487181659591,boundary pulse,0.5163760613302617,0.7082863016488375,0,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,1.2908487181659591,coherent memory,0.5202342466317231,0.7082863016488375,0,1
+engineered,3,8,0.0,none,engineered,all,vacuum,7,1.3269706727925672,single occupation,0.5208945872529952,0.7201063958064449,1,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,1.3269706727925672,repeated projective,0.5114522577869463,0.7201063958064449,2,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,1.3269706727925672,adaptive occupation and parity,0.5105439648793496,0.7201063958064449,2,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,1.3269706727925672,boundary pulse,0.5181418347867981,0.7201063958064449,0,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,1.3269706727925672,coherent memory,0.5224099647216676,0.7201063958064449,0,1
+engineered,3,8,0.0,none,engineered,all,vacuum,7,1.3630926274191755,single occupation,0.5230737968667024,0.7322526888655639,1,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,1.3630926274191755,repeated projective,0.5126368850402949,0.7322526888655639,2,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,1.3630926274191755,adaptive occupation and parity,0.5116417767541966,0.7322526888655639,2,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,1.3630926274191755,boundary pulse,0.5200339449442748,0.7322526888655639,0,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,1.3630926274191755,coherent memory,0.5247402924453879,0.7322526888655639,0,1
+engineered,3,8,0.0,none,engineered,all,vacuum,7,1.7771531752633465,single occupation,0.5596821892578289,0.8947841760435744,1,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,1.7771531752633465,repeated projective,0.5323394032981549,0.8947841760435744,2,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,1.7771531752633465,adaptive occupation and parity,0.530050254054345,0.8947841760435744,2,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,1.7771531752633465,boundary pulse,0.5518193733199843,0.8947841760435744,0,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,1.7771531752633465,coherent memory,0.5637423673464,0.8947841760435744,0,1
+engineered,3,8,0.0,none,engineered,all,vacuum,7,2.66572976289502,single occupation,0.7141906864453023,1.0,1,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,2.66572976289502,repeated projective,0.6119237337597597,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,2.66572976289502,adaptive occupation and parity,0.607313031074217,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,2.66572976289502,boundary pulse,0.6859721850119109,1.0,0,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,2.66572976289502,coherent memory,0.7255727665819989,1.0,0,1
+engineered,3,8,0.0,none,engineered,all,vacuum,7,3.554306350526693,single occupation,0.9090678107421707,1.0,1,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,3.554306350526693,repeated projective,0.7006235716307312,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,3.554306350526693,adaptive occupation and parity,0.7046086641741954,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,3.554306350526693,boundary pulse,0.8551752685623313,1.0,0,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,3.554306350526693,coherent memory,0.9200966392110079,1.0,0,1
+engineered,3,8,0.0,none,engineered,all,vacuum,7,4.442882938158366,single occupation,1.0,1.0,1,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,4.442882938158366,repeated projective,0.7187500000000001,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,4.442882938158366,adaptive occupation and parity,0.7539062499999999,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,4.442882938158366,boundary pulse,0.9341276180078035,1.0,0,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,4.442882938158366,coherent memory,1.0,1.0,0,1
+engineered,3,8,0.0,none,engineered,all,vacuum,7,5.33145952579004,single occupation,0.9442913299877738,1.0,1,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,5.33145952579004,repeated projective,0.641329452685543,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,5.33145952579004,adaptive occupation and parity,0.7240651553710856,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,5.33145952579004,boundary pulse,0.855175268562332,1.0,0,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,5.33145952579004,coherent memory,0.9680504805032362,1.0,0,1
+engineered,3,8,0.0,none,engineered,all,vacuum,7,6.220036113421713,single occupation,0.9356150120501666,1.0,1,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,6.220036113421713,repeated projective,0.535434571273869,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,6.220036113421713,adaptive occupation and parity,0.6550457590088843,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,6.220036113421713,boundary pulse,0.6859721850119114,1.0,0,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,6.220036113421713,coherent memory,0.9386799655307045,1.0,0,1
+engineered,3,8,0.0,none,engineered,all,vacuum,7,7.108612701053386,single occupation,0.9426390421996997,1.0,1,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,7.108612701053386,repeated projective,0.5168171815598457,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,7.108612701053386,adaptive occupation and parity,0.6027940061751698,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,7.108612701053386,boundary pulse,0.5518193733199848,1.0,0,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,7.108612701053386,coherent memory,0.9427978661639983,1.0,0,1
+engineered,3,8,0.0,none,engineered,all,vacuum,7,7.9971892886850595,single occupation,0.9783923050967398,1.0,1,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,7.9971892886850595,repeated projective,0.51036123375976,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,7.9971892886850595,adaptive occupation and parity,0.572374468925783,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,7.9971892886850595,boundary pulse,0.5039586478665031,1.0,0,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,7.9971892886850595,coherent memory,0.9783930748703001,1.0,0,1
+engineered,3,8,0.0,none,engineered,all,vacuum,7,8.885765876316732,single occupation,1.0,1.0,1,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,8.885765876316732,repeated projective,0.5000000000000001,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,8.885765876316732,adaptive occupation and parity,0.5351562500000002,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,8.885765876316732,boundary pulse,0.5,1.0,0,0
+engineered,3,8,0.0,none,engineered,all,vacuum,7,8.885765876316732,coherent memory,1.0,1.0,0,1
+engineered,3,8,0.0,none,engineered,all,filled,7,0.0,single occupation,0.5,0.5,1,0
+engineered,3,8,0.0,none,engineered,all,filled,7,0.0,repeated projective,0.5,0.5,2,0
+engineered,3,8,0.0,none,engineered,all,filled,7,0.0,adaptive occupation and parity,0.5,0.5,2,0
+engineered,3,8,0.0,none,engineered,all,filled,7,0.0,boundary pulse,0.5,0.5,0,0
+engineered,3,8,0.0,none,engineered,all,filled,7,0.0,coherent memory,0.5,0.5,0,1
+engineered,3,8,0.0,none,engineered,all,filled,7,0.09999999999999998,single occupation,0.5000007805992024,0.51,1,0
+engineered,3,8,0.0,none,engineered,all,filled,7,0.09999999999999998,repeated projective,0.500000433634095,0.51,2,0
+engineered,3,8,0.0,none,engineered,all,filled,7,0.09999999999999998,adaptive occupation and parity,0.5000003951109777,0.51,2,0
+engineered,3,8,0.0,none,engineered,all,filled,7,0.09999999999999998,boundary pulse,0.5000006777593448,0.51,0,0
+engineered,3,8,0.0,none,engineered,all,filled,7,0.09999999999999998,coherent memory,0.500000841202905,0.51,0,1
+engineered,3,8,0.0,none,engineered,all,filled,7,0.7997189288685058,single occupation,0.5030292243473132,1.0,1,0
+engineered,3,8,0.0,none,engineered,all,filled,7,0.7997189288685058,repeated projective,0.5016748463912193,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,filled,7,0.7997189288685058,adaptive occupation and parity,0.5015315637107726,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,filled,7,0.7997189288685058,boundary pulse,0.5026301399006208,1.0,0,0
+engineered,3,8,0.0,none,engineered,all,filled,7,0.7997189288685058,coherent memory,0.5032590297544404,1.0,0,1
+engineered,3,8,0.0,none,engineered,all,filled,7,0.8365115532001298,single occupation,0.5036081011103354,1.0,1,0
+engineered,3,8,0.0,none,engineered,all,filled,7,0.8365115532001298,repeated projective,0.5019939915346899,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,filled,7,0.8365115532001298,adaptive occupation and parity,0.5018240486508965,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,filled,7,0.8365115532001298,boundary pulse,0.5031327526811225,1.0,0,0
+engineered,3,8,0.0,none,engineered,all,filled,7,0.8365115532001298,coherent memory,0.5038811961700755,1.0,0,1
+engineered,3,8,0.0,none,engineered,all,filled,7,0.8733041775317538,single occupation,0.5042634614719205,1.0,1,0
+engineered,3,8,0.0,none,engineered,all,filled,7,0.8733041775317538,repeated projective,0.5023550414666199,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,filled,7,0.8733041775317538,adaptive occupation and parity,0.5021551237853668,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,filled,7,0.8733041775317538,boundary pulse,0.5037017727465457,1.0,0,0
+engineered,3,8,0.0,none,engineered,all,filled,7,0.8733041775317538,coherent memory,0.5045853849928184,1.0,0,1
+engineered,3,8,0.0,none,engineered,all,filled,7,0.8885765876316732,single occupation,0.5045593135546974,1.0,1,0
+engineered,3,8,0.0,none,engineered,all,filled,7,0.8885765876316732,repeated projective,0.5025179457970627,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,filled,7,0.8885765876316732,adaptive occupation and parity,0.5023045647623929,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,filled,7,0.8885765876316732,boundary pulse,0.5039586478665029,1.0,0,0
+engineered,3,8,0.0,none,engineered,all,filled,7,0.8885765876316732,coherent memory,0.504903220478243,1.0,0,1
+engineered,3,8,0.0,none,engineered,all,filled,7,0.9100968018633777,single occupation,0.5050010354176343,1.0,1,0
+engineered,3,8,0.0,none,engineered,all,filled,7,0.9100968018633777,repeated projective,0.5027610750879989,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,filled,7,0.9100968018633777,adaptive occupation and parity,0.5025276681455474,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,filled,7,0.9100968018633777,boundary pulse,0.5043421751868605,1.0,0,0
+engineered,3,8,0.0,none,engineered,all,filled,7,0.9100968018633777,coherent memory,0.505377698878133,1.0,0,1
+engineered,3,8,0.0,none,engineered,all,filled,7,0.9468894261950017,single occupation,0.5058266104412095,1.0,1,0
+engineered,3,8,0.0,none,engineered,all,filled,7,0.9468894261950017,repeated projective,0.5032151906823142,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,filled,7,0.9468894261950017,adaptive occupation and parity,0.5029445875014131,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,filled,7,0.9468894261950017,boundary pulse,0.5050589850238033,1.0,0,0
+engineered,3,8,0.0,none,engineered,all,filled,7,0.9468894261950017,coherent memory,0.5062642935169124,1.0,0,1
+engineered,3,8,0.0,none,engineered,all,filled,7,0.9836820505266257,single occupation,0.5067460106107944,1.0,1,0
+engineered,3,8,0.0,none,engineered,all,filled,7,0.9836820505266257,repeated projective,0.5037204935169849,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,filled,7,0.9836820505266257,adaptive occupation and parity,0.5034088036650971,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,filled,7,0.9836820505266257,boundary pulse,0.5058572590350391,1.0,0,0
+engineered,3,8,0.0,none,engineered,all,filled,7,0.9836820505266257,coherent memory,0.5072513544772934,1.0,0,1
+engineered,3,8,0.0,none,engineered,all,filled,7,1.0204746748582496,single occupation,0.5077650753502359,1.0,1,0
+engineered,3,8,0.0,none,engineered,all,filled,7,1.0204746748582496,repeated projective,0.5042800833028206,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,filled,7,1.0204746748582496,adaptive occupation and parity,0.5039232436615965,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,filled,7,1.0204746748582496,boundary pulse,0.5067420673308981,1.0,0,0
+engineered,3,8,0.0,none,engineered,all,filled,7,1.0204746748582496,coherent memory,0.5083450737416736,1.0,0,1
+engineered,3,8,0.0,none,engineered,all,filled,7,1.0572672991898737,single occupation,0.5088896379965168,1.0,1,0
+engineered,3,8,0.0,none,engineered,all,filled,7,1.0572672991898737,repeated projective,0.5048970415502435,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,filled,7,1.0572672991898737,adaptive occupation and parity,0.5044908287990183,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,filled,7,1.0572672991898737,boundary pulse,0.5077184747367589,1.0,0,0
+engineered,3,8,0.0,none,engineered,all,filled,7,1.0572672991898737,coherent memory,0.5095516260076947,1.0,0,1
+engineered,3,8,0.0,none,engineered,all,filled,7,1.0940599235214976,single occupation,0.5101255041952047,1.0,1,0
+engineered,3,8,0.0,none,engineered,all,filled,7,1.0940599235214976,repeated projective,0.5055744188614167,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,filled,7,1.0940599235214976,adaptive occupation and parity,0.5051144636710995,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,filled,7,1.0940599235214976,boundary pulse,0.5087915220347846,1.0,0,0
+engineered,3,8,0.0,none,engineered,all,filled,7,1.0940599235214976,coherent memory,0.5108771448227942,1.0,0,1
+engineered,3,8,0.0,none,engineered,all,filled,7,1.1308525478531215,single occupation,0.5114784301963313,1.0,1,0
+engineered,3,8,0.0,none,engineered,all,filled,7,1.1308525478531215,repeated projective,0.5063152221977106,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,filled,7,1.1308525478531215,adaptive occupation and parity,0.5057970251249814,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,filled,7,1.1308525478531215,boundary pulse,0.5099662071192043,1.0,0,0
+engineered,3,8,0.0,none,engineered,all,filled,7,1.1308525478531215,coherent memory,0.5123276986225714,1.0,0,1
+engineered,3,8,0.0,none,engineered,all,filled,7,1.1676451721847456,single occupation,0.5129541011134945,1.0,1,0
+engineered,3,8,0.0,none,engineered,all,filled,7,1.1676451721847456,repeated projective,0.5071224021621127,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,filled,7,1.1676451721847456,adaptive occupation and parity,0.5065413512273841,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,filled,7,1.1676451721847456,boundary pulse,0.5112474661196671,1.0,0,0
+engineered,3,8,0.0,none,engineered,all,filled,7,1.1676451721847456,coherent memory,0.513909266743652,1.0,0,1
+engineered,3,8,0.0,none,engineered,all,filled,7,1.2044377965163695,single occupation,0.514558109209211,1.0,1,0
+engineered,3,8,0.0,none,engineered,all,filled,7,1.2044377965163695,repeated projective,0.5079988403362463,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,filled,7,1.2044377965163695,adaptive occupation and parity,0.5073502302623819,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,filled,7,1.2044377965163695,boundary pulse,0.5126401545473844,1.0,0,0
+engineered,3,8,0.0,none,engineered,all,filled,7,1.2044377965163695,coherent memory,0.5156277154820109,1.0,0,1
+engineered,3,8,0.0,none,engineered,all,filled,7,1.2412304208479936,single occupation,0.5162959322695713,1.0,1,0
+engineered,3,8,0.0,none,engineered,all,filled,7,1.2412304208479936,repeated projective,0.5089473367116094,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,filled,7,1.2412304208479936,adaptive occupation and parity,0.5082263897939566,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,filled,7,1.2412304208479936,boundary pulse,0.514149028518811,1.0,0,0
+engineered,3,8,0.0,none,engineered,all,filled,7,1.2412304208479936,coherent memory,0.5174887742677654,1.0,0,1
+engineered,3,8,0.0,none,engineered,all,filled,7,1.2780230451796175,single occupation,0.518172912131125,1.0,1,0
+engineered,3,8,0.0,none,engineered,all,filled,7,1.2780230451796175,repeated projective,0.5099705972544717,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,filled,7,1.2780230451796175,adaptive occupation and parity,0.509172485826372,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,filled,7,1.2780230451796175,boundary pulse,0.5157787261115009,1.0,0,0
+engineered,3,8,0.0,none,engineered,all,filled,7,1.2780230451796175,coherent memory,0.5194980120273256,1.0,0,1
+engineered,3,8,0.0,none,engineered,all,filled,7,1.3148156695112414,single occupation,0.5201942334226191,1.0,1,0
+engineered,3,8,0.0,none,engineered,all,filled,7,1.3148156695112414,repeated projective,0.5110712216435879,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,filled,7,1.3148156695112414,adaptive occupation and parity,0.5101910920951956,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,filled,7,1.3148156695112414,boundary pulse,0.5175337489065103,1.0,0,0
+engineered,3,8,0.0,none,engineered,all,filled,7,1.3148156695112414,coherent memory,0.5216608138034747,1.0,0,1
+engineered,3,8,0.0,none,engineered,all,filled,7,1.3516082938428653,single occupation,0.5223649025837288,1.0,1,0
+engineered,3,8,0.0,none,engineered,all,filled,7,1.3516082938428653,repeated projective,0.5122516912194823,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,filled,7,1.3516082938428653,adaptive occupation and parity,0.5112846895214772,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,filled,7,1.3516082938428653,boundary pulse,0.5194184437713015,1.0,0,0
+engineered,3,8,0.0,none,engineered,all,filled,7,1.3516082938428653,coherent memory,0.523982357703431,1.0,0,1
+engineered,3,8,0.0,none,engineered,all,filled,7,1.3884009181744894,single occupation,0.5246897272222815,1.0,1,0
+engineered,3,8,0.0,none,engineered,all,filled,7,1.3884009181744894,repeated projective,0.5135143571835511,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,filled,7,1.3884009181744894,adaptive occupation and parity,0.5124556558611801,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,filled,7,1.3884009181744894,boundary pulse,0.5214369849365428,1.0,0,0
+engineered,3,8,0.0,none,engineered,all,filled,7,1.3884009181744894,coherent memory,0.5264675922442504,1.0,0,1
+engineered,3,8,0.0,none,engineered,all,filled,7,1.7771531752633465,single occupation,0.5596821892578289,1.0,1,0
+engineered,3,8,0.0,none,engineered,all,filled,7,1.7771531752633465,repeated projective,0.5323394032981549,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,filled,7,1.7771531752633465,adaptive occupation and parity,0.530050254054345,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,filled,7,1.7771531752633465,boundary pulse,0.5518193733199843,1.0,0,0
+engineered,3,8,0.0,none,engineered,all,filled,7,1.7771531752633465,coherent memory,0.5637423673464,1.0,0,1
+engineered,3,8,0.0,none,engineered,all,filled,7,2.66572976289502,single occupation,0.7141906864453023,1.0,1,0
+engineered,3,8,0.0,none,engineered,all,filled,7,2.66572976289502,repeated projective,0.6119237337597597,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,filled,7,2.66572976289502,adaptive occupation and parity,0.607313031074217,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,filled,7,2.66572976289502,boundary pulse,0.6859721850119109,1.0,0,0
+engineered,3,8,0.0,none,engineered,all,filled,7,2.66572976289502,coherent memory,0.7255727665819989,1.0,0,1
+engineered,3,8,0.0,none,engineered,all,filled,7,3.554306350526693,single occupation,0.9090678107421707,1.0,1,0
+engineered,3,8,0.0,none,engineered,all,filled,7,3.554306350526693,repeated projective,0.7006235716307312,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,filled,7,3.554306350526693,adaptive occupation and parity,0.7046086641741954,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,filled,7,3.554306350526693,boundary pulse,0.8551752685623313,1.0,0,0
+engineered,3,8,0.0,none,engineered,all,filled,7,3.554306350526693,coherent memory,0.9200966392110079,1.0,0,1
+engineered,3,8,0.0,none,engineered,all,filled,7,4.442882938158366,single occupation,1.0,1.0,1,0
+engineered,3,8,0.0,none,engineered,all,filled,7,4.442882938158366,repeated projective,0.7187500000000001,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,filled,7,4.442882938158366,adaptive occupation and parity,0.7539062499999999,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,filled,7,4.442882938158366,boundary pulse,0.9341276180078035,1.0,0,0
+engineered,3,8,0.0,none,engineered,all,filled,7,4.442882938158366,coherent memory,1.0,1.0,0,1
+engineered,3,8,0.0,none,engineered,all,filled,7,5.33145952579004,single occupation,0.9442913299877738,1.0,1,0
+engineered,3,8,0.0,none,engineered,all,filled,7,5.33145952579004,repeated projective,0.641329452685543,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,filled,7,5.33145952579004,adaptive occupation and parity,0.7240651553710856,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,filled,7,5.33145952579004,boundary pulse,0.855175268562332,1.0,0,0
+engineered,3,8,0.0,none,engineered,all,filled,7,5.33145952579004,coherent memory,0.9680504805032362,1.0,0,1
+engineered,3,8,0.0,none,engineered,all,filled,7,6.220036113421713,single occupation,0.9356150120501666,1.0,1,0
+engineered,3,8,0.0,none,engineered,all,filled,7,6.220036113421713,repeated projective,0.535434571273869,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,filled,7,6.220036113421713,adaptive occupation and parity,0.6550457590088843,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,filled,7,6.220036113421713,boundary pulse,0.6859721850119114,1.0,0,0
+engineered,3,8,0.0,none,engineered,all,filled,7,6.220036113421713,coherent memory,0.9386799655307045,1.0,0,1
+engineered,3,8,0.0,none,engineered,all,filled,7,7.108612701053386,single occupation,0.9426390421996997,1.0,1,0
+engineered,3,8,0.0,none,engineered,all,filled,7,7.108612701053386,repeated projective,0.5168171815598457,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,filled,7,7.108612701053386,adaptive occupation and parity,0.6027940061751698,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,filled,7,7.108612701053386,boundary pulse,0.5518193733199848,1.0,0,0
+engineered,3,8,0.0,none,engineered,all,filled,7,7.108612701053386,coherent memory,0.9427978661639983,1.0,0,1
+engineered,3,8,0.0,none,engineered,all,filled,7,7.9971892886850595,single occupation,0.9783923050967398,1.0,1,0
+engineered,3,8,0.0,none,engineered,all,filled,7,7.9971892886850595,repeated projective,0.51036123375976,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,filled,7,7.9971892886850595,adaptive occupation and parity,0.572374468925783,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,filled,7,7.9971892886850595,boundary pulse,0.5039586478665031,1.0,0,0
+engineered,3,8,0.0,none,engineered,all,filled,7,7.9971892886850595,coherent memory,0.9783930748703001,1.0,0,1
+engineered,3,8,0.0,none,engineered,all,filled,7,8.885765876316732,single occupation,1.0,1.0,1,0
+engineered,3,8,0.0,none,engineered,all,filled,7,8.885765876316732,repeated projective,0.5000000000000001,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,filled,7,8.885765876316732,adaptive occupation and parity,0.5351562500000002,1.0,2,0
+engineered,3,8,0.0,none,engineered,all,filled,7,8.885765876316732,boundary pulse,0.5,1.0,0,0
+engineered,3,8,0.0,none,engineered,all,filled,7,8.885765876316732,coherent memory,1.0,1.0,0,1
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,0.0,single occupation,0.5,0.5,1,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,0.0,repeated projective,0.5,0.5,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,0.0,adaptive occupation and parity,0.5,0.5,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,0.0,boundary pulse,0.5,0.5,0,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,0.0,coherent memory,0.5,0.5,0,1
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,0.09999999999999998,single occupation,0.5000007816492477,0.51,1,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,0.09999999999999998,repeated projective,0.5000004397683786,0.51,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,0.09999999999999998,adaptive occupation and parity,0.5000003998874037,0.51,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,0.09999999999999998,boundary pulse,0.5000006844875546,0.51,0,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,0.09999999999999998,coherent memory,0.5000008410287846,0.51,0,1
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,0.7997189288685058,single occupation,0.5030182957224003,1.0,1,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,0.7997189288685058,repeated projective,0.5018204759553608,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,0.7997189288685058,adaptive occupation and parity,0.5016440793807121,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,0.7997189288685058,boundary pulse,0.5027644442732327,1.0,0,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,0.7997189288685058,coherent memory,0.5032123907287804,1.0,0,1
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,0.8365115532001298,single occupation,0.503591225076622,1.0,1,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,0.8365115532001298,repeated projective,0.5021718915371503,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,0.8365115532001298,adaptive occupation and parity,0.5019615767071154,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,0.8365115532001298,boundary pulse,0.5032945374514834,1.0,0,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,0.8365115532001298,coherent memory,0.5038200563943901,1.0,0,1
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,0.8733041775317538,single occupation,0.5042385615095998,1.0,1,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,0.8733041775317538,repeated projective,0.5025700683271939,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,0.8733041775317538,adaptive occupation and parity,0.5023214696247853,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,0.8733041775317538,boundary pulse,0.5038944424650988,1.0,0,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,0.8733041775317538,coherent memory,0.5045061722792599,1.0,0,1
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,0.8885765876316732,single occupation,0.504530357342903,1.0,1,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,0.8885765876316732,repeated projective,0.5027498928753462,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,0.8885765876316732,adaptive occupation and parity,0.5024840587731857,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,0.8885765876316732,boundary pulse,0.5041651483790519,1.0,0,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,0.8885765876316732,coherent memory,0.5048153018237598,1.0,0,1
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,0.9100968018633777,single occupation,0.5049655342812955,1.0,1,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,0.9100968018633777,repeated projective,0.5030184316113834,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,0.9100968018633777,adaptive occupation and parity,0.5027269244521141,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,0.9100968018633777,boundary pulse,0.5045691699746427,1.0,0,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,0.9100968018633777,coherent memory,0.505276173823404,1.0,0,1
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,0.9468894261950017,single occupation,0.5057773498354131,1.0,1,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,0.9468894261950017,repeated projective,0.5035203992112958,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,0.9468894261950017,adaptive occupation and parity,0.5031811178960595,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,0.9468894261950017,boundary pulse,0.5053237106311769,1.0,0,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,0.9468894261950017,coherent memory,0.5061354626315356,1.0,0,1
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,0.9836820505266257,single occupation,0.5066791637466495,1.0,1,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,0.9836820505266257,repeated projective,0.504079361420267,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,0.9836820505266257,adaptive occupation and parity,0.5036872209427201,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,0.9836820505266257,boundary pulse,0.5061630064471844,1.0,0,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,0.9836820505266257,coherent memory,0.5070893770918102,1.0,0,1
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,1.0204746748582496,single occupation,0.5076760523749406,1.0,1,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,1.0204746748582496,repeated projective,0.5046986606048862,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,1.0204746748582496,adaptive occupation and parity,0.5042483824470169,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,1.0204746748582496,boundary pulse,0.5070919218405513,1.0,0,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,1.0204746748582496,coherent memory,0.5081431627772586,1.0,0,1
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,1.0572672991898737,single occupation,0.5087729843538727,1.0,1,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,1.0572672991898737,repeated projective,0.5053815706103699,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,1.0572672991898737,adaptive occupation and parity,0.5048677125019065,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,1.0572672991898737,boundary pulse,0.5081152145062581,1.0,0,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,1.0572672991898737,coherent memory,0.5093019427603999,1.0,0,1
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,1.0940599235214976,single occupation,0.5099747920448718,1.0,1,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,1.0940599235214976,repeated projective,0.5061312760197233,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,1.0940599235214976,adaptive occupation and parity,0.5055482656703209,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,1.0940599235214976,boundary pulse,0.5092375062739221,1.0,0,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,1.0940599235214976,coherent memory,0.5105706879756193,1.0,0,1
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,1.1308525478531215,single occupation,0.51128614309253,1.0,1,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,1.1308525478531215,repeated projective,0.5069508514282013,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,1.1308525478531215,adaptive occupation and parity,0.5062930241653388,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,1.1308525478531215,boundary pulse,0.5104632541118899,1.0,0,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,1.1308525478531215,coherent memory,0.511954187767304,1.0,0,1
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,1.1676451721847456,single occupation,0.5127115122194352,1.0,1,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,1.1676451721847456,repeated projective,0.507843240847029,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,1.1676451721847456,adaptive occupation and parity,0.5071048810659347,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,1.1676451721847456,boundary pulse,0.5117967214402067,1.0,0,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,1.1676451721847456,coherent memory,0.5134570207644508,1.0,0,1
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,1.2044377965163695,single occupation,0.5142551534010562,1.0,1,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,1.2044377965163695,repeated projective,0.5088112373606863,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,1.2044377965163695,adaptive occupation and parity,0.5079866236569618,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,1.2044377965163695,boundary pulse,0.5132419499154367,1.0,0,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,1.2044377965163695,coherent memory,0.5150835262243804,1.0,0,1
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,1.2412304208479936,single occupation,0.5159210725626331,1.0,1,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,1.2412304208479936,repeated projective,0.5098574631628794,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,1.2412304208479936,adaptive occupation and parity,0.5089409171135647,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,1.2412304208479936,boundary pulse,0.514802731849968,1.0,0,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,1.2412304208479936,coherent memory,0.5168377759919578,1.0,0,1
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,1.2780230451796175,single occupation,0.5177130009404678,1.0,1,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,1.2780230451796175,repeated projective,0.5109843500962896,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,1.2780230451796175,adaptive occupation and parity,0.5099702881746905,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,1.2780230451796175,boundary pulse,0.516482583427069,1.0,0,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,1.2780230451796175,coherent memory,0.5187235472105992,1.0,0,1
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,1.3148156695112414,single occupation,0.5196343692496315,1.0,1,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,1.3148156695112414,repeated projective,0.5121941208202866,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,1.3148156695112414,adaptive occupation and parity,0.5110771093275422,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,1.3148156695112414,boundary pulse,0.518284718870536,1.0,0,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,1.3148156695112414,coherent memory,0.5207442959329676,1.0,0,1
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,1.3516082938428653,single occupation,0.5216882827987573,1.0,1,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,1.3516082938428653,repeated projective,0.5134887707290059,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,1.3516082938428653,adaptive occupation and parity,0.5122635837481584,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,1.3516082938428653,boundary pulse,0.5202120257242818,1.0,0,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,1.3516082938428653,coherent memory,0.522903131782841,1.0,0,1
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,1.3884009181744894,single occupation,0.5238774976903345,1.0,1,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,1.3884009181744894,repeated projective,0.5148700507395122,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,1.3884009181744894,adaptive occupation and parity,0.5135317305169892,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,1.3884009181744894,boundary pulse,0.5222670413926243,1.0,0,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,1.3884009181744894,coherent memory,0.5252027937915296,1.0,0,1
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,1.7771531752633465,single occupation,0.5556274527467959,1.0,1,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,1.7771531752633465,repeated projective,0.5349579705875828,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,1.7771531752633465,adaptive occupation and parity,0.5322463059239555,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,1.7771531752633465,boundary pulse,0.5520804614362602,1.0,0,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,1.7771531752633465,coherent memory,0.5584341213192523,1.0,0,1
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,2.66572976289502,single occupation,0.6727663948981838,1.0,1,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,2.66572976289502,repeated projective,0.6078404122791355,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,2.66572976289502,adaptive occupation and parity,0.6056488473801456,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,2.66572976289502,boundary pulse,0.6608551098739931,1.0,0,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,2.66572976289502,coherent memory,0.6798442041174366,1.0,0,1
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,3.554306350526693,single occupation,0.7641969707586198,1.0,1,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,3.554306350526693,repeated projective,0.6618782302487809,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,3.554306350526693,adaptive occupation and parity,0.6749424722621731,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,3.554306350526693,boundary pulse,0.7433575543415041,1.0,0,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,3.554306350526693,coherent memory,0.7739772633973527,1.0,0,1
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,4.442882938158366,single occupation,0.7592085205077295,1.0,1,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,4.442882938158366,repeated projective,0.6639630626430344,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,4.442882938158366,adaptive occupation and parity,0.697330935392879,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,4.442882938158366,boundary pulse,0.7346050712196077,1.0,0,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,4.442882938158366,coherent memory,0.7742986880224139,1.0,0,1
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,5.33145952579004,single occupation,0.7274766371202934,1.0,1,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,5.33145952579004,repeated projective,0.6615514362993412,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,5.33145952579004,adaptive occupation and parity,0.7004750581104777,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,5.33145952579004,boundary pulse,0.6836637844777138,1.0,0,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,5.33145952579004,coherent memory,0.7447460096423613,1.0,0,1
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,6.220036113421713,single occupation,0.7190914536100609,1.0,1,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,6.220036113421713,repeated projective,0.6676291936966886,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,6.220036113421713,adaptive occupation and parity,0.7007062789208033,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,6.220036113421713,boundary pulse,0.6542144282321818,1.0,0,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,6.220036113421713,coherent memory,0.7372160143777101,1.0,0,1
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,7.108612701053386,single occupation,0.7193515895850726,1.0,1,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,7.108612701053386,repeated projective,0.6705833146692399,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,7.108612701053386,adaptive occupation and parity,0.6853517885620437,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,7.108612701053386,boundary pulse,0.6445181271430103,1.0,0,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,7.108612701053386,coherent memory,0.7379536946222287,1.0,0,1
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,7.9971892886850595,single occupation,0.7051174800264616,1.0,1,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,7.9971892886850595,repeated projective,0.6609962768368609,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,7.9971892886850595,adaptive occupation and parity,0.6594328202370106,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,7.9971892886850595,boundary pulse,0.6426208116709692,1.0,0,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,7.9971892886850595,coherent memory,0.726599732532725,1.0,0,1
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,8.885765876316732,single occupation,0.6765975198076434,1.0,1,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,8.885765876316732,repeated projective,0.6431161223661648,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,8.885765876316732,adaptive occupation and parity,0.6305905045056354,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,8.885765876316732,boundary pulse,0.6406524236424399,1.0,0,0
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,8.885765876316732,coherent memory,0.7012925033082559,1.0,0,1
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,0.0,single occupation,0.5,0.5,1,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,0.0,repeated projective,0.5,0.5,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,0.0,adaptive occupation and parity,0.5,0.5,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,0.0,boundary pulse,0.5,0.5,0,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,0.0,coherent memory,0.5,0.5,0,1
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,0.09999999999999998,single occupation,0.5000007814220517,0.51,1,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,0.09999999999999998,repeated projective,0.5000004378156987,0.51,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,0.09999999999999998,adaptive occupation and parity,0.5000003979406455,0.51,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,0.09999999999999998,boundary pulse,0.5000006838997758,0.51,0,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,0.09999999999999998,coherent memory,0.5000008409884982,0.51,0,1
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,0.7997189288685058,single occupation,0.5030030075034552,1.0,1,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,0.7997189288685058,repeated projective,0.5017648640505066,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,0.7997189288685058,adaptive occupation and parity,0.5015892502925983,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,0.7997189288685058,boundary pulse,0.5027647565276796,1.0,0,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,0.7997189288685058,coherent memory,0.5032054070491251,1.0,0,1
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,0.8365115532001298,single occupation,0.5035720447924911,1.0,1,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,0.8365115532001298,repeated projective,0.5021032538735367,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,0.8365115532001298,adaptive occupation and parity,0.5018938454676319,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,0.8365115532001298,boundary pulse,0.5032963659404603,1.0,0,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,0.8365115532001298,coherent memory,0.5038112990522261,1.0,0,1
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,0.8733041775317538,single occupation,0.5042147985162976,1.0,1,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,0.8733041775317538,repeated projective,0.502486235375967,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,0.8733041775317538,adaptive occupation and parity,0.5022386589383125,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,0.8733041775317538,boundary pulse,0.5038984948752259,1.0,0,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,0.8733041775317538,coherent memory,0.5044953495989383,1.0,0,1
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,0.8885765876316732,single occupation,0.5045044748061142,1.0,1,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,0.8885765876316732,repeated projective,0.502659065844177,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,0.8885765876316732,adaptive occupation and parity,0.502394297382943,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,0.8885765876316732,boundary pulse,0.5041703757350386,1.0,0,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,0.8885765876316732,coherent memory,0.5048035330813575,1.0,0,1
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,0.9100968018633777,single occupation,0.5049364376013945,1.0,1,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,0.9100968018633777,repeated projective,0.5029170247082536,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,0.9100968018633777,adaptive occupation and parity,0.5026266372122545,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,0.9100968018633777,boundary pulse,0.5045763443832277,1.0,0,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,0.9100968018633777,coherent memory,0.5052629821418806,1.0,0,1
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,0.9468894261950017,single occupation,0.5057421141350653,1.0,1,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,0.9468894261950017,repeated projective,0.5033988303380071,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,0.9468894261950017,adaptive occupation and parity,0.5030607340917154,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,0.9468894261950017,boundary pulse,0.5053351267592054,1.0,0,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,0.9468894261950017,coherent memory,0.506119594253279,1.0,0,1
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,0.9836820505266257,single occupation,0.5066369377941391,1.0,1,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,0.9836820505266257,repeated projective,0.5039348354799075,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,0.9836820505266257,adaptive occupation and parity,0.5035438967296253,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,0.9836820505266257,boundary pulse,0.5061800393624201,1.0,0,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,0.9836820505266257,coherent memory,0.5070705303384904,1.0,0,1
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,1.0204746748582496,single occupation,0.5076259501877589,1.0,1,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,1.0204746748582496,repeated projective,0.5045281803252384,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,1.0204746748582496,adaptive occupation and parity,0.504079051548387,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,1.0204746748582496,boundary pulse,0.5071162380199778,1.0,0,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,1.0204746748582496,coherent memory,0.5081210542862861,1.0,0,1
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,1.0572672991898737,single occupation,0.5087140992183583,1.0,1,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,1.0572672991898737,repeated projective,0.5051819441595808,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,1.0572672991898737,adaptive occupation and parity,0.5046690900564041,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,1.0572672991898737,boundary pulse,0.5081488101361767,1.0,0,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,1.0572672991898737,coherent memory,0.5092763221645422,1.0,0,1
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,1.0940599235214976,single occupation,0.5099062135655186,1.0,1,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,1.0940599235214976,repeated projective,0.5058991274587845,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,1.0940599235214976,adaptive occupation and parity,0.5053168547062878,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,1.0940599235214976,boundary pulse,0.5092827476345105,1.0,0,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,1.0940599235214976,coherent memory,0.5105413550703168,1.0,0,1
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,1.1308525478531215,single occupation,0.5112069773973746,1.0,1,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,1.1308525478531215,repeated projective,0.5066826340544257,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,1.1308525478531215,adaptive occupation and parity,0.5060251247786862,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,1.1308525478531215,boundary pulse,0.5105229198610327,1.0,0,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,1.1308525478531215,coherent memory,0.5119210122432356,1.0,0,1
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,1.1676451721847456,single occupation,0.5126209054136386,1.0,1,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,1.1676451721847456,repeated projective,0.5075352534605434,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,1.1676451721847456,adaptive occupation and parity,0.5067966023964922,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,1.1676451721847456,boundary pulse,0.5118740465790379,1.0,0,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,1.1676451721847456,coherent memory,0.51341996455068,1.0,0,1
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,1.2044377965163695,single occupation,0.5141523183227504,1.0,1,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,1.2044377965163695,repeated projective,0.508459643453533,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,1.2044377965163695,adaptive occupation and parity,0.5076338987271719,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,1.2044377965163695,boundary pulse,0.5133406711855599,1.0,0,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,1.2044377965163695,coherent memory,0.5150426684523943,1.0,0,1
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,1.2412304208479936,single occupation,0.5158053188531047,1.0,1,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,1.2412304208479936,repeated projective,0.5094583129966451,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,1.2412304208479936,adaptive occupation and parity,0.5085395204377469,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,1.2412304208479936,boundary pulse,0.5149271342801184,1.0,0,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,1.2412304208479936,coherent memory,0.5167933405509334,1.0,0,1
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,1.2780230451796175,single occupation,0.5175837683949677,1.0,1,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,1.2780230451796175,repeated projective,0.5105336055996014,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,1.2780230451796175,adaptive occupation and parity,0.5095158564660149,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,1.2780230451796175,boundary pulse,0.5166375477155745,1.0,0,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,1.2780230451796175,coherent memory,0.518675932832718,1.0,0,1
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,1.3148156695112414,single occupation,0.5194912643670899,1.0,1,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,1.3148156695112414,repeated projective,0.5116876832023945,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,1.3148156695112414,adaptive occupation and parity,0.5105651651703447,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,1.3148156695112414,boundary pulse,0.5184757692599412,1.0,0,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,1.3148156695112414,coherent memory,0.5206941087025104,1.0,0,1
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,1.3516082938428653,single occupation,0.5215311184013468,1.0,1,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,1.3516082938428653,repeated projective,0.5129225106703933,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,1.3516082938428653,adaptive occupation and parity,0.5116895619188048,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,1.3516082938428653,boundary pulse,0.5204453779965053,1.0,0,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,1.3516082938428653,coherent memory,0.5228512199117152,1.0,0,1
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,1.3884009181744894,single occupation,0.523706335439381,1.0,1,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,1.3884009181744894,repeated projective,0.5142398409854202,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,1.3884009181744894,adaptive occupation and parity,0.5128910071765388,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,1.3884009181744894,boundary pulse,0.5225496505875965,1.0,0,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,1.3884009181744894,coherent memory,0.5251502844782119,1.0,0,1
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,1.7771531752633465,single occupation,0.5554182681097903,1.0,1,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,1.7771531752633465,repeated projective,0.5334330812910669,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,1.7771531752633465,adaptive occupation and parity,0.5306347860164055,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,1.7771531752633465,boundary pulse,0.5535355330865267,1.0,0,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,1.7771531752633465,coherent memory,0.5585509663637576,1.0,0,1
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,2.66572976289502,single occupation,0.6772655655815076,1.0,1,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,2.66572976289502,repeated projective,0.6049341924492301,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,2.66572976289502,adaptive occupation and parity,0.6023241952790978,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,2.66572976289502,boundary pulse,0.6744296051798732,1.0,0,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,2.66572976289502,coherent memory,0.6850162921881995,1.0,0,1
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,3.554306350526693,single occupation,0.786362460013958,1.0,1,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,3.554306350526693,repeated projective,0.6617021127008349,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,3.554306350526693,adaptive occupation and parity,0.679947694389869,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,3.554306350526693,boundary pulse,0.782867861168782,1.0,0,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,3.554306350526693,coherent memory,0.793897647652263,1.0,0,1
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,4.442882938158366,single occupation,0.793323639333978,1.0,1,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,4.442882938158366,repeated projective,0.6596092456328977,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,4.442882938158366,adaptive occupation and parity,0.7217996574753262,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,4.442882938158366,boundary pulse,0.7873751271728895,1.0,0,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,4.442882938158366,coherent memory,0.8027620390552914,1.0,0,1
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,5.33145952579004,single occupation,0.7649975617078286,1.0,1,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,5.33145952579004,repeated projective,0.6408349512313081,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,5.33145952579004,adaptive occupation and parity,0.7370537653898548,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,5.33145952579004,boundary pulse,0.7337486691568755,1.0,0,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,5.33145952579004,coherent memory,0.7750370748887621,1.0,0,1
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,6.220036113421713,single occupation,0.7489701416807678,1.0,1,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,6.220036113421713,repeated projective,0.6545388476341761,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,6.220036113421713,adaptive occupation and parity,0.7342792001234625,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,6.220036113421713,boundary pulse,0.6899843058056143,1.0,0,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,6.220036113421713,coherent memory,0.7609148557256359,1.0,0,1
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,7.108612701053386,single occupation,0.7529435286836315,1.0,1,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,7.108612701053386,repeated projective,0.6793268602420681,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,7.108612701053386,adaptive occupation and parity,0.7191212858879026,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,7.108612701053386,boundary pulse,0.6704487721855663,1.0,0,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,7.108612701053386,coherent memory,0.7676721730263534,1.0,0,1
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,7.9971892886850595,single occupation,0.7518894025103717,1.0,1,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,7.9971892886850595,repeated projective,0.682696292235028,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,7.9971892886850595,adaptive occupation and parity,0.6936585865619815,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,7.9971892886850595,boundary pulse,0.6562881856419305,1.0,0,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,7.9971892886850595,coherent memory,0.766473647681691,1.0,0,1
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,8.885765876316732,single occupation,0.7293294244924285,1.0,1,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,8.885765876316732,repeated projective,0.6694892325334112,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,8.885765876316732,adaptive occupation and parity,0.6653430373739087,1.0,2,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,8.885765876316732,boundary pulse,0.6425179175719202,1.0,0,0
+spatial SYK,3,8,0.25,SYK,uniform,all,filled,7,8.885765876316732,coherent memory,0.7461403974346974,1.0,0,1
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,0.0,single occupation,0.5,0.5,1,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,0.0,repeated projective,0.5,0.5,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,0.0,adaptive occupation and parity,0.5,0.5,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,0.0,boundary pulse,0.5,0.5,0,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,0.0,coherent memory,0.5,0.5,0,1
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,0.09999999999999998,single occupation,0.5000007805827519,0.51,1,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,0.09999999999999998,repeated projective,0.5000004339905,0.51,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,0.09999999999999998,adaptive occupation and parity,0.5000003951036354,0.51,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,0.09999999999999998,boundary pulse,0.5000006777913624,0.51,0,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,0.09999999999999998,coherent memory,0.5000008411854706,0.51,0,1
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,0.7997189288685058,single occupation,0.5030250938144278,0.717370919332415,1,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,0.7997189288685058,repeated projective,0.5016832508305029,0.717370919332415,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,0.7997189288685058,adaptive occupation and parity,0.5015297348137396,0.717370919332415,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,0.7997189288685058,boundary pulse,0.5026274530969451,0.717370919332415,0,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,0.7997189288685058,coherent memory,0.5032546866523134,0.717370919332415,0,1
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,0.8365115532001298,single occupation,0.5036027143691766,0.7312186730577237,1,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,0.8365115532001298,repeated projective,0.5020042854407264,0.7312186730577237,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,0.8365115532001298,adaptive occupation and parity,0.5018216650475437,0.7312186730577237,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,0.8365115532001298,boundary pulse,0.5031291643465039,0.7312186730577237,0,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,0.8365115532001298,coherent memory,0.5038755358319507,0.7312186730577237,0,1
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,0.8733041775317538,single occupation,0.5042565191632984,0.7454048510843344,1,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,0.8733041775317538,repeated projective,0.5023675212175822,0.7454048510843344,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,0.8733041775317538,adaptive occupation and parity,0.5021520538545546,0.7454048510843344,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,0.8733041775317538,boundary pulse,0.5036970491547403,0.7454048510843344,0,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,0.8733041775317538,coherent memory,0.5045780948793472,0.7454048510843344,0,1
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,0.8885765876316732,single occupation,0.5045516252943261,0.7513928481037728,1,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,0.8885765876316732,repeated projective,0.5025314259590667,0.7513928481037728,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,0.8885765876316732,adaptive occupation and parity,0.5023011659051867,0.7513928481037728,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,0.8885765876316732,boundary pulse,0.5039533740587321,0.7513928481037728,0,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,0.8885765876316732,coherent memory,0.5048951492908693,0.7513928481037728,0,1
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,0.9100968018633777,single occupation,0.5049921851610898,0.7599294534122472,1,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,0.9100968018633777,repeated projective,0.5027760625379069,0.7599294534122472,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,0.9100968018633777,adaptive occupation and parity,0.5025237571293759,0.7599294534122472,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,0.9100968018633777,boundary pulse,0.5043360381097179,0.7599294534122472,0,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,0.9100968018633777,coherent memory,0.5053684115160121,0.7599294534122472,0,1
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,0.9468894261950017,single occupation,0.5058154405555166,0.7747924800414618,1,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,0.9468894261950017,repeated projective,0.5032330327801969,0.7747924800414618,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,0.9468894261950017,adaptive occupation and parity,0.502939654808754,0.7747924800414618,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,0.9468894261950017,boundary pulse,0.5050511061321564,0.7747924800414618,0,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,0.9468894261950017,coherent memory,0.5062525800975641,0.7747924800414618,0,1
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,0.9836820505266257,single occupation,0.5067320434762924,0.7899939309719786,1,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,0.9836820505266257,repeated projective,0.5037415616161373,0.7899939309719786,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,0.9836820505266257,adaptive occupation and parity,0.5034026400299895,0.7899939309719786,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,0.9836820505266257,boundary pulse,0.5058472539673148,0.7899939309719786,0,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,0.9836820505266257,coherent memory,0.507236718110896,0.7899939309719786,0,1
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,1.0204746748582496,single occupation,0.5077477604264649,0.8055338062037972,1,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,1.0204746748582496,repeated projective,0.5043047721470338,0.8055338062037972,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,1.0204746748582496,adaptive occupation and parity,0.5039156081635683,0.8055338062037972,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,1.0204746748582496,boundary pulse,0.506729489443687,0.8055338062037972,0,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,1.0204746748582496,coherent memory,0.5083269423831577,0.8055338062037972,0,1
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,1.0572672991898737,single occupation,0.5088683445114374,0.8214121057369179,1,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,1.0572672991898737,repeated projective,0.504925767925889,0.8214121057369179,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,1.0572672991898737,adaptive occupation and parity,0.5044814457536169,0.8214121057369179,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,1.0572672991898737,boundary pulse,0.5077028085544577,0.8214121057369179,0,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,1.0572672991898737,coherent memory,0.509529345074163,0.8214121057369179,0,1
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,1.0940599235214976,single occupation,0.5100995135250592,0.8376288295713407,1,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,1.0940599235214976,repeated projective,0.505607619906319,0.8376288295713407,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,1.0940599235214976,adaptive occupation and parity,0.505103019400109,0.8376288295713407,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,1.0940599235214976,boundary pulse,0.5087721764182676,0.8376288295713407,0,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,1.0940599235214976,coherent memory,0.5108499695245989,0.8376288295713407,0,1
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,1.1308525478531215,single occupation,0.5114469279579598,0.8541839777070652,1,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,1.1308525478531215,repeated projective,0.5063533533598658,0.8541839777070652,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,1.1308525478531215,adaptive occupation and parity,0.5057831646169864,0.8541839777070652,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,1.1308525478531215,boundary pulse,0.5099425081762816,0.8541839777070652,0,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,1.1308525478531215,coherent memory,0.5122947860330032,0.8541839777070652,0,1
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,1.1676451721847456,single occupation,0.5129161689936413,0.871077550144092,1,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,1.1676451721847456,repeated projective,0.5071659348034769,0.871077550144092,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,1.1676451721847456,adaptive occupation and parity,0.5065246747004829,0.871077550144092,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,1.1676451721847456,boundary pulse,0.5112186498828364,0.871077550144092,0,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,1.1676451721847456,coherent memory,0.5138696676348496,0.871077550144092,0,1
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,1.2044377965163695,single occupation,0.5145127165580093,0.8883095468824207,1,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,1.2044377965163695,repeated projective,0.5080482589790246,0.8883095468824207,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,1.2044377965163695,adaptive occupation and parity,0.5073302896419766,0.8883095468824207,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,1.2044377965163695,boundary pulse,0.5126053594470541,0.8883095468824207,0,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,1.2044377965163695,coherent memory,0.5155803659572505,0.8883095468824207,0,1
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,1.2412304208479936,single occupation,0.5162419274879898,0.9058799679220515,1,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,1.2412304208479936,repeated projective,0.5090031359267093,0.9058799679220515,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,1.2412304208479936,adaptive occupation and parity,0.5082026851196217,0.9058799679220515,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,1.2412304208479936,boundary pulse,0.5141072876827726,0.9058799679220515,0,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,1.2412304208479936,coherent memory,0.5174324872227534,0.9058799679220515,0,1
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,1.2780230451796175,single occupation,0.5181090138846807,0.9237888132629842,1,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,1.2780230451796175,repeated projective,0.51003327819404,0.9237888132629842,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,1.2780230451796175,adaptive occupation and parity,0.5091444616028465,0.9237888132629842,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,1.2780230451796175,boundary pulse,0.5157289595239228,0.9237888132629842,0,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,1.2780230451796175,coherent memory,0.5194314684754766,0.9237888132629842,0,1
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,1.3148156695112414,single occupation,0.5201190217160726,0.9420360829052189,1,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,1.3148156695112414,repeated projective,0.5111412882218079,0.9420360829052189,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,1.3148156695112414,adaptive occupation and parity,0.5101581336035328,0.9420360829052189,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,1.3148156695112414,boundary pulse,0.5174747554621181,0.9420360829052189,0,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,1.3148156695112414,coherent memory,0.5215825541023814,0.9420360829052189,0,1
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,1.3516082938428653,single occupation,0.5222768097338066,0.9606217768487556,1,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,1.3516082938428653,repeated projective,0.5123296459480684,0.9606217768487556,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,1.3516082938428653,adaptive occupation and parity,0.5112461191073294,0.9606217768487556,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,1.3516082938428653,boundary pulse,0.5193488932626792,0.9606217768487556,0,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,1.3516082938428653,coherent memory,0.5238907727218436,0.9606217768487556,0,1
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,1.3884009181744894,single occupation,0.5245870287676531,0.9795458950935944,1,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,1.3884009181744894,repeated projective,0.5136006966706185,0.9795458950935944,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,1.3884009181744894,adaptive occupation and parity,0.5124107292180846,0.9795458950935944,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,1.3884009181744894,boundary pulse,0.521355410014629,0.9795458950935944,0,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,1.3884009181744894,coherent memory,0.5263609145108432,0.9795458950935944,0,1
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,1.7771531752633465,single occupation,0.5592719079954038,1.0,1,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,1.7771531752633465,repeated projective,0.5325385022986481,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,1.7771531752633465,adaptive occupation and parity,0.5298725182530726,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,1.7771531752633465,boundary pulse,0.5514792316342877,1.0,0,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,1.7771531752633465,coherent memory,0.5633202609661279,1.0,0,1
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,2.66572976289502,single occupation,0.7108094072181311,1.0,1,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,2.66572976289502,repeated projective,0.6121290695901664,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,2.66572976289502,adaptive occupation and parity,0.6059210666650985,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,2.66572976289502,boundary pulse,0.6831050200594221,1.0,0,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,2.66572976289502,coherent memory,0.7221762476466336,1.0,0,1
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,3.554306350526693,single occupation,0.8973972085520983,1.0,1,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,3.554306350526693,repeated projective,0.698798386359891,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,3.554306350526693,adaptive occupation and parity,0.7004122200536248,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,3.554306350526693,boundary pulse,0.8455597938846731,1.0,0,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,3.554306350526693,coherent memory,0.9087446525986049,1.0,0,1
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,4.442882938158366,single occupation,0.9779170852097927,1.0,1,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,4.442882938158366,repeated projective,0.7123781231826041,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,4.442882938158366,adaptive occupation and parity,0.7471897778820225,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,4.442882938158366,boundary pulse,0.9167785818996678,1.0,0,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,4.442882938158366,coherent memory,0.9801695835599569,1.0,0,1
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,5.33145952579004,single occupation,0.9306348769216437,1.0,1,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,5.33145952579004,repeated projective,0.6367190436844188,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,5.33145952579004,adaptive occupation and parity,0.7187186903923777,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,5.33145952579004,boundary pulse,0.8370872158447924,1.0,0,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,5.33145952579004,coherent memory,0.9495008728238441,1.0,0,1
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,6.220036113421713,single occupation,0.9200498749550181,1.0,1,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,6.220036113421713,repeated projective,0.5473685801400431,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,6.220036113421713,adaptive occupation and parity,0.6555094700993119,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,6.220036113421713,boundary pulse,0.6770058183928894,1.0,0,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,6.220036113421713,coherent memory,0.9227622249601564,1.0,0,1
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,7.108612701053386,single occupation,0.9253199269165399,1.0,1,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,7.108612701053386,repeated projective,0.538457762934918,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,7.108612701053386,adaptive occupation and parity,0.6078413799714235,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,7.108612701053386,boundary pulse,0.5550541644388017,1.0,0,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,7.108612701053386,coherent memory,0.9257390229409196,1.0,0,1
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,7.9971892886850595,single occupation,0.9621006288042394,1.0,1,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,7.9971892886850595,repeated projective,0.5346388444022621,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,7.9971892886850595,adaptive occupation and parity,0.5754890571569904,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,7.9971892886850595,boundary pulse,0.5157181106315873,1.0,0,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,7.9971892886850595,coherent memory,0.9623198023490931,1.0,0,1
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,8.885765876316732,single occupation,0.9826339649519943,1.0,1,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,8.885765876316732,repeated projective,0.5213040073608313,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,8.885765876316732,adaptive occupation and parity,0.5396882927592518,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,8.885765876316732,boundary pulse,0.5151904015556129,1.0,0,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,8.885765876316732,coherent memory,0.9828584517988402,1.0,0,1
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,0.0,single occupation,0.5,0.5,1,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,0.0,repeated projective,0.5,0.5,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,0.0,adaptive occupation and parity,0.5,0.5,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,0.0,boundary pulse,0.5,0.5,0,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,0.0,coherent memory,0.5,0.5,0,1
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,0.09999999999999998,single occupation,0.5000007805843091,0.51,1,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,0.09999999999999998,repeated projective,0.5000004341076428,0.51,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,0.09999999999999998,adaptive occupation and parity,0.500000395103366,0.51,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,0.09999999999999998,boundary pulse,0.5000006781514343,0.51,0,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,0.09999999999999998,coherent memory,0.5000008411865049,0.51,0,1
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,0.7997189288685058,single occupation,0.5030255188787962,1.0,1,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,0.7997189288685058,repeated projective,0.5016870039397863,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,0.7997189288685058,adaptive occupation and parity,0.5015296749672443,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,0.7997189288685058,boundary pulse,0.5026388389058297,1.0,0,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,0.7997189288685058,coherent memory,0.5032549771506116,1.0,0,1
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,0.8365115532001298,single occupation,0.503603275274901,1.0,1,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,0.8365115532001298,repeated projective,0.5020089674338157,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,0.8365115532001298,adaptive occupation and parity,0.5018215878339555,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,0.8365115532001298,boundary pulse,0.5031433670084955,1.0,0,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,0.8365115532001298,coherent memory,0.5038759176778781,1.0,0,1
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,0.8733041775317538,single occupation,0.5042572507365757,1.0,1,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,0.8733041775317538,repeated projective,0.502373304178109,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,0.8733041775317538,adaptive occupation and parity,0.5021519554585677,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,0.8733041775317538,boundary pulse,0.5037145911661489,1.0,0,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,0.8733041775317538,coherent memory,0.5045785909413187,1.0,0,1
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,0.8885765876316732,single occupation,0.504552439541018,1.0,1,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,0.8885765876316732,repeated projective,0.5025377215609207,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,0.8885765876316732,adaptive occupation and parity,0.5023010574623492,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,0.8885765876316732,boundary pulse,0.5039724712396314,1.0,0,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,0.8885765876316732,coherent memory,0.5048957004947983,1.0,0,1
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,0.9100968018633777,single occupation,0.5049931291452125,1.0,1,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,0.9100968018633777,repeated projective,0.5027831403143643,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,0.9100968018633777,adaptive occupation and parity,0.5025236331646354,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,0.9100968018633777,boundary pulse,0.5043575084872253,1.0,0,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,0.9100968018633777,coherent memory,0.5053690490405759,1.0,0,1
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,0.9468894261950017,single occupation,0.5058166466107246,1.0,1,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,0.9468894261950017,repeated projective,0.5032416224520879,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,0.9468894261950017,adaptive occupation and parity,0.5029395002781084,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,0.9468894261950017,boundary pulse,0.5050771650403203,1.0,0,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,0.9468894261950017,coherent memory,0.5062533913043692,1.0,0,1
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,0.9836820505266257,single occupation,0.5067335702697817,1.0,1,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,0.9836820505266257,repeated projective,0.5037519049466732,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,0.9836820505266257,adaptive occupation and parity,0.5034024492895469,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,0.9836820505266257,boundary pulse,0.5058786373385397,1.0,0,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,0.9836820505266257,coherent memory,0.5072377408347845,1.0,0,1
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,1.0204746748582496,single occupation,0.5077496768143197,1.0,1,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,1.0204746748582496,repeated projective,0.5043171370142753,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,1.0204746748582496,adaptive occupation and parity,0.5039153748916696,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,1.0204746748582496,boundary pulse,0.5067670135683178,1.0,0,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,1.0204746748582496,coherent memory,0.5083282207634058,1.0,0,1
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,1.0572672991898737,single occupation,0.5088707308134978,1.0,1,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,1.0572672991898737,repeated projective,0.5049404497242024,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,1.0572672991898737,adaptive occupation and parity,0.5044811629258755,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,1.0572672991898737,boundary pulse,0.5077473746184007,1.0,0,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,1.0572672991898737,coherent memory,0.5095309302904265,1.0,0,1
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,1.0940599235214976,single occupation,0.5101024628929528,1.0,1,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,1.0940599235214976,repeated projective,0.5056249429100665,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,1.0940599235214976,adaptive occupation and parity,0.5051026792717167,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,1.0940599235214976,boundary pulse,0.5088247749653683,1.0,0,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,1.0940599235214976,coherent memory,0.5108519205786389,1.0,0,1
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,1.1308525478531215,single occupation,0.5114505478356123,1.0,1,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,1.1308525478531215,repeated projective,0.5063736720413073,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,1.1308525478531215,adaptive occupation and parity,0.5057827587135033,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,1.1308525478531215,boundary pulse,0.5100042234725903,1.0,0,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,1.1308525478531215,coherent memory,0.5122971705747235,1.0,0,1
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,1.1676451721847456,single occupation,0.5129205826686197,1.0,1,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,1.1676451721847456,repeated projective,0.5071896350969766,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,1.1676451721847456,adaptive occupation and parity,0.5065241938183558,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,1.1676451721847456,boundary pulse,0.5112906641598735,1.0,0,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,1.1676451721847456,coherent memory,0.513872562830608,1.0,0,1
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,1.2044377965163695,single occupation,0.5145180648010064,1.0,1,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,1.2044377965163695,repeated projective,0.5080757594838002,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,1.2044377965163695,adaptive occupation and parity,0.5073297238600177,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,1.2044377965163695,boundary pulse,0.5126889570012433,1.0,0,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,1.2044377965163695,coherent memory,0.5155838593978016,1.0,0,1
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,1.2412304208479936,single occupation,0.5162483702766643,1.0,1,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,1.2412304208479936,repeated projective,0.5090348890405453,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,1.2412304208479936,adaptive occupation and parity,0.5082020238226768,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,1.2412304208479936,boundary pulse,0.5142038588083443,1.0,0,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,1.2412304208479936,coherent memory,0.5174366778675514,1.0,0,1
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,1.2780230451796175,single occupation,0.518116732206884,1.0,1,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,1.2780230451796175,repeated projective,0.510069771170605,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,1.2780230451796175,adaptive occupation and parity,0.5091436935188428,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,1.2780230451796175,boundary pulse,0.5158400042567994,1.0,0,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,1.2780230451796175,coherent memory,0.5194364676293933,1.0,0,1
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,1.3148156695112414,single occupation,0.520128219446305,1.0,1,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,1.3148156695112414,repeated projective,0.5111830441444747,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,1.3148156695112414,adaptive occupation and parity,0.5101572468550568,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,1.3148156695112414,boundary pulse,0.5176018871125757,1.0,0,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,1.3148156695112414,coherent memory,0.5215884864202256,1.0,0,1
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,1.3516082938428653,single occupation,0.5222877155754746,1.0,1,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,1.3516082938428653,repeated projective,0.5123772246134151,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,1.3516082938428653,adaptive occupation and parity,0.5112451012788178,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,1.3516082938428653,boundary pulse,0.5194938417149368,1.0,0,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,1.3516082938428653,coherent memory,0.5238977772353605,1.0,0,1
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,1.3884009181744894,single occupation,0.5245998982524396,1.0,1,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,1.3884009181744894,repeated projective,0.5136546953751225,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,1.3884009181744894,adaptive occupation and parity,0.5124095674396274,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,1.3884009181744894,boundary pulse,0.5215200247719446,1.0,0,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,1.3884009181744894,coherent memory,0.5263691456721689,1.0,0,1
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,1.7771531752633465,single occupation,0.5593298087878847,1.0,1,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,1.7771531752633465,repeated projective,0.5327068315814126,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,1.7771531752633465,adaptive occupation and parity,0.529870433942865,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,1.7771531752633465,boundary pulse,0.5519971364159129,1.0,0,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,1.7771531752633465,coherent memory,0.5633557341452611,1.0,0,1
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,2.66572976289502,single occupation,0.7113717624090521,1.0,1,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,2.66572976289502,repeated projective,0.6130489526736761,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,2.66572976289502,adaptive occupation and parity,0.6059231716014479,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,2.66572976289502,boundary pulse,0.6860213396230338,1.0,0,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,2.66572976289502,coherent memory,0.7224885888296393,1.0,0,1
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,3.554306350526693,single occupation,0.8992704426366238,1.0,1,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,3.554306350526693,repeated projective,0.7012122232286978,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,3.554306350526693,adaptive occupation and parity,0.7002313175259756,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,3.554306350526693,boundary pulse,0.8533978900930907,1.0,0,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,3.554306350526693,coherent memory,0.9095962111646392,1.0,0,1
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,4.442882938158366,single occupation,0.980658926334103,1.0,1,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,4.442882938158366,repeated projective,0.716242350197366,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,4.442882938158366,adaptive occupation and parity,0.7466842976016406,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,4.442882938158366,boundary pulse,0.9297887900013816,1.0,0,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,4.442882938158366,coherent memory,0.9811868407328229,1.0,0,1
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,5.33145952579004,single occupation,0.9291438593984841,1.0,1,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,5.33145952579004,repeated projective,0.6396282291606386,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,5.33145952579004,adaptive occupation and parity,0.7186025199569335,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,5.33145952579004,boundary pulse,0.8522937759688479,1.0,0,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,5.33145952579004,coherent memory,0.9463229100221889,1.0,0,1
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,6.220036113421713,single occupation,0.9173181033905116,1.0,1,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,6.220036113421713,repeated projective,0.5509721344156231,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,6.220036113421713,adaptive occupation and parity,0.6564210810978421,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,6.220036113421713,boundary pulse,0.6906293230388836,1.0,0,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,6.220036113421713,coherent memory,0.9197651949275254,1.0,0,1
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,7.108612701053386,single occupation,0.9245637121899328,1.0,1,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,7.108612701053386,repeated projective,0.5481804755124543,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,7.108612701053386,adaptive occupation and parity,0.610037475586481,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,7.108612701053386,boundary pulse,0.5642528449950467,1.0,0,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,7.108612701053386,coherent memory,0.9249882927499812,1.0,0,1
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,7.9971892886850595,single occupation,0.961322202770757,1.0,1,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,7.9971892886850595,repeated projective,0.5453129123068672,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,7.9971892886850595,adaptive occupation and parity,0.5796680414617635,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,7.9971892886850595,boundary pulse,0.5188806235372284,1.0,0,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,7.9971892886850595,coherent memory,0.9613809611085596,1.0,0,1
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,8.885765876316732,single occupation,0.980961259207314,1.0,1,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,8.885765876316732,repeated projective,0.526155296863737,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,8.885765876316732,adaptive occupation and parity,0.5421339702961394,1.0,2,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,8.885765876316732,boundary pulse,0.5198888057462436,1.0,0,0
+hybrid interior,3,8,0.1,SYK,engineered,interior,filled,7,8.885765876316732,coherent memory,0.9811010524571879,1.0,0,1
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,0.0,single occupation,0.5,0.5,1,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,0.0,repeated projective,0.5,0.5,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,0.0,adaptive occupation and parity,0.5,0.5,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,0.0,boundary pulse,0.5,0.5,0,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,0.0,coherent memory,0.5,0.5,0,1
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,0.09999999999999998,single occupation,0.5000007808238215,0.51,1,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,0.09999999999999998,repeated projective,0.5000004348855858,0.51,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,0.09999999999999998,adaptive occupation and parity,0.5000003960884067,0.51,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,0.09999999999999998,boundary pulse,0.5000006791504967,0.51,0,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,0.09999999999999998,coherent memory,0.500000841195952,0.51,0,1
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,0.7997189288685058,single occupation,0.503032112060125,0.7927385916476213,1,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,0.7997189288685058,repeated projective,0.501711046012019,0.7927385916476213,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,0.7997189288685058,adaptive occupation and parity,0.5015602671104192,0.7927385916476213,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,0.7997189288685058,boundary pulse,0.5026692985339437,0.7927385916476213,0,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,0.7997189288685058,coherent memory,0.5032572005266628,0.7927385916476213,0,1
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,0.8365115532001298,single occupation,0.5036114539491863,0.8100537816860428,1,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,0.8365115532001298,repeated projective,0.5020388498117295,0.8100537816860428,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,0.8365115532001298,adaptive occupation and parity,0.5018596792451525,0.8100537816860428,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,0.8365115532001298,boundary pulse,0.5031811938346674,0.8100537816860428,0,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,0.8365115532001298,coherent memory,0.5038788001162545,0.8100537816860428,0,1
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,0.8733041775317538,single occupation,0.5042672969934132,0.8277073960257663,1,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,0.8733041775317538,repeated projective,0.5024100714801916,0.8277073960257663,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,0.8733041775317538,adaptive occupation and parity,0.5021989136622662,0.8277073960257663,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,0.8733041775317538,boundary pulse,0.5037610929121206,0.8277073960257663,0,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,0.8733041775317538,coherent memory,0.50458228294103,0.8277073960257663,0,1
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,0.8885765876316732,single occupation,0.5045633516826847,0.8351347062317798,1,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,0.8885765876316732,repeated projective,0.502577682156903,0.8351347062317798,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,0.8885765876316732,adaptive occupation and parity,0.5023521371359692,0.8351347062317798,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,0.8885765876316732,boundary pulse,0.5040229931731832,0.8351347062317798,0,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,0.8885765876316732,coherent memory,0.5048997784730478,0.8351347062317798,0,1
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,0.9100968018633777,single occupation,0.5050053583887795,0.8456994346667918,1,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,0.9100968018633777,repeated projective,0.5028279590033718,0.8456994346667918,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,0.9100968018633777,adaptive occupation and parity,0.5025809933017524,0.8456994346667918,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,0.9100968018633777,boundary pulse,0.5044141427693959,0.8456994346667918,0,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,0.9100968018633777,coherent memory,0.5053737256956163,0.8456994346667918,0,1
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,0.9468894261950017,single occupation,0.5058314093926554,0.8640298976091192,1,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,0.9468894261950017,repeated projective,0.5032957867931124,0.8640298976091192,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,0.9468894261950017,adaptive occupation and parity,0.5030089753381177,0.8640298976091192,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,0.9468894261950017,boundary pulse,0.5051455460884203,0.8640298976091192,0,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,0.9468894261950017,coherent memory,0.5062592546987157,0.8640298976091192,0,1
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,0.9836820505266257,single occupation,0.506751254030003,0.8826987848527488,1,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,0.9836820505266257,repeated projective,0.5038168424958385,0.8826987848527488,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,0.9836820505266257,adaptive occupation and parity,0.5034859400638927,0.8826987848527488,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,0.9836820505266257,boundary pulse,0.5059605420216396,0.8826987848527488,0,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,0.9836820505266257,coherent memory,0.5072450224724717,0.8826987848527488,0,1
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,1.0204746748582496,single occupation,0.5077707075118124,0.9017060963976802,1,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,1.0204746748582496,repeated projective,0.5043944135777608,0.9017060963976802,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,1.0204746748582496,adaptive occupation and parity,0.5040149795787734,0.9017060963976802,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,1.0204746748582496,boundary pulse,0.506864386645016,0.9017060963976802,0,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,1.0204746748582496,coherent memory,0.5083371840146207,0.9017060963976802,0,1
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,1.0572672991898737,single occupation,0.508895574429137,0.9210518322439137,1,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,1.0572672991898737,repeated projective,0.5050317737307134,0.9210518322439137,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,1.0572672991898737,adaptive occupation and parity,0.5045991863189485,0.9210518322439137,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,1.0572672991898737,boundary pulse,0.5078623331320826,0.9210518322439137,0,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,1.0572672991898737,coherent memory,0.5095418728338398,0.9210518322439137,0,1
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,1.0940599235214976,single occupation,0.510131626786907,0.9407359923914493,1,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,1.0940599235214976,repeated projective,0.505732169143798,0.9407359923914493,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,1.0940599235214976,adaptive occupation and parity,0.5052416414618667,0.9407359923914493,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,1.0940599235214976,boundary pulse,0.5089596117101445,0.9407359923914493,0,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,1.0940599235214976,coherent memory,0.5108651768196645,0.9407359923914493,0,1
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,1.1308525478531215,single occupation,0.5114845819423482,0.9607585768402866,1,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,1.1308525478531215,repeated projective,0.5064988046868997,0.9607585768402866,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,1.1308525478531215,adaptive occupation and parity,0.5059454032422911,0.9607585768402866,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,1.1308525478531215,boundary pulse,0.5101614094608743,0.9607585768402866,0,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,1.1308525478531215,coherent memory,0.512313114019121,0.9607585768402866,0,1
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,1.1676451721847456,single occupation,0.5129600805133299,0.9811195855904263,1,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,1.1676451721847456,repeated projective,0.5073348300528677,0.9811195855904263,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,1.1676451721847456,adaptive occupation and parity,0.5067134952162331,0.9811195855904263,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,1.1676451721847456,boundary pulse,0.5114728500285096,0.9811195855904263,0,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,1.1676451721847456,coherent memory,0.5138916083928093,0.9811195855904263,0,1
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,1.2044377965163695,single occupation,0.5145636643222479,1.0,1,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,1.2044377965163695,repeated projective,0.5082433259057402,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,1.2044377965163695,adaptive occupation and parity,0.5075488945085056,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,1.2044377965163695,boundary pulse,0.512898973299624,1.0,0,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,1.2044377965163695,coherent memory,0.515606465623541,1.0,0,1
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,1.2412304208479936,single occupation,0.5163007544411788,1.0,1,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,1.2412304208479936,repeated projective,0.5092272900828008,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,1.2412304208479936,adaptive occupation and parity,0.5084545200822249,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,1.2412304208479936,boundary pulse,0.5144447151189991,1.0,0,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,1.2412304208479936,coherent memory,0.5174633490508274,1.0,0,1
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,1.2780230451796175,single occupation,0.5181766294039764,1.0,1,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,1.2780230451796175,repeated projective,0.5102896238985132,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,1.2780230451796175,adaptive occupation and parity,0.5094332210667545,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,1.2780230451796175,boundary pulse,0.5161148871064741,1.0,0,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,1.2780230451796175,coherent memory,0.5194677558044927,1.0,0,1
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,1.3148156695112414,single occupation,0.5201964036507203,1.0,1,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,1.3148156695112414,repeated projective,0.5114331185984555,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,1.3148156695112414,adaptive occupation and parity,0.5104877651810545,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,1.3148156695112414,boundary pulse,0.5179141566397805,1.0,0,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,1.3148156695112414,coherent memory,0.5216249932104606,1.0,0,1
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,1.3516082938428653,single occupation,0.5223650062695089,1.0,1,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,1.3516082938428653,repeated projective,0.512660442011292,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,1.3516082938428653,adaptive occupation and parity,0.5116208272898503,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,1.3516082938428653,boundary pulse,0.5198470270682933,1.0,0,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,1.3516082938428653,coherent memory,0.5239401555413509,1.0,0,1
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,1.3884009181744894,single occupation,0.5246871600999439,1.0,1,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,1.3884009181744894,repeated projective,0.5139741254465575,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,1.3884009181744894,adaptive occupation and parity,0.5128349781294445,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,1.3884009181744894,boundary pulse,0.5219178182223287,1.0,0,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,1.3884009181744894,coherent memory,0.5264181011838924,1.0,0,1
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,1.7771531752633465,single occupation,0.5595859004851813,1.0,1,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,1.7771531752633465,repeated projective,0.5336300314850414,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,1.7771531752633465,adaptive occupation and parity,0.5311592917905723,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,1.7771531752633465,boundary pulse,0.5531252884412812,1.0,0,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,1.7771531752633465,coherent memory,0.563531607384501,1.0,0,1
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,2.66572976289502,single occupation,0.7125455194054189,1.0,1,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,2.66572976289502,repeated projective,0.6171071698697015,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,2.66572976289502,adaptive occupation and parity,0.6123959196969195,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,2.66572976289502,boundary pulse,0.6904872705941861,1.0,0,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,2.66572976289502,coherent memory,0.7235990790949709,1.0,0,1
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,3.554306350526693,single occupation,0.9019997948208496,1.0,1,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,3.554306350526693,repeated projective,0.7103237658377926,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,3.554306350526693,adaptive occupation and parity,0.7153367439766449,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,3.554306350526693,boundary pulse,0.8606156135028258,1.0,0,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,3.554306350526693,coherent memory,0.9128911538372958,1.0,0,1
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,4.442882938158366,single occupation,0.9857392460138553,1.0,1,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,4.442882938158366,repeated projective,0.7331812583972211,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,4.442882938158366,adaptive occupation and parity,0.7682753566652458,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,4.442882938158366,boundary pulse,0.9368584000854635,1.0,0,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,4.442882938158366,coherent memory,0.9873431593193964,1.0,0,1
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,5.33145952579004,single occupation,0.9349734498734079,1.0,1,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,5.33145952579004,repeated projective,0.6653697726289161,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,5.33145952579004,adaptive occupation and parity,0.7411385132753316,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,5.33145952579004,boundary pulse,0.860662081157312,1.0,0,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,5.33145952579004,coherent memory,0.9548298734259449,1.0,0,1
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,6.220036113421713,single occupation,0.9217741142328288,1.0,1,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,6.220036113421713,repeated projective,0.5786793149715702,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,6.220036113421713,adaptive occupation and parity,0.6769784946065905,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,6.220036113421713,boundary pulse,0.7054180622997905,1.0,0,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,6.220036113421713,coherent memory,0.9253256785565414,1.0,0,1
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,7.108612701053386,single occupation,0.9282240182700068,1.0,1,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,7.108612701053386,repeated projective,0.5705696634920058,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,7.108612701053386,adaptive occupation and parity,0.6318097763849059,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,7.108612701053386,boundary pulse,0.5901428304092083,1.0,0,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,7.108612701053386,coherent memory,0.9290244995375273,1.0,0,1
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,7.9971892886850595,single occupation,0.9629595350967337,1.0,1,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,7.9971892886850595,repeated projective,0.5675310327574278,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,7.9971892886850595,adaptive occupation and parity,0.6052292195909798,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,7.9971892886850595,boundary pulse,0.5535095382354648,1.0,0,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,7.9971892886850595,coherent memory,0.9638312063481852,1.0,0,1
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,8.885765876316732,single occupation,0.9822317910281885,1.0,1,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,8.885765876316732,repeated projective,0.55894389335018,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,8.885765876316732,adaptive occupation and parity,0.566588214338105,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,8.885765876316732,boundary pulse,0.5491660253621307,1.0,0,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,8.885765876316732,coherent memory,0.9827697274747451,1.0,0,1
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,0.0,single occupation,0.5,0.5,1,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,0.0,repeated projective,0.5,0.5,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,0.0,adaptive occupation and parity,0.5,0.5,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,0.0,boundary pulse,0.5,0.5,0,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,0.0,coherent memory,0.5,0.5,0,1
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,0.09999999999999998,single occupation,0.5000007807875648,0.51,1,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,0.09999999999999998,repeated projective,0.500000434495397,0.51,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,0.09999999999999998,adaptive occupation and parity,0.5000003956973842,0.51,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,0.09999999999999998,boundary pulse,0.5000006790227158,0.51,0,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,0.09999999999999998,coherent memory,0.5000008411943379,0.51,0,1
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,0.7997189288685058,single occupation,0.5030306912464971,1.0,1,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,0.7997189288685058,repeated projective,0.5016996027321041,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,0.7997189288685058,adaptive occupation and parity,0.5015484668409502,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,0.7997189288685058,boundary pulse,0.5026665900529844,1.0,0,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,0.7997189288685058,coherent memory,0.5032568897135613,1.0,0,1
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,0.8365115532001298,single occupation,0.5036096805033651,1.0,1,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,0.8365115532001298,repeated projective,0.5020246736532713,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,0.8365115532001298,adaptive occupation and parity,0.5018450139171949,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,0.8365115532001298,boundary pulse,0.5031779385268267,1.0,0,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,0.8365115532001298,coherent memory,0.5038784057248501,1.0,0,1
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,0.8733041775317538,single occupation,0.5042651076042414,1.0,1,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,0.8733041775317538,repeated projective,0.5023926880054167,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,0.8733041775317538,adaptive occupation and parity,0.5021808694217613,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,0.8733041775317538,boundary pulse,0.5037572283994135,1.0,0,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,0.8733041775317538,coherent memory,0.5045817892486001,1.0,0,1
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,0.8885765876316732,single occupation,0.504560969442361,1.0,1,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,0.8885765876316732,repeated projective,0.5025588158443023,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,0.8885765876316732,adaptive occupation and parity,0.5023325251560301,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,0.8885765876316732,boundary pulse,0.5040188578788306,1.0,0,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,0.8885765876316732,coherent memory,0.5048992385921645,1.0,0,1
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,0.9100968018633777,single occupation,0.5050026829646661,1.0,1,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,0.9100968018633777,repeated projective,0.5028068420871383,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,0.9100968018633777,adaptive occupation and parity,0.5025589955287396,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,0.9100968018633777,boundary pulse,0.5044096087356394,1.0,0,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,0.9100968018633777,coherent memory,0.5053731155129229,1.0,0,1
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,0.9468894261950017,single occupation,0.5058281710331776,1.0,1,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,0.9468894261950017,repeated projective,0.5032703568819507,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,0.9468894261950017,adaptive occupation and parity,0.5029823854139429,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,0.9468894261950017,boundary pulse,0.5051402864450971,1.0,0,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,0.9468894261950017,coherent memory,0.5062585095275005,1.0,0,1
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,0.9836820505266257,single occupation,0.5067473691082267,1.0,1,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,0.9836820505266257,repeated projective,0.5037864651946576,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,0.9836820505266257,adaptive occupation and parity,0.5034540523248803,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,0.9836820505266257,boundary pulse,0.5059545074050925,1.0,0,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,0.9836820505266257,coherent memory,0.5072441227368174,1.0,0,1
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,1.0204746748582496,single occupation,0.5077660858799627,1.0,1,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,1.0204746748582496,repeated projective,0.5043583985941983,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,1.0204746748582496,adaptive occupation and parity,0.5039770184869165,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,1.0204746748582496,boundary pulse,0.5068575372539021,1.0,0,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,1.0204746748582496,coherent memory,0.5083361093747321,1.0,0,1
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,1.0572672991898737,single occupation,0.5088901197598192,1.0,1,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,1.0572672991898737,repeated projective,0.504989374204708,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,1.0572672991898737,adaptive occupation and parity,0.5045543038796643,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,1.0572672991898737,boundary pulse,0.5078546419111081,1.0,0,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,1.0572672991898737,coherent memory,0.5095406025905227,1.0,0,1
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,1.0940599235214976,single occupation,0.5101252370614926,1.0,1,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,1.0940599235214976,repeated projective,0.5056825813872741,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,1.0940599235214976,adaptive occupation and parity,0.5051889149181895,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,1.0940599235214976,boundary pulse,0.5089510678829914,1.0,0,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,1.0940599235214976,coherent memory,0.5108636904173747,1.0,0,1
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,1.1308525478531215,single occupation,0.5114771500973927,1.0,1,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,1.1308525478531215,repeated projective,0.5064411683554539,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,1.1308525478531215,adaptive occupation and parity,0.5058838330740338,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,1.1308525478531215,boundary pulse,0.5101520224119327,1.0,0,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,1.1308525478531215,coherent memory,0.5123113916549162,1.0,0,1
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,1.1676451721847456,single occupation,0.5129514952549541,1.0,1,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,1.1676451721847456,repeated projective,0.5072682287680913,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,1.1676451721847456,adaptive occupation and parity,0.5066420034713838,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,1.1676451721847456,boundary pulse,0.5114626535295672,1.0,0,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,1.1676451721847456,coherent memory,0.513889631737853,1.0,0,1
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,1.2044377965163695,single occupation,0.5145538111173276,1.0,1,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,1.2044377965163695,repeated projective,0.508166788343283,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,1.2044377965163695,adaptive occupation and parity,0.5074663234939328,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,1.2044377965163695,boundary pulse,0.5128880300740637,1.0,0,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,1.2044377965163695,coherent memory,0.5156042186629937,1.0,0,1
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,1.2412304208479936,single occupation,0.5162895166929476,1.0,1,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,1.2412304208479936,repeated projective,0.5091397915375295,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,1.2412304208479936,adaptive occupation and parity,0.5083596314380893,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,1.2412304208479936,boundary pulse,0.514433121732337,1.0,0,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,1.2412304208479936,coherent memory,0.5174608190470268,1.0,0,1
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,1.2780230451796175,single occupation,0.5181638898182266,1.0,1,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,1.2780230451796175,repeated projective,0.5101900883341437,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,1.2780230451796175,adaptive occupation and parity,0.5093246952484501,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,1.2780230451796175,boundary pulse,0.5161027791682617,1.0,0,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,1.2780230451796175,coherent memory,0.5194649343872423,1.0,0,1
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,1.3148156695112414,single occupation,0.5201820457972532,1.0,1,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,1.3148156695112414,repeated projective,0.5113204211848827,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,1.3148156695112414,adaptive occupation and parity,0.5103642013700204,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,1.3148156695112414,boundary pulse,0.5179017142980296,1.0,0,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,1.3148156695112414,coherent memory,0.5216218775970625,1.0,0,1
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,1.3516082938428653,single occupation,0.5223489163418135,1.0,1,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,1.3516082938428653,repeated projective,0.5125334121485227,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,1.3516082938428653,adaptive occupation and parity,0.511480743754121,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,1.3516082938428653,boundary pulse,0.5198344807736762,1.0,0,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,1.3516082938428653,coherent memory,0.5239367498877144,1.0,0,1
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,1.3884009181744894,single occupation,0.5246692288743061,1.0,1,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,1.3884009181744894,repeated projective,0.5138315502697,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,1.3884009181744894,adaptive occupation and parity,0.5126768130588089,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,1.3884009181744894,boundary pulse,0.5219054547355101,1.0,0,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,1.3884009181744894,coherent memory,0.5264144180666307,1.0,0,1
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,1.7771531752633465,single occupation,0.559545198606307,1.0,1,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,1.7771531752633465,repeated projective,0.5332424273652928,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,1.7771531752633465,adaptive occupation and parity,0.5306961375920175,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,1.7771531752633465,boundary pulse,0.5531523869713167,1.0,0,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,1.7771531752633465,coherent memory,0.5635295089991129,1.0,0,1
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,2.66572976289502,single occupation,0.7126418798865004,1.0,1,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,2.66572976289502,repeated projective,0.6157576971550914,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,2.66572976289502,adaptive occupation and parity,0.6103740644193121,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,2.66572976289502,boundary pulse,0.6914864709752924,1.0,0,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,2.66572976289502,coherent memory,0.7238034245998444,1.0,0,1
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,3.554306350526693,single occupation,0.903184331630617,1.0,1,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,3.554306350526693,repeated projective,0.708109758134339,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,3.554306350526693,adaptive occupation and parity,0.7121743325580664,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,3.554306350526693,boundary pulse,0.8647216446628628,1.0,0,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,3.554306350526693,coherent memory,0.9140232884197947,1.0,0,1
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,4.442882938158366,single occupation,0.9884689863904088,1.0,1,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,4.442882938158366,repeated projective,0.7289018863474706,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,4.442882938158366,adaptive occupation and parity,0.7689851326620123,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,4.442882938158366,boundary pulse,0.9437511879865148,1.0,0,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,4.442882938158366,coherent memory,0.9890453160999075,1.0,0,1
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,5.33145952579004,single occupation,0.9373890284855775,1.0,1,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,5.33145952579004,repeated projective,0.6574519294999241,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,5.33145952579004,adaptive occupation and parity,0.7532490580641298,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,5.33145952579004,boundary pulse,0.8709091012750338,1.0,0,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,5.33145952579004,coherent memory,0.9566380065210395,1.0,0,1
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,6.220036113421713,single occupation,0.9236748317926151,1.0,1,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,6.220036113421713,repeated projective,0.5694413785458639,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,6.220036113421713,adaptive occupation and parity,0.7043975751897507,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,6.220036113421713,boundary pulse,0.7213892297006657,1.0,0,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,6.220036113421713,coherent memory,0.9268755981167286,1.0,0,1
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,7.108612701053386,single occupation,0.9284648327360396,1.0,1,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,7.108612701053386,repeated projective,0.5670565003317056,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,7.108612701053386,adaptive occupation and parity,0.6724512558067048,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,7.108612701053386,boundary pulse,0.606244132972056,1.0,0,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,7.108612701053386,coherent memory,0.9293439227577893,1.0,0,1
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,7.9971892886850595,single occupation,0.9638000575169783,1.0,1,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,7.9971892886850595,repeated projective,0.5769530656100752,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,7.9971892886850595,adaptive occupation and parity,0.6583994681075628,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,7.9971892886850595,boundary pulse,0.5674478806330598,1.0,0,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,7.9971892886850595,coherent memory,0.9647256969072362,1.0,0,1
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,8.885765876316732,single occupation,0.9846062674138243,1.0,1,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,8.885765876316732,repeated projective,0.5832185791009976,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,8.885765876316732,adaptive occupation and parity,0.6307886524242922,1.0,2,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,8.885765876316732,boundary pulse,0.5658504756342567,1.0,0,0
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,filled,7,8.885765876316732,coherent memory,0.9852932460735886,1.0,0,1

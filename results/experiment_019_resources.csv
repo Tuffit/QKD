@@ -1,0 +1,97 @@
+model,length,majoranas_per_cell,strength,family,geometry,placement,preparation,seed,hilbert_dimension,parity_sector_dimension,modes_per_cell,total_modes,accessible_modes,access,max_link,link_norms,total_link_norm,hamiltonian_rms,onsite_centered_norm_sum,hamiltonian_centered_norm_upper,copies,mode_preparations,output_rail_occupations
+engineered,2,4,0.0,none,engineered,all,both,7,16,8,2,4,2,even algebra of final complete cell,1.0,1,1.0,0.4999999999999998,0.0,1.0,1,4,2
+uniform,2,4,0.0,none,uniform,all,both,7,16,8,2,4,2,even algebra of final complete cell,1.0,1,1.0,0.4999999999999998,0.0,1.0,1,4,2
+spatial SYK,2,4,0.1,SYK,uniform,all,both,7,16,8,2,4,2,even algebra of final complete cell,1.0,1,1.0,0.519615242270663,0.2,1.2,1,4,2
+spatial SYK,2,4,0.25,SYK,uniform,all,both,7,16,8,2,4,2,even algebra of final complete cell,1.0,1,1.0,0.6123724356957944,0.5,1.5,1,4,2
+spatial SYK,2,4,1.0,SYK,uniform,all,both,7,16,8,2,4,2,even algebra of final complete cell,1.0,1,1.0,1.5,2.0,3.0,1,4,2
+quadratic RMS,2,4,0.25,quadratic RMS,uniform,all,both,7,16,8,2,4,2,even algebra of final complete cell,1.0,1,1.0,0.6123724356957944,0.6088881589935338,1.6088881589935338,1,4,2
+quadratic RMS,2,4,1.0,quadratic RMS,uniform,all,both,7,16,8,2,4,2,even algebra of final complete cell,1.0,1,1.0,1.5,2.435552635974135,3.435552635974135,1,4,2
+quadratic norm,2,4,0.25,quadratic norm,uniform,all,both,7,16,8,2,4,2,even algebra of final complete cell,1.0,1,1.0,0.5784110337551517,0.49999999999999994,1.5,1,4,2
+engineered,2,6,0.0,none,engineered,all,both,7,64,32,3,6,3,even algebra of final complete cell,1.0,1,1.0,0.4999999999999999,0.0,1.0,1,6,2
+uniform,2,6,0.0,none,uniform,all,both,7,64,32,3,6,3,even algebra of final complete cell,1.0,1,1.0,0.4999999999999999,0.0,1.0,1,6,2
+spatial SYK,2,6,0.1,SYK,uniform,all,both,7,64,32,3,6,3,even algebra of final complete cell,1.0,1,1.0,0.519615242270663,0.2677372045753749,1.267737204575375,1,6,2
+spatial SYK,2,6,0.25,SYK,uniform,all,both,7,64,32,3,6,3,even algebra of final complete cell,1.0,1,1.0,0.6123724356957944,0.6693430114384371,1.669343011438437,1,6,2
+spatial SYK,2,6,1.0,SYK,uniform,all,both,7,64,32,3,6,3,even algebra of final complete cell,1.0,1,1.0,1.5000000000000002,2.6773720457537484,3.6773720457537484,1,6,2
+quadratic RMS,2,6,0.25,quadratic RMS,uniform,all,both,7,64,32,3,6,3,even algebra of final complete cell,1.0,1,1.0,0.6123724356957945,0.6965569262654066,1.6965569262654066,1,6,2
+quadratic RMS,2,6,1.0,quadratic RMS,uniform,all,both,7,64,32,3,6,3,even algebra of final complete cell,1.0,1,1.0,1.5,2.786227705061626,3.786227705061626,1,6,2
+quadratic norm,2,6,0.25,quadratic norm,uniform,all,both,7,64,32,3,6,3,even algebra of final complete cell,1.0,1,1.0,0.637718490251607,0.7785306920008346,1.7785306920008346,1,6,2
+engineered,2,8,0.0,none,engineered,all,both,7,256,128,4,8,4,even algebra of final complete cell,1.0,1,1.0,0.49999999999999994,0.0,1.0,1,8,2
+uniform,2,8,0.0,none,uniform,all,both,7,256,128,4,8,4,even algebra of final complete cell,1.0,1,1.0,0.49999999999999994,0.0,1.0,1,8,2
+spatial SYK,2,8,0.1,SYK,uniform,all,both,7,256,128,4,8,4,even algebra of final complete cell,1.0,1,1.0,0.5196152422706635,0.3459894922449835,1.3459894922449835,1,8,2
+spatial SYK,2,8,0.25,SYK,uniform,all,both,7,256,128,4,8,4,even algebra of final complete cell,1.0,1,1.0,0.6123724356957944,0.8649737306124592,1.8649737306124592,1,8,2
+spatial SYK,2,8,1.0,SYK,uniform,all,both,7,256,128,4,8,4,even algebra of final complete cell,1.0,1,1.0,1.4999999999999993,3.4598949224498368,4.459894922449837,1,8,2
+quadratic RMS,2,8,0.25,quadratic RMS,uniform,all,both,7,256,128,4,8,4,even algebra of final complete cell,1.0,1,1.0,0.6123724356957942,0.8100770325822184,1.8100770325822184,1,8,2
+quadratic RMS,2,8,1.0,quadratic RMS,uniform,all,both,7,256,128,4,8,4,even algebra of final complete cell,1.0,1,1.0,1.5,3.2403081303288737,4.240308130328874,1,8,2
+quadratic norm,2,8,0.25,quadratic norm,uniform,all,both,7,256,128,4,8,4,even algebra of final complete cell,1.0,1,1.0,0.6634400274852933,0.9641265014240297,1.9641265014240297,1,8,2
+engineered,3,4,0.0,none,engineered,all,both,7,64,32,2,6,2,even algebra of final complete cell,1.0,1 1,2.0,0.7071067811865475,0.0,2.0,1,6,2
+uniform,3,4,0.0,none,uniform,all,both,7,64,32,2,6,2,even algebra of final complete cell,1.0,1 1,2.0,0.7071067811865475,0.0,2.0,1,6,2
+spatial SYK,3,4,0.1,SYK,uniform,all,both,7,64,32,2,6,2,even algebra of final complete cell,1.0,1 1,2.0,0.7280109889280516,0.30000000000000004,2.3,1,6,2
+spatial SYK,3,4,0.25,SYK,uniform,all,both,7,64,32,2,6,2,even algebra of final complete cell,1.0,1 1,2.0,0.8291561975888498,0.75,2.75,1,6,2
+spatial SYK,3,4,1.0,SYK,uniform,all,both,7,64,32,2,6,2,even algebra of final complete cell,1.0,1 1,2.0,1.8708286933869707,3.0,5.0,1,6,2
+quadratic RMS,3,4,0.25,quadratic RMS,uniform,all,both,7,64,32,2,6,2,even algebra of final complete cell,1.0,1 1,2.0,0.8291561975888497,0.955343266444976,2.955343266444976,1,6,2
+quadratic RMS,3,4,1.0,quadratic RMS,uniform,all,both,7,64,32,2,6,2,even algebra of final complete cell,1.0,1 1,2.0,1.8708286933869702,3.821373065779904,5.821373065779904,1,6,2
+quadratic norm,3,4,0.25,quadratic norm,uniform,all,both,7,64,32,2,6,2,even algebra of final complete cell,1.0,1 1,2.0,0.785559012314072,0.75,2.75,1,6,2
+hybrid all,3,4,0.1,SYK,engineered,all,both,7,64,32,2,6,2,even algebra of final complete cell,1.0,1 1,2.0,0.7280109889280516,0.30000000000000004,2.3,1,6,2
+hybrid all,3,4,0.25,SYK,engineered,all,both,7,64,32,2,6,2,even algebra of final complete cell,1.0,1 1,2.0,0.8291561975888498,0.75,2.75,1,6,2
+hybrid all,3,4,0.5,SYK,engineered,all,both,7,64,32,2,6,2,even algebra of final complete cell,1.0,1 1,2.0,1.118033988749895,1.5,3.5,1,6,2
+hybrid interior,3,4,0.1,SYK,engineered,interior,both,7,64,32,2,6,2,even algebra of final complete cell,1.0,1 1,2.0,0.7141428428542849,0.1,2.1,1,6,2
+hybrid interior,3,4,0.25,SYK,engineered,interior,both,7,64,32,2,6,2,even algebra of final complete cell,1.0,1 1,2.0,0.7499999999999999,0.25,2.25,1,6,2
+hybrid interior,3,4,0.5,SYK,engineered,interior,both,7,64,32,2,6,2,even algebra of final complete cell,1.0,1 1,2.0,0.8660254037844386,0.5,2.5,1,6,2
+engineered,3,6,0.0,none,engineered,all,both,7,512,256,3,9,3,even algebra of final complete cell,1.0,1 1,2.0,0.7071067811865474,0.0,2.0,1,9,2
+uniform,3,6,0.0,none,uniform,all,both,7,512,256,3,9,3,even algebra of final complete cell,1.0,1 1,2.0,0.7071067811865474,0.0,2.0,1,9,2
+spatial SYK,3,6,0.1,SYK,uniform,all,both,7,512,256,3,9,3,even algebra of final complete cell,1.0,1 1,2.0,0.7280109889280519,0.3974544573649731,2.397454457364973,1,9,2
+spatial SYK,3,6,0.25,SYK,uniform,all,both,7,512,256,3,9,3,even algebra of final complete cell,1.0,1 1,2.0,0.8291561975888492,0.9936361434124324,2.9936361434124326,1,9,2
+spatial SYK,3,6,1.0,SYK,uniform,all,both,7,512,256,3,9,3,even algebra of final complete cell,1.0,1 1,2.0,1.8708286933869709,3.97454457364973,5.97454457364973,1,9,2
+quadratic RMS,3,6,0.25,quadratic RMS,uniform,all,both,7,512,256,3,9,3,even algebra of final complete cell,1.0,1 1,2.0,0.8291561975888497,1.0912335032158347,3.0912335032158347,1,9,2
+quadratic RMS,3,6,1.0,quadratic RMS,uniform,all,both,7,512,256,3,9,3,even algebra of final complete cell,1.0,1 1,2.0,1.8708286933869698,4.364934012863339,6.364934012863339,1,9,2
+quadratic norm,3,6,0.25,quadratic norm,uniform,all,both,7,512,256,3,9,3,even algebra of final complete cell,1.0,1 1,2.0,0.842348758483633,1.1415183530800448,3.141518353080045,1,9,2
+hybrid all,3,6,0.1,SYK,engineered,all,both,7,512,256,3,9,3,even algebra of final complete cell,1.0,1 1,2.0,0.7280109889280519,0.3974544573649731,2.397454457364973,1,9,2
+hybrid all,3,6,0.25,SYK,engineered,all,both,7,512,256,3,9,3,even algebra of final complete cell,1.0,1 1,2.0,0.8291561975888492,0.9936361434124324,2.9936361434124326,1,9,2
+hybrid all,3,6,0.5,SYK,engineered,all,both,7,512,256,3,9,3,even algebra of final complete cell,1.0,1 1,2.0,1.118033988749894,1.987272286824865,3.987272286824865,1,9,2
+hybrid interior,3,6,0.1,SYK,engineered,interior,both,7,512,256,3,9,3,even algebra of final complete cell,1.0,1 1,2.0,0.7141428428542849,0.13016495985905013,2.13016495985905,1,9,2
+hybrid interior,3,6,0.25,SYK,engineered,interior,both,7,512,256,3,9,3,even algebra of final complete cell,1.0,1 1,2.0,0.75,0.3254123996476253,2.3254123996476253,1,9,2
+hybrid interior,3,6,0.5,SYK,engineered,interior,both,7,512,256,3,9,3,even algebra of final complete cell,1.0,1 1,2.0,0.8660254037844376,0.6508247992952506,2.6508247992952505,1,9,2
+engineered,3,8,0.0,none,engineered,all,both,7,4096,2048,4,12,4,even algebra of final complete cell,1.0,1 1,2.0,0.7071067811865475,0.0,2.0,1,12,2
+uniform,3,8,0.0,none,uniform,all,both,7,4096,2048,4,12,4,even algebra of final complete cell,1.0,1 1,2.0,0.7071067811865475,0.0,2.0,1,12,2
+spatial SYK,3,8,0.0,SYK,uniform,all,both,7,4096,2048,4,12,4,even algebra of final complete cell,1.0,1 1,2.0,0.7071067811865475,0.0,2.0,1,12,2
+spatial SYK,3,8,0.05,SYK,uniform,all,both,7,4096,2048,4,12,4,even algebra of final complete cell,1.0,1 1,2.0,0.7123903424387508,0.2660869817097782,2.266086981709778,1,12,2
+spatial SYK,3,8,0.1,SYK,uniform,all,both,7,4096,2048,4,12,4,even algebra of final complete cell,1.0,1 1,2.0,0.7280109889280532,0.5321739634195564,2.5321739634195564,1,12,2
+spatial SYK,3,8,0.25,SYK,uniform,all,both,7,4096,2048,4,12,4,even algebra of final complete cell,1.0,1 1,2.0,0.8291561975888471,1.3304349085488916,3.3304349085488916,1,12,2
+spatial SYK,3,8,0.5,SYK,uniform,all,both,7,4096,2048,4,12,4,even algebra of final complete cell,1.0,1 1,2.0,1.1180339887498916,2.660869817097783,4.660869817097783,1,12,2
+spatial SYK,3,8,1.0,SYK,uniform,all,both,7,4096,2048,4,12,4,even algebra of final complete cell,1.0,1 1,2.0,1.8708286933869709,5.321739634195566,7.321739634195566,1,12,2
+spatial SYK,3,8,2.0,SYK,uniform,all,both,7,4096,2048,4,12,4,even algebra of final complete cell,1.0,1 1,2.0,3.5355339059327515,10.643479268391133,12.643479268391133,1,12,2
+quadratic RMS,3,8,0.25,quadratic RMS,uniform,all,both,7,4096,2048,4,12,4,even algebra of final complete cell,1.0,1 1,2.0,0.8291561975888513,1.217026013390408,3.217026013390408,1,12,2
+quadratic RMS,3,8,1.0,quadratic RMS,uniform,all,both,7,4096,2048,4,12,4,even algebra of final complete cell,1.0,1 1,2.0,1.870828693386973,4.868104053561632,6.868104053561632,1,12,2
+quadratic norm,3,8,0.25,quadratic norm,uniform,all,both,7,4096,2048,4,12,4,even algebra of final complete cell,1.0,1 1,2.0,0.8814480305660104,1.4436994931813965,3.4436994931813967,1,12,2
+hybrid all,3,8,0.0,SYK,engineered,all,both,7,4096,2048,4,12,4,even algebra of final complete cell,1.0,1 1,2.0,0.7071067811865475,0.0,2.0,1,12,2
+hybrid all,3,8,0.05,SYK,engineered,all,both,7,4096,2048,4,12,4,even algebra of final complete cell,1.0,1 1,2.0,0.7123903424387508,0.2660869817097782,2.266086981709778,1,12,2
+hybrid all,3,8,0.1,SYK,engineered,all,both,7,4096,2048,4,12,4,even algebra of final complete cell,1.0,1 1,2.0,0.7280109889280532,0.5321739634195564,2.5321739634195564,1,12,2
+hybrid all,3,8,0.25,SYK,engineered,all,both,7,4096,2048,4,12,4,even algebra of final complete cell,1.0,1 1,2.0,0.8291561975888471,1.3304349085488916,3.3304349085488916,1,12,2
+hybrid all,3,8,0.5,SYK,engineered,all,both,7,4096,2048,4,12,4,even algebra of final complete cell,1.0,1 1,2.0,1.1180339887498916,2.660869817097783,4.660869817097783,1,12,2
+hybrid all,3,8,1.0,SYK,engineered,all,both,7,4096,2048,4,12,4,even algebra of final complete cell,1.0,1 1,2.0,1.8708286933869709,5.321739634195566,7.321739634195566,1,12,2
+hybrid all,3,8,2.0,SYK,engineered,all,both,7,4096,2048,4,12,4,even algebra of final complete cell,1.0,1 1,2.0,3.5355339059327515,10.643479268391133,12.643479268391133,1,12,2
+hybrid interior,3,8,0.0,SYK,engineered,interior,both,7,4096,2048,4,12,4,even algebra of final complete cell,1.0,1 1,2.0,0.7071067811865475,0.0,2.0,1,12,2
+hybrid interior,3,8,0.05,SYK,engineered,interior,both,7,4096,2048,4,12,4,even algebra of final complete cell,1.0,1 1,2.0,0.7088723439378881,0.08592214009366517,2.085922140093665,1,12,2
+hybrid interior,3,8,0.1,SYK,engineered,interior,both,7,4096,2048,4,12,4,even algebra of final complete cell,1.0,1 1,2.0,0.7141428428542869,0.17184428018733033,2.1718442801873303,1,12,2
+hybrid interior,3,8,0.25,SYK,engineered,interior,both,7,4096,2048,4,12,4,even algebra of final complete cell,1.0,1 1,2.0,0.7499999999999974,0.4296107004683265,2.4296107004683263,1,12,2
+hybrid interior,3,8,0.5,SYK,engineered,interior,both,7,4096,2048,4,12,4,even algebra of final complete cell,1.0,1 1,2.0,0.8660254037844394,0.859221400936653,2.859221400936653,1,12,2
+hybrid interior,3,8,1.0,SYK,engineered,interior,both,7,4096,2048,4,12,4,even algebra of final complete cell,1.0,1 1,2.0,1.224744871391584,1.718442801873306,3.718442801873306,1,12,2
+hybrid interior,3,8,2.0,SYK,engineered,interior,both,7,4096,2048,4,12,4,even algebra of final complete cell,1.0,1 1,2.0,2.121320343559635,3.436885603746612,5.436885603746612,1,12,2
+engineered,4,6,0.0,none,engineered,all,both,7,4096,2048,3,12,3,even algebra of final complete cell,1.0,0.866025403784 1 0.866025403784,2.732050807568877,0.7905694150420948,0.0,2.732050807568877,1,12,2
+uniform,4,6,0.0,none,uniform,all,both,7,4096,2048,3,12,3,even algebra of final complete cell,1.0,1 1 1,3.0,0.8660254037844386,0.0,3.0,1,12,2
+spatial SYK,4,6,0.1,SYK,uniform,all,both,7,4096,2048,3,12,3,even algebra of final complete cell,1.0,1 1 1,3.0,0.8888194417315584,0.532111644371412,3.532111644371412,1,12,2
+spatial SYK,4,6,0.25,SYK,uniform,all,both,7,4096,2048,3,12,3,even algebra of final complete cell,1.0,1 1 1,3.0,1.0000000000000107,1.3302791109285295,4.3302791109285295,1,12,2
+spatial SYK,4,6,1.0,SYK,uniform,all,both,7,4096,2048,3,12,3,even algebra of final complete cell,1.0,1 1 1,3.0,2.179449471770332,5.321116443714118,8.321116443714118,1,12,2
+quadratic RMS,4,6,0.25,quadratic RMS,uniform,all,both,7,4096,2048,3,12,3,even algebra of final complete cell,1.0,1 1 1,3.0,0.9999999999999948,1.438700095472977,4.438700095472977,1,12,2
+quadratic RMS,4,6,1.0,quadratic RMS,uniform,all,both,7,4096,2048,3,12,3,even algebra of final complete cell,1.0,1 1 1,3.0,2.1794494717703414,5.754800381891908,8.754800381891908,1,12,2
+quadratic norm,4,6,0.25,quadratic norm,uniform,all,both,7,4096,2048,3,12,3,even algebra of final complete cell,1.0,1 1 1,3.0,1.0182916638584492,1.5281073332741735,4.528107333274173,1,12,2
+hybrid all,4,6,0.1,SYK,engineered,all,both,7,4096,2048,3,12,3,even algebra of final complete cell,1.0,0.866025403784 1 0.866025403784,2.732050807568877,0.8154753215150039,0.532111644371412,3.2641624519402894,1,12,2
+hybrid all,4,6,0.25,SYK,engineered,all,both,7,4096,2048,3,12,3,even algebra of final complete cell,1.0,0.866025403784 1 0.866025403784,2.732050807568877,0.9354143466934947,1.3302791109285295,4.062329918497406,1,12,2
+hybrid all,4,6,0.5,SYK,engineered,all,both,7,4096,2048,3,12,3,even algebra of final complete cell,1.0,0.866025403784 1 0.866025403784,2.732050807568877,1.274754878398192,2.660558221857059,5.392609029425936,1,12,2
+hybrid interior,4,6,0.1,SYK,engineered,interior,both,7,4096,2048,3,12,3,even algebra of final complete cell,1.0,0.866025403784 1 0.866025403784,2.732050807568877,0.8031189202104513,0.2598822126486483,2.9919330202175254,1,12,2
+hybrid interior,4,6,0.25,SYK,engineered,interior,both,7,4096,2048,3,12,3,even algebra of final complete cell,1.0,0.866025403784 1 0.866025403784,2.732050807568877,0.8660254037844379,0.6497055316216207,3.381756339190498,1,12,2
+hybrid interior,4,6,0.5,SYK,engineered,interior,both,7,4096,2048,3,12,3,even algebra of final complete cell,1.0,0.866025403784 1 0.866025403784,2.732050807568877,1.060660171779815,1.2994110632432414,4.031461870812119,1,12,2
+hybrid selected,4,6,0.1,SYK,engineered,selected,both,7,4096,2048,3,12,3,even algebra of final complete cell,1.0,0.866025403784 1 0.866025403784,2.732050807568877,0.7968688725254621,0.13016495985905013,2.8622157674279274,1,12,2
+hybrid selected,4,6,0.25,SYK,engineered,selected,both,7,4096,2048,3,12,3,even algebra of final complete cell,1.0,0.866025403784 1 0.866025403784,2.732050807568877,0.829156197588846,0.3254123996476253,3.0574632072165024,1,12,2
+hybrid selected,4,6,0.5,SYK,engineered,selected,both,7,4096,2048,3,12,3,even algebra of final complete cell,1.0,0.866025403784 1 0.866025403784,2.732050807568877,0.9354143466934813,0.6508247992952506,3.3828756068641277,1,12,2
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,both,7,4096,2048,4,12,4,even algebra of final complete cell,1.0,1 1,2.0,0.7123903424387508,0.2660869817097782,2.266086981709778,1,12,2

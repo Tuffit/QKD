@@ -1,0 +1,201 @@
+{
+  "revision": "38a1631b20c21d55d1829ff5c8c6b9ba4f1e80d1",
+  "runtime_s": 249.56239329600004,
+  "tolerance": 1e-08,
+  "validation": {
+    "full_link_operator_norm": 2.220446049250313e-15,
+    "CAR": 2.220446049250313e-16,
+    "local_rms_match": 2.220446049250313e-16,
+    "local_norm_match": 4.440892098500626e-16,
+    "local_sector_projection": 5.002445378585241e-16,
+    "independent_bond_locality": 0.0,
+    "archive_018_64": 0.0,
+    "archive_017": 0.0,
+    "hermiticity": 0.0,
+    "centered_total_energy": 8.326672684688674e-17,
+    "parity": 0.0,
+    "complete_cells": 0.0,
+    "initial_complement": 0.0,
+    "initial_same_parity": 0.0,
+    "lambda_zero": 0.0,
+    "link_norm_cap": 0.0,
+    "state_normalization": 4.1522341120980855e-14,
+    "state_positivity": 2.5215996155563977e-16,
+    "occupation_probability": 4.1522341120980855e-14,
+    "passive_certificate": 4.440892098500626e-16,
+    "frozen_below_helstrom": 2.220446049250313e-16,
+    "quadratic_path": 2.1094237467877974e-15,
+    "PST_regression": 1.1102230246251565e-15,
+    "active_normalization": 2.3314683517128287e-15,
+    "active_certificate": 4.440892098500626e-16,
+    "onsite_rms_by_cell": 4.440892098500626e-16,
+    "onsite_norm_by_cell": 6.106226635438361e-16,
+    "independent_propagation": 1.0902581824229522e-14,
+    "clifford_parseval": 1.5543122344752192e-15,
+    "clifford_even": 1.1577895771668188e-29,
+    "independent_fermionic_reduction": 0.0,
+    "qet_local_helstrom": 0.0,
+    "envelope_certificate": 8.881784197001252e-16,
+    "budget_018_erasures": 0.0,
+    "disconnected_hides": 5.891292308927739e-16
+  },
+  "pilot_seed": 7,
+  "heldout_seeds": [
+    1901,
+    1902,
+    1903,
+    1904,
+    1905,
+    1906,
+    1907,
+    1908,
+    1909,
+    1910,
+    1911,
+    1912,
+    1913,
+    1914,
+    1915,
+    1916,
+    1917,
+    1918,
+    1919,
+    1920
+  ],
+  "lambda_grid": [
+    0.0,
+    0.05,
+    0.1,
+    0.25,
+    0.5,
+    1.0,
+    2.0
+  ],
+  "phases": [
+    0.0,
+    2.0,
+    81
+  ],
+  "max_physical_link": 1.0,
+  "hbar": 1.0,
+  "largest_hilbert_dimension": 4096,
+  "precision": "float64/complex128",
+  "local_conventions": "repository gamma^2=1/2, real J_ijkl variance 6/n^3; normalize each local centered RMS, or separately match norm",
+  "python": "3.11.0",
+  "numpy": "2.1.0",
+  "scipy": "1.14.0",
+  "matplotlib": "3.11.2",
+  "shortlist": [
+    {
+      "name": "engineered",
+      "length": 3,
+      "majoranas": 8,
+      "family": "none",
+      "geometry": "engineered",
+      "strength": 0.0,
+      "placement": "all"
+    },
+    {
+      "name": "spatial SYK",
+      "length": 3,
+      "majoranas": 8,
+      "family": "SYK",
+      "geometry": "uniform",
+      "strength": 0.25,
+      "placement": "all"
+    },
+    {
+      "name": "hybrid interior",
+      "length": 3,
+      "majoranas": 8,
+      "family": "SYK",
+      "geometry": "engineered",
+      "strength": 0.1,
+      "placement": "interior"
+    }
+  ],
+  "pilot_selected_followup": {
+    "name": "SYK weak follow-up",
+    "length": 3,
+    "majoranas": 8,
+    "family": "SYK",
+    "geometry": "uniform",
+    "strength": 0.05,
+    "placement": "all"
+  },
+  "active_clocks": "every eighth sample, certificate endpoint, 17 points from 0.72 to 1.25 times passive crossing estimate",
+  "heldout_perturbations": [
+    [
+      "independent local disorder",
+      "none",
+      0.0
+    ],
+    [
+      "weak links",
+      "link",
+      0.01
+    ],
+    [
+      "strong links",
+      "link",
+      0.1
+    ],
+    [
+      "onsite field",
+      "onsite",
+      0.05
+    ],
+    [
+      "weak shortcut",
+      "shortcut",
+      0.005
+    ],
+    [
+      "preparation flip",
+      "none",
+      0.03
+    ],
+    [
+      "clock uncertainty",
+      "none",
+      0.05
+    ]
+  ],
+  "stopping": "nominal and held-out through 2 PST times, first contiguous sampled 95% window, no active SDP at the full physical pad",
+  "clocks": "seed-7 occupation maximum on [0.65,1.35] PST, frozen across all held-out seeds",
+  "table_rows": {
+    "nominal": 192,
+    "curves": 15552,
+    "resources": 96,
+    "cells": 281,
+    "sectors": 6,
+    "spatial": 2604,
+    "mechanism": 420,
+    "growth": 100,
+    "active": 1305,
+    "robustness": 560,
+    "budget": 160,
+    "negative": 405,
+    "readout": 4,
+    "pareto": 4,
+    "archive": 3
+  },
+  "figures": [
+    "experiment_019_figures/01_architecture.pdf",
+    "experiment_019_figures/01_architecture.png",
+    "experiment_019_figures/02_interaction.pdf",
+    "experiment_019_figures/02_interaction.png",
+    "experiment_019_figures/03_comparison.pdf",
+    "experiment_019_figures/03_comparison.png",
+    "experiment_019_figures/04_propagation.pdf",
+    "experiment_019_figures/04_propagation.png",
+    "experiment_019_figures/05_operators.pdf",
+    "experiment_019_figures/05_operators.png",
+    "experiment_019_figures/06_active.pdf",
+    "experiment_019_figures/06_active.png",
+    "experiment_019_figures/07_robustness.pdf",
+    "experiment_019_figures/07_robustness.png",
+    "experiment_019_figures/08_pareto.pdf",
+    "experiment_019_figures/08_pareto.png"
+  ]
+}

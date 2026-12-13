@@ -1,0 +1,5 @@
+model,length,majoranas_per_cell,strength,family,geometry,placement,preparation,seed,clock,helstrom,feedback,zero_rotation,no_feedback,energy,angle,energy_distinct
+engineered,3,8,0.0,none,engineered,all,vacuum,7,4.442882938158366,1.0,0.5,0.5,0.5,0.5,0.0,1
+spatial SYK,3,8,0.25,SYK,uniform,all,vacuum,7,3.554306350526693,0.7739072481587029,0.5,0.4999999999999997,0.6881183824495121,0.6017202362029379,0.6872233929727672,16
+hybrid interior,3,8,0.1,SYK,engineered,interior,vacuum,7,4.442882938158366,0.9825023424074409,0.5,0.49999999999999956,0.9714975666172485,0.5000000000000004,0.6872233929727672,1
+SYK weak follow-up,3,8,0.05,SYK,uniform,all,vacuum,7,4.442882938158366,0.987171475579524,0.5,0.5,0.5,0.6749176778970183,0.0,16
