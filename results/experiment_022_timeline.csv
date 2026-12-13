@@ -1,0 +1,9 @@
+event,phase,elapsed
+custody and commitment,COMMITTED,
+challenge,AUDITING,
+audit,AUDITING,
+accept,ACCEPTED,
+clock starts,RUNNING,0.0
+voluntary,RUNNING,10.706257337024724
+automatic capture,RELEASED,100.53096491487338
+terminate,TERMINATED,100.53096491487338

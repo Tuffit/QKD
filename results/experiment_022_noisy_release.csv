@@ -1,0 +1,13 @@
+scenario,level,code,branches,single_exact,single_declared_fail,single_undetected,first_decoder_only_undetected,ideal_validated_exact,ideal_declared_fail,ideal_undetected,worst_condition_single_exact,scope
+links,0.01,uncoded,24,0.16258251188088507,0.837417488119115,0.0,0.0,0.3680753653520449,0.631924634647955,0.0,0.011354843139427731,archived modeled channels and exact conditional decoding
+links,0.01,hamming4,24,0.9999328036287954,6.719637120447879e-05,0.0,0.0,0.9999999999962509,3.749014098223835e-12,0.0,0.9996223543615426,archived modeled channels and exact conditional decoding
+clock,0.01,uncoded,24,0.5912939334786754,0.4087060665213247,0.0,0.0,0.7833488064610149,0.21665119353898493,0.0,0.027473305981226246,archived modeled channels and exact conditional decoding
+clock,0.01,hamming4,24,0.9999865507194109,1.344928058905357e-05,0.0,0.0,0.9999999999997949,2.0504140402035304e-13,0.0,0.9998403919725598,archived modeled channels and exact conditional decoding
+detector,0.001,uncoded,1,0.7732687760416478,0.0,0.22673122395835224,0.22673122395835224,0.988344417105545,0.011655582894455006,0.0,0.7732687760416478,archived modeled channels and exact conditional decoding
+detector,0.001,hamming4,1,0.9982067594016881,0.0017896758915724046,3.56470673948283e-06,3.571097826736088e-06,0.999999994233455,5.766545030118034e-09,0.0,0.9982067594016881,archived modeled channels and exact conditional decoding
+shared detector fault,0.01,uncoded,2,0.99,0.0,0.01,0.01,0.99,0.01,0.0,0.0,archived modeled channels and exact conditional decoding
+shared detector fault,0.01,hamming4,2,0.99,0.0,0.01,0.01,0.99,0.01,0.0,0.0,archived modeled channels and exact conditional decoding
+parasitic,0.001,uncoded,24,0.9967858732460647,0.003214126753935365,0.0,0.0,0.9999997520077968,2.479922032968349e-07,0.0,0.9865294019095249,archived modeled channels and exact conditional decoding
+parasitic,0.001,hamming4,24,0.9999999999999969,2.903366054682346e-15,0.0,0.0,0.9999999999999997,2.1060637826502574e-42,0.0,0.9999999999999653,archived modeled channels and exact conditional decoding
+calibration,0.005,uncoded,24,0.7283937274905963,0.2716062725094034,0.0,0.0,0.9596697153288605,0.04033028467113944,0.0,0.4586557397797987,archived modeled channels and exact conditional decoding
+calibration,0.005,hamming4,24,0.9999999384714936,6.152850622498511e-08,0.0,0.0,0.9999999999999997,4.44956486839557e-21,0.0,0.9999996264474368,archived modeled channels and exact conditional decoding

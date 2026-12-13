@@ -1,0 +1,201 @@
+config,model,parameter,single_good_failure,whole_honest_recovery,joint_upper,scope,total_norm,T_hide,elapsed_prestart,remaining_hide,passive_diameter_upper,active_distance_upper,honest_audit_pass,T_hide_general_locality
+A,bounded shared readout clock,0.0,0.0,1.0,0.017866073214464286,uniform on good preparations at every supported fixed offset,,,,,,,,
+A,bounded shared readout clock,0.001,0.03916223926776341,0.9999399376183259,0.03071796476236692,uniform on good preparations at every supported fixed offset,,,,,,,,
+A,bounded shared readout clock,0.005,0.6316613606919923,0.7479695966129216,0.5022773608619008,uniform on good preparations at every supported fixed offset,,,,,,,,
+A,bounded shared readout clock,0.01,0.9815950093245224,0.054204975555443874,0.9730062924720874,uniform on good preparations at every supported fixed offset,,,,,,,,
+A,bounded shared readout clock,0.02,0.9999998854787867,3.4356360052543526e-07,1.0,uniform on good preparations at every supported fixed offset,,,,,,,,
+A,device-wide parasitic norm,0.0,,,,uniform Duhamel correction; no release calibration,0.0,53.53128668512361,,,,,,
+A,device-wide parasitic norm,1e-09,,,,uniform Duhamel correction; no release calibration,2.0560000000000003e-06,53.521885468759294,,,,,,
+A,device-wide parasitic norm,1e-08,,,,uniform Duhamel correction; no release calibration,2.056e-05,53.4324951417979,,,,,,
+A,device-wide parasitic norm,1e-07,,,,uniform Duhamel correction; no release calibration,0.00020559999999999998,48.53650539798507,,,,,,
+A,device-wide parasitic norm,1e-06,,,,uniform Duhamel correction; no release calibration,0.002056,4.863813229571984,,,,,,
+A,device-wide parasitic norm,1e-05,,,,uniform Duhamel correction; no release calibration,0.020560000000000002,0.4863813229571984,,,,,,
+A,active transport during loading,0.0,,,,uniform scalar residual transport; audit completeness changes,,,0.0,53.53128668512361,0.0,0.0,1.0,
+A,active transport during loading,0.001,,,,uniform scalar residual transport; audit completeness changes,,,0.10053096491487339,53.43075572020874,0.0,3.496524910156526e-174,0.8189366584600768,
+A,active transport during loading,0.01,,,,uniform scalar residual transport; audit completeness changes,,,1.0053096491487339,52.525977035974876,3.943742494894013e-225,3.496524910156409e-111,2.111922654048526e-09,
+A,active transport during loading,0.05,,,,uniform scalar residual transport; audit completeness changes,,,5.026548245743669,48.50473843937994,4.0936431075053935e-137,3.790939903741229e-67,7.989823184383301e-218,
+A,active transport during loading,0.1,,,,uniform scalar residual transport; audit completeness changes,,,10.053096491487338,43.47819019363627,2.3601629529065683e-99,3.4965249101563917e-48,0.0,
+A,certified link norm inflation,0.0,,,,quadratic creator bound requires protected quadratic bulk; general locality fallback shown,,53.53128668512361,,,,,,13.530876958103335
+A,certified link norm inflation,0.01,,,,quadratic creator bound requires protected quadratic bulk; general locality fallback shown,,53.00127394566693,,,,,,13.396907879310234
+A,certified link norm inflation,0.05,,,,quadratic creator bound requires protected quadratic bulk; general locality fallback shown,,50.98217779535582,,,,,,12.886549483907942
+A,certified link norm inflation,0.1,,,,quadratic creator bound requires protected quadratic bulk; general locality fallback shown,,48.66480607738509,,,,,,12.300797234639395
+B,bounded shared readout clock,0.0,0.0,1.0,0.017866073214464286,uniform on good preparations at every supported fixed offset,,,,,,,,
+B,bounded shared readout clock,0.001,2.616573624436569e-12,1.0,0.017866077093796836,uniform on good preparations at every supported fixed offset,,,,,,,,
+B,bounded shared readout clock,0.005,1.00252174617399e-06,1.0,0.017868475983797,uniform on good preparations at every supported fixed offset,,,,,,,,
+B,bounded shared readout clock,0.01,0.0002415925888427095,0.999999999985899,0.017958970899830742,uniform on good preparations at every supported fixed offset,,,,,,,,
+B,bounded shared readout clock,0.02,0.047531512293303435,0.9998926146846274,0.03467503450699493,uniform on good preparations at every supported fixed offset,,,,,,,,
+B,device-wide parasitic norm,0.0,,,,uniform Duhamel correction; no release calibration,0.0,52.94228202635982,,,,,,
+B,device-wide parasitic norm,1e-09,,,,uniform Duhamel correction; no release calibration,4.136e-06,52.92368628238894,,,,,,
+B,device-wide parasitic norm,1e-08,,,,uniform Duhamel correction; no release calibration,4.1360000000000004e-05,52.735917445889314,,,,,,
+B,device-wide parasitic norm,1e-07,,,,uniform Duhamel correction; no release calibration,0.00041359999999999997,24.177949709864606,,,,,,
+B,device-wide parasitic norm,1e-06,,,,uniform Duhamel correction; no release calibration,0.004136,2.417794970986461,,,,,,
+B,device-wide parasitic norm,1e-05,,,,uniform Duhamel correction; no release calibration,0.04136,0.24177949709864605,,,,,,
+B,active transport during loading,0.0,,,,uniform scalar residual transport; audit completeness changes,,,0.0,52.94228202635982,0.0,0.0,1.0,
+B,active transport during loading,0.001,,,,uniform scalar residual transport; audit completeness changes,,,0.10053096491487339,52.841751061444945,0.0,7.020260130897589e-174,0.6690953041118337,
+B,active transport during loading,0.01,,,,uniform scalar residual transport; audit completeness changes,,,1.0053096491487339,51.936972377211085,7.918175592861132e-225,7.020260130897554e-111,3.532544711785185e-18,
+B,active transport during loading,0.05,,,,uniform scalar residual transport; audit completeness changes,,,5.026548245743669,47.91573378061615,8.219143359816276e-137,7.611381285332433e-67,0.0,
+B,active transport during loading,0.1,,,,uniform scalar residual transport; audit completeness changes,,,10.053096491487338,42.88918553487248,4.738692932684005e-99,7.020260130897519e-48,0.0,
+B,certified link norm inflation,0.0,,,,quadratic creator bound requires protected quadratic bulk; general locality fallback shown,,52.94228202635982,,,,,,13.381996741336621
+B,certified link norm inflation,0.01,,,,quadratic creator bound requires protected quadratic bulk; general locality fallback shown,,52.41810101619783,,,,,,13.249501724095667
+B,certified link norm inflation,0.05,,,,quadratic creator bound requires protected quadratic bulk; general locality fallback shown,,50.42122097748553,,,,,,12.74475880127297
+B,certified link norm inflation,0.1,,,,quadratic creator bound requires protected quadratic bulk; general locality fallback shown,,48.129347296690725,,,,,,12.165451583033294
+C-uncoded,bounded shared readout clock,0.0,0.0,1.0,0.014291429428628554,uniform on good preparations at every supported fixed offset,,,,,,,,
+C-uncoded,bounded shared readout clock,0.001,0.03916223926776341,0.9999976478226379,0.029378561587592972,uniform on good preparations at every supported fixed offset,,,,,,,,
+C-uncoded,bounded shared readout clock,0.005,0.6316613606919923,0.8408021324607664,0.4507113733445401,uniform on good preparations at every supported fixed offset,,,,,,,,
+C-uncoded,bounded shared readout clock,0.01,0.9815950093245224,0.07161232416125907,0.9684598075041186,uniform on good preparations at every supported fixed offset,,,,,,,,
+C-uncoded,bounded shared readout clock,0.02,0.9999998854787867,4.5808477447036776e-07,1.0,uniform on good preparations at every supported fixed offset,,,,,,,,
+C-uncoded,device-wide parasitic norm,0.0,,,,uniform Duhamel correction; no release calibration,0.0,53.28739964019531,,,,,,
+C-uncoded,device-wide parasitic norm,1e-09,,,,uniform Duhamel correction; no release calibration,2.0560000000000003e-06,53.27808411644066,,,,,,
+C-uncoded,device-wide parasitic norm,1e-08,,,,uniform Duhamel correction; no release calibration,2.056e-05,53.189531847551784,,,,,,
+C-uncoded,device-wide parasitic norm,1e-07,,,,uniform Duhamel correction; no release calibration,0.00020559999999999998,48.50761791396214,,,,,,
+C-uncoded,device-wide parasitic norm,1e-06,,,,uniform Duhamel correction; no release calibration,0.002056,4.863813229571985,,,,,,
+C-uncoded,device-wide parasitic norm,1e-05,,,,uniform Duhamel correction; no release calibration,0.020560000000000002,0.4863813229571984,,,,,,
+C-uncoded,active transport during loading,0.0,,,,uniform scalar residual transport; audit completeness changes,,,0.0,53.28739964019531,0.0,0.0,1.0,
+C-uncoded,active transport during loading,0.001,,,,uniform scalar residual transport; audit completeness changes,,,0.10053096491487339,53.18686867528044,0.0,4.662033213541798e-174,0.8523152314869892,
+C-uncoded,active transport during loading,0.01,,,,uniform scalar residual transport; audit completeness changes,,,1.0053096491487339,52.282089991046576,5.2583233265253505e-225,4.662033213541775e-111,1.1474728193499527e-07,
+C-uncoded,active transport during loading,0.05,,,,uniform scalar residual transport; audit completeness changes,,,5.026548245743669,48.26085139445164,5.458190810007191e-137,5.054586538321526e-67,2.0990835962271783e-174,
+C-uncoded,active transport during loading,0.1,,,,uniform scalar residual transport; audit completeness changes,,,10.053096491487338,43.23430314870797,3.1468839372087577e-99,4.662033213541752e-48,0.0,
+C-uncoded,certified link norm inflation,0.0,,,,quadratic creator bound requires protected quadratic bulk; general locality fallback shown,,53.28739964019531,,,,,,13.469230661125438
+C-uncoded,certified link norm inflation,0.01,,,,quadratic creator bound requires protected quadratic bulk; general locality fallback shown,,52.75980162395574,,,,,,13.335871941708358
+C-uncoded,certified link norm inflation,0.05,,,,quadratic creator bound requires protected quadratic bulk; general locality fallback shown,,50.749904419233616,,,,,,12.827838724881369
+C-uncoded,certified link norm inflation,0.1,,,,quadratic creator bound requires protected quadratic bulk; general locality fallback shown,,48.44309058199572,,,,,,12.244755146477672
+C-Hamming,bounded shared readout clock,0.0,0.0,1.0,0.014291429428628554,uniform on good preparations at every supported fixed offset,,,,,,,,
+C-Hamming,bounded shared readout clock,0.001,2.616573624436569e-12,1.0,0.014291433138469258,uniform on good preparations at every supported fixed offset,,,,,,,,
+C-Hamming,bounded shared readout clock,0.005,1.00252174617399e-06,1.0,0.01429372840772602,uniform on good preparations at every supported fixed offset,,,,,,,,
+C-Hamming,bounded shared readout clock,0.01,0.0002415925888427095,0.9999999999999966,0.014369629195776562,uniform on good preparations at every supported fixed offset,,,,,,,,
+C-Hamming,bounded shared readout clock,0.02,0.047531512293303435,0.9999948958135623,0.03146398655119197,uniform on good preparations at every supported fixed offset,,,,,,,,
+C-Hamming,device-wide parasitic norm,0.0,,,,uniform Duhamel correction; no release calibration,0.0,52.70107847018305,,,,,,
+C-Hamming,device-wide parasitic norm,1e-09,,,,uniform Duhamel correction; no release calibration,4.136e-06,52.682652674409944,,,,,,
+C-Hamming,device-wide parasitic norm,1e-08,,,,uniform Duhamel correction; no release calibration,4.1360000000000004e-05,52.49670781078912,,,,,,
+C-Hamming,device-wide parasitic norm,1e-07,,,,uniform Duhamel correction; no release calibration,0.00041359999999999997,24.177949709864606,,,,,,
+C-Hamming,device-wide parasitic norm,1e-06,,,,uniform Duhamel correction; no release calibration,0.004136,2.417794970986461,,,,,,
+C-Hamming,device-wide parasitic norm,1e-05,,,,uniform Duhamel correction; no release calibration,0.04136,0.24177949709864605,,,,,,
+C-Hamming,active transport during loading,0.0,,,,uniform scalar residual transport; audit completeness changes,,,0.0,52.70107847018305,0.0,0.0,1.0,
+C-Hamming,active transport during loading,0.001,,,,uniform scalar residual transport; audit completeness changes,,,0.10053096491487339,52.600547505268175,0.0,9.360346841196843e-174,0.7250874453339848,
+C-Hamming,active transport during loading,0.01,,,,uniform scalar residual transport; audit completeness changes,,,1.0053096491487339,51.695768821034314,1.0557567457148175e-224,9.360346841196795e-111,1.0926224859735566e-14,
+C-Hamming,active transport during loading,0.05,,,,uniform scalar residual transport; audit completeness changes,,,5.026548245743669,47.67453022443938,1.0958857813088369e-136,1.0148508380443306e-66,0.0,
+C-Hamming,active transport during loading,0.1,,,,uniform scalar residual transport; audit completeness changes,,,10.053096491487338,42.64798197869571,6.318257243578673e-99,9.360346841196749e-48,0.0,
+C-Hamming,certified link norm inflation,0.0,,,,quadratic creator bound requires protected quadratic bulk; general locality fallback shown,,52.70107847018305,,,,,,13.3210287384623
+C-Hamming,certified link norm inflation,0.01,,,,quadratic creator bound requires protected quadratic bulk; general locality fallback shown,,52.17928561404261,,,,,,13.18913736481416
+C-Hamming,certified link norm inflation,0.05,,,,quadratic creator bound requires protected quadratic bulk; general locality fallback shown,,50.191503304936234,,,,,,12.68669403663076
+C-Hamming,certified link norm inflation,0.1,,,,quadratic creator bound requires protected quadratic bulk; general locality fallback shown,,47.91007133653003,,,,,,12.11002612587482
+D0.01-uncoded,bounded shared readout clock,0.0,0.0,1.0,0.00794047698420636,uniform on good preparations at every supported fixed offset,,,,,,,,
+D0.01-uncoded,bounded shared readout clock,0.001,0.03916223926776341,0.9999976478226379,0.016355520097382066,uniform on good preparations at every supported fixed offset,,,,,,,,
+D0.01-uncoded,bounded shared readout clock,0.005,0.6316613606919923,0.8408021324607664,0.4006768301582999,uniform on good preparations at every supported fixed offset,,,,,,,,
+D0.01-uncoded,bounded shared readout clock,0.01,0.9815950093245224,0.07161232416125907,0.9640106230744867,uniform on good preparations at every supported fixed offset,,,,,,,,
+D0.01-uncoded,bounded shared readout clock,0.02,0.9999998854787867,4.5808477447036776e-07,1.0,uniform on good preparations at every supported fixed offset,,,,,,,,
+D0.01-uncoded,device-wide parasitic norm,0.0,,,,uniform Duhamel correction; no release calibration,0.0,53.28739964019531,,,,,,
+D0.01-uncoded,device-wide parasitic norm,1e-09,,,,uniform Duhamel correction; no release calibration,2.313e-06,53.276912775591065,,,,,,
+D0.01-uncoded,device-wide parasitic norm,1e-08,,,,uniform Duhamel correction; no release calibration,2.313e-05,53.17650387470559,,,,,,
+D0.01-uncoded,device-wide parasitic norm,1e-07,,,,uniform Duhamel correction; no release calibration,0.00023129999999999998,43.23381308110916,,,,,,
+D0.01-uncoded,device-wide parasitic norm,1e-06,,,,uniform Duhamel correction; no release calibration,0.002313,4.323389537397319,,,,,,
+D0.01-uncoded,device-wide parasitic norm,1e-05,,,,uniform Duhamel correction; no release calibration,0.02313,0.4323389537397319,,,,,,
+D0.01-uncoded,active transport during loading,0.0,,,,uniform scalar residual transport; audit completeness changes,,,0.0,53.28739964019531,0.0,0.0,1.0,
+D0.01-uncoded,active transport during loading,0.001,,,,uniform scalar residual transport; audit completeness changes,,,0.10053096491487339,53.18686867528044,0.0,4.662033213541798e-174,0.8189366584600768,
+D0.01-uncoded,active transport during loading,0.01,,,,uniform scalar residual transport; audit completeness changes,,,1.0053096491487339,52.282089991046576,5.2583233265253505e-225,4.662033213541775e-111,2.111922654048526e-09,
+D0.01-uncoded,active transport during loading,0.05,,,,uniform scalar residual transport; audit completeness changes,,,5.026548245743669,48.26085139445164,5.458190810007191e-137,5.054586538321526e-67,7.989823184383301e-218,
+D0.01-uncoded,active transport during loading,0.1,,,,uniform scalar residual transport; audit completeness changes,,,10.053096491487338,43.23430314870797,3.1468839372087577e-99,4.662033213541752e-48,0.0,
+D0.01-uncoded,certified link norm inflation,0.0,,,,quadratic creator bound requires protected quadratic bulk; general locality fallback shown,,53.28739964019531,,,,,,13.469230661125438
+D0.01-uncoded,certified link norm inflation,0.01,,,,quadratic creator bound requires protected quadratic bulk; general locality fallback shown,,52.75980162395574,,,,,,13.335871941708358
+D0.01-uncoded,certified link norm inflation,0.05,,,,quadratic creator bound requires protected quadratic bulk; general locality fallback shown,,50.749904419233616,,,,,,12.827838724881369
+D0.01-uncoded,certified link norm inflation,0.1,,,,quadratic creator bound requires protected quadratic bulk; general locality fallback shown,,48.44309058199572,,,,,,12.244755146477672
+D0.01-hamming4,bounded shared readout clock,0.0,0.0,1.0,0.00794047698420636,uniform on good preparations at every supported fixed offset,,,,,,,,
+D0.01-hamming4,bounded shared readout clock,0.001,2.616573624436569e-12,1.0,0.007940479283070167,uniform on good preparations at every supported fixed offset,,,,,,,,
+D0.01-hamming4,bounded shared readout clock,0.005,1.00252174617399e-06,1.0,0.007941900875089879,uniform on good preparations at every supported fixed offset,,,,,,,,
+D0.01-hamming4,bounded shared readout clock,0.01,0.0002415925888427095,0.9999999999999966,0.007995575065854124,uniform on good preparations at every supported fixed offset,,,,,,,,
+D0.01-hamming4,bounded shared readout clock,0.02,0.047531512293303435,0.9999948958135623,0.018771857390517573,uniform on good preparations at every supported fixed offset,,,,,,,,
+D0.01-hamming4,device-wide parasitic norm,0.0,,,,uniform Duhamel correction; no release calibration,0.0,52.70107847018305,,,,,,
+D0.01-hamming4,device-wide parasitic norm,1e-09,,,,uniform Duhamel correction; no release calibration,4.653e-06,52.68032203286562,,,,,,
+D0.01-hamming4,device-wide parasitic norm,1e-08,,,,uniform Duhamel correction; no release calibration,4.6530000000000003e-05,52.46746500575976,,,,,,
+D0.01-hamming4,device-wide parasitic norm,1e-07,,,,uniform Duhamel correction; no release calibration,0.0004653,21.49151085321298,,,,,,
+D0.01-hamming4,device-wide parasitic norm,1e-06,,,,uniform Duhamel correction; no release calibration,0.004653,2.1491510853212987,,,,,,
+D0.01-hamming4,device-wide parasitic norm,1e-05,,,,uniform Duhamel correction; no release calibration,0.04653,0.2149151085321298,,,,,,
+D0.01-hamming4,active transport during loading,0.0,,,,uniform scalar residual transport; audit completeness changes,,,0.0,52.70107847018305,0.0,0.0,1.0,
+D0.01-hamming4,active transport during loading,0.001,,,,uniform scalar residual transport; audit completeness changes,,,0.10053096491487339,52.600547505268175,0.0,9.360346841196843e-174,0.6690953041118337,
+D0.01-hamming4,active transport during loading,0.01,,,,uniform scalar residual transport; audit completeness changes,,,1.0053096491487339,51.695768821034314,1.0557567457148175e-224,9.360346841196795e-111,3.532544711785185e-18,
+D0.01-hamming4,active transport during loading,0.05,,,,uniform scalar residual transport; audit completeness changes,,,5.026548245743669,47.67453022443938,1.0958857813088369e-136,1.0148508380443306e-66,0.0,
+D0.01-hamming4,active transport during loading,0.1,,,,uniform scalar residual transport; audit completeness changes,,,10.053096491487338,42.64798197869571,6.318257243578673e-99,9.360346841196749e-48,0.0,
+D0.01-hamming4,certified link norm inflation,0.0,,,,quadratic creator bound requires protected quadratic bulk; general locality fallback shown,,52.70107847018305,,,,,,13.3210287384623
+D0.01-hamming4,certified link norm inflation,0.01,,,,quadratic creator bound requires protected quadratic bulk; general locality fallback shown,,52.17928561404261,,,,,,13.18913736481416
+D0.01-hamming4,certified link norm inflation,0.05,,,,quadratic creator bound requires protected quadratic bulk; general locality fallback shown,,50.191503304936234,,,,,,12.68669403663076
+D0.01-hamming4,certified link norm inflation,0.1,,,,quadratic creator bound requires protected quadratic bulk; general locality fallback shown,,47.91007133653003,,,,,,12.11002612587482
+D0.001-uncoded,bounded shared readout clock,0.0,0.0,1.0,0.0007776225952261145,uniform on good preparations at every supported fixed offset,,,,,,,,
+D0.001-uncoded,bounded shared readout clock,0.001,0.03916223926776341,0.9999999078834674,0.00285255626354352,uniform on good preparations at every supported fixed offset,,,,,,,,
+D0.001-uncoded,bounded shared readout clock,0.005,0.6316613606919923,0.8994408583709042,0.3173643914855664,uniform on good preparations at every supported fixed offset,,,,,,,,
+D0.001-uncoded,bounded shared readout clock,0.01,0.9815950093245224,0.08869929067829944,0.9553846788220759,uniform on good preparations at every supported fixed offset,,,,,,,,
+D0.001-uncoded,bounded shared readout clock,0.02,0.9999998854787867,5.726059353001965e-07,1.0,uniform on good preparations at every supported fixed offset,,,,,,,,
+D0.001-uncoded,device-wide parasitic norm,0.0,,,,uniform Duhamel correction; no release calibration,0.0,53.09899160578582,,,,,,
+D0.001-uncoded,device-wide parasitic norm,1e-09,,,,uniform Duhamel correction; no release calibration,3.3410000000000003e-06,53.08391153485327,,,,,,
+D0.001-uncoded,device-wide parasitic norm,1e-08,,,,uniform Duhamel correction; no release calibration,3.341e-05,52.93520696756078,,,,,,
+D0.001-uncoded,device-wide parasitic norm,1e-07,,,,uniform Duhamel correction; no release calibration,0.0003341,29.93115833582759,,,,,,
+D0.001-uncoded,device-wide parasitic norm,1e-06,,,,uniform Duhamel correction; no release calibration,0.003341,2.9931158335827597,,,,,,
+D0.001-uncoded,device-wide parasitic norm,1e-05,,,,uniform Duhamel correction; no release calibration,0.03341,0.29931158335827596,,,,,,
+D0.001-uncoded,active transport during loading,0.0,,,,uniform scalar residual transport; audit completeness changes,,,0.0,53.09899160578582,0.0,0.0,1.0,
+D0.001-uncoded,active transport during loading,0.001,,,,uniform scalar residual transport; audit completeness changes,,,0.10053096491487339,52.998460640870945,0.0,5.82754151692749e-174,0.72644125382472,
+D0.001-uncoded,active transport during loading,0.01,,,,uniform scalar residual transport; audit completeness changes,,,1.0053096491487339,52.093681956637084,6.572904158156689e-225,5.827541516927296e-111,1.3166938711469292e-14,
+D0.001-uncoded,active transport during loading,0.05,,,,uniform scalar residual transport; audit completeness changes,,,5.026548245743669,48.07244336004215,6.822738512508989e-137,6.318233172901991e-67,0.0,
+D0.001-uncoded,active transport during loading,0.1,,,,uniform scalar residual transport; audit completeness changes,,,10.053096491487338,43.04589511429848,3.933604921510947e-99,5.827541516927267e-48,0.0,
+D0.001-uncoded,certified link norm inflation,0.0,,,,quadratic creator bound requires protected quadratic bulk; general locality fallback shown,,53.09899160578582,,,,,,13.421607559022403
+D0.001-uncoded,certified link norm inflation,0.01,,,,quadratic creator bound requires protected quadratic bulk; general locality fallback shown,,52.57325901562951,,,,,,13.288720355467722
+D0.001-uncoded,certified link norm inflation,0.05,,,,quadratic creator bound requires protected quadratic bulk; general locality fallback shown,,50.570468195986514,,,,,,12.782483389545149
+D0.001-uncoded,certified link norm inflation,0.1,,,,quadratic creator bound requires protected quadratic bulk; general locality fallback shown,,48.27181055071436,,,,,,12.201461417293089
+D0.001-hamming4,bounded shared readout clock,0.0,0.0,1.0,0.0007776225952261145,uniform on good preparations at every supported fixed offset,,,,,,,,
+D0.001-hamming4,bounded shared readout clock,0.001,2.616573624436569e-12,1.0,0.0007776229510472825,uniform on good preparations at every supported fixed offset,,,,,,,,
+D0.001-hamming4,bounded shared readout clock,0.005,1.00252174617399e-06,1.0,0.0007778432735166512,uniform on good preparations at every supported fixed offset,,,,,,,,
+D0.001-hamming4,bounded shared readout clock,0.01,0.0002415925888427095,1.0,0.0007885910019081423,uniform on good preparations at every supported fixed offset,,,,,,,,
+D0.001-hamming4,bounded shared readout clock,0.02,0.047531512293303435,0.9999997573902996,0.0033592341629032356,uniform on good preparations at every supported fixed offset,,,,,,,,
+D0.001-hamming4,device-wide parasitic norm,0.0,,,,uniform Duhamel correction; no release calibration,0.0,52.514743489064244,,,,,,
+D0.001-hamming4,device-wide parasitic norm,1e-09,,,,uniform Duhamel correction; no release calibration,6.7210000000000005e-06,52.48481674909449,,,,,,
+D0.001-hamming4,device-wide parasitic norm,1e-08,,,,uniform Duhamel correction; no release calibration,6.721e-05,52.15619149250958,,,,,,
+D0.001-hamming4,device-wide parasitic norm,1e-07,,,,uniform Duhamel correction; no release calibration,0.0006721,14.878738282993602,,,,,,
+D0.001-hamming4,device-wide parasitic norm,1e-06,,,,uniform Duhamel correction; no release calibration,0.0067209999999999995,1.4878738282993604,,,,,,
+D0.001-hamming4,device-wide parasitic norm,1e-05,,,,uniform Duhamel correction; no release calibration,0.06721,0.14878738282993592,,,,,,
+D0.001-hamming4,active transport during loading,0.0,,,,uniform scalar residual transport; audit completeness changes,,,0.0,52.514743489064244,0.0,0.0,1.0,
+D0.001-hamming4,active transport during loading,0.001,,,,uniform scalar residual transport; audit completeness changes,,,0.10053096491487339,52.41421252414937,0.0,1.1700433551495875e-173,0.5257518033809644,
+D0.001-hamming4,active transport during loading,0.01,,,,uniform scalar residual transport; audit completeness changes,,,1.0053096491487339,51.50943383991551,1.319695932143522e-224,1.170043355149615e-110,1.1938238968550348e-28,
+D0.001-hamming4,active transport during loading,0.05,,,,uniform scalar residual transport; audit completeness changes,,,5.026548245743669,47.488195243320575,1.3698572266360461e-136,1.2685635475554302e-66,0.0,
+D0.001-hamming4,active transport during loading,0.1,,,,uniform scalar residual transport; audit completeness changes,,,10.053096491487338,42.461646997576906,7.89782155447334e-99,1.1700433551496092e-47,0.0,
+D0.001-hamming4,certified link norm inflation,0.0,,,,quadratic creator bound requires protected quadratic bulk; general locality fallback shown,,52.514743489064244,,,,,,13.273929633272852
+D0.001-hamming4,certified link norm inflation,0.01,,,,quadratic creator bound requires protected quadratic bulk; general locality fallback shown,,51.994795533726965,,,,,,13.14250458739886
+D0.001-hamming4,certified link norm inflation,0.05,,,,quadratic creator bound requires protected quadratic bulk; general locality fallback shown,,50.01404141815644,,,,,,12.641837745974149
+D0.001-hamming4,certified link norm inflation,0.1,,,,quadratic creator bound requires protected quadratic bulk; general locality fallback shown,,47.740675899149295,,,,,,12.06720875752077
+D1e-06-uncoded,bounded shared readout clock,0.0,0.0,1.0,8.752124268058546e-07,uniform on good preparations at every supported fixed offset,,,,,,,,
+D1e-06-uncoded,bounded shared readout clock,0.001,0.03916223926776341,0.9999999999999916,1.5267487416703835e-05,uniform on good preparations at every supported fixed offset,,,,,,,,
+D1e-06-uncoded,bounded shared readout clock,0.005,0.6316613606919923,0.9898878590348195,0.10068994697811133,uniform on good preparations at every supported fixed offset,,,,,,,,
+D1e-06-uncoded,bounded shared readout clock,0.01,0.9815950093245224,0.16953101718976543,0.9124861113190695,uniform on good preparations at every supported fixed offset,,,,,,,,
+D1e-06-uncoded,bounded shared readout clock,0.02,0.9999998854787867,1.1452115427228357e-06,1.0,uniform on good preparations at every supported fixed offset,,,,,,,,
+D1e-06-uncoded,device-wide parasitic norm,0.0,,,,uniform Duhamel correction; no release calibration,0.0,52.51798074769295,,,,,,
+D1e-06-uncoded,device-wide parasitic norm,1e-09,,,,uniform Duhamel correction; no release calibration,5.911000000000001e-06,52.4917121488908,,,,,,
+D1e-06-uncoded,device-wide parasitic norm,1e-08,,,,uniform Duhamel correction; no release calibration,5.911e-05,52.21121946731617,,,,,,
+D1e-06-uncoded,device-wide parasitic norm,1e-07,,,,uniform Duhamel correction; no release calibration,0.0005911,16.91761123329386,,,,,,
+D1e-06-uncoded,device-wide parasitic norm,1e-06,,,,uniform Duhamel correction; no release calibration,0.005911,1.6917611233293859,,,,,,
+D1e-06-uncoded,device-wide parasitic norm,1e-05,,,,uniform Duhamel correction; no release calibration,0.05911,0.1691761123329384,,,,,,
+D1e-06-uncoded,active transport during loading,0.0,,,,uniform scalar residual transport; audit completeness changes,,,0.0,52.51798074769295,0.0,0.0,1.0,
+D1e-06-uncoded,active transport during loading,0.001,,,,uniform scalar residual transport; audit completeness changes,,,0.10053096491487339,52.41744978277808,0.0,1.165508303385434e-173,0.5949093729747648,
+D1e-06-uncoded,active transport during loading,0.01,,,,uniform scalar residual transport; audit completeness changes,,,1.0053096491487339,51.51267109854422,1.3145808316313377e-224,1.1655083033854614e-110,2.7807556149220503e-23,
+D1e-06-uncoded,active transport during loading,0.05,,,,uniform scalar residual transport; audit completeness changes,,,5.026548245743669,47.491432501949284,1.3645477025017978e-136,1.2636466345804006e-66,0.0,
+D1e-06-uncoded,active transport during loading,0.1,,,,uniform scalar residual transport; audit completeness changes,,,10.053096491487338,42.464884256205615,7.867209843021894e-99,1.1655083033854556e-47,0.0,
+D1e-06-uncoded,certified link norm inflation,0.0,,,,quadratic creator bound requires protected quadratic bulk; general locality fallback shown,,52.51798074769295,,,,,,13.274747901446458
+D1e-06-uncoded,certified link norm inflation,0.01,,,,quadratic creator bound requires protected quadratic bulk; general locality fallback shown,,51.998000740290045,,,,,,13.143314753907381
+D1e-06-uncoded,certified link norm inflation,0.05,,,,quadratic creator bound requires protected quadratic bulk; general locality fallback shown,,50.01712452161235,,,,,,12.64261704899663
+D1e-06-uncoded,certified link norm inflation,0.1,,,,quadratic creator bound requires protected quadratic bulk; general locality fallback shown,,47.743618861539034,,,,,,12.067952637678594
+D1e-06-hamming4,bounded shared readout clock,0.0,0.0,1.0,8.752124268058546e-07,uniform on good preparations at every supported fixed offset,,,,,,,,
+D1e-06-hamming4,bounded shared readout clock,0.001,2.616573624436569e-12,1.0,8.75213447710278e-07,uniform on good preparations at every supported fixed offset,,,,,,,,
+D1e-06-hamming4,bounded shared readout clock,0.005,1.00252174617399e-06,1.0,8.75846101585742e-07,uniform on good preparations at every supported fixed offset,,,,,,,,
+D1e-06-hamming4,bounded shared readout clock,0.01,0.0002415925888427095,1.0,9.072536878321743e-07,uniform on good preparations at every supported fixed offset,,,,,,,,
+D1e-06-hamming4,bounded shared readout clock,0.02,0.047531512293303435,0.9999999999999412,2.117294572754361e-05,uniform on good preparations at every supported fixed offset,,,,,,,,
+D1e-06-hamming4,device-wide parasitic norm,0.0,,,,uniform Duhamel correction; no release calibration,0.0,51.940125492480966,,,,,,
+D1e-06-hamming4,device-wide parasitic norm,1e-09,,,,uniform Duhamel correction; no release calibration,1.1891e-05,51.887647045883554,,,,,,
+D1e-06-hamming4,device-wide parasitic norm,1e-08,,,,uniform Duhamel correction; no release calibration,0.00011891,51.172721034954854,,,,,,
+D1e-06-hamming4,device-wide parasitic norm,1e-07,,,,uniform Duhamel correction; no release calibration,0.0011891,8.409721638213776,,,,,,
+D1e-06-hamming4,device-wide parasitic norm,1e-06,,,,uniform Duhamel correction; no release calibration,0.011890999999999999,0.8409721638213776,,,,,,
+D1e-06-hamming4,device-wide parasitic norm,1e-05,,,,uniform Duhamel correction; no release calibration,0.11891000000000002,0.08409721638213774,,,,,,
+D1e-06-hamming4,active transport during loading,0.0,,,,uniform scalar residual transport; audit completeness changes,,,0.0,51.940125492480966,0.0,0.0,1.0,
+D1e-06-hamming4,active transport during loading,0.001,,,,uniform scalar residual transport; audit completeness changes,,,0.10053096491487339,51.83959452756609,0.0,2.3400867102993125e-173,0.35177806277053136,
+D1e-06-hamming4,active transport during loading,0.01,,,,uniform scalar residual transport; audit completeness changes,,,1.0053096491487339,50.93481584333223,2.639391864287044e-224,2.3400867102992342e-110,4.217236293638036e-46,
+D1e-06-hamming4,active transport during loading,0.05,,,,uniform scalar residual transport; audit completeness changes,,,5.026548245743669,46.9135772467373,2.7397144532720922e-136,2.537127095110865e-66,0.0,
+D1e-06-hamming4,active transport during loading,0.1,,,,uniform scalar residual transport; audit completeness changes,,,10.053096491487338,41.88702900099363,1.579564310894668e-98,2.340086710299223e-47,0.0,
+D1e-06-hamming4,certified link norm inflation,0.0,,,,quadratic creator bound requires protected quadratic bulk; general locality fallback shown,,51.940125492480966,,,,,,13.12868587226606
+D1e-06-hamming4,certified link norm inflation,0.01,,,,quadratic creator bound requires protected quadratic bulk; general locality fallback shown,,51.42586682423857,,,,,,12.99869888343174
+D1e-06-hamming4,certified link norm inflation,0.05,,,,quadratic creator bound requires protected quadratic bulk; general locality fallback shown,,49.466786183315214,,,,,,12.503510354539108
+D1e-06-hamming4,certified link norm inflation,0.1,,,,quadratic creator bound requires protected quadratic bulk; general locality fallback shown,,47.218295902255406,,,,,,11.935168974787322
