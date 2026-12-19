@@ -1,0 +1,21 @@
+rate,k,correlation,old_order,new_order,changed
+0.001,32,shared,repeat5 > hamming4 > repeat3 > repeat2 > parity8 > uncoded,repeat5 > hamming4 > repeat3 > repeat2 > parity8 > uncoded,False
+0.001,32,independent,repeat5 > hamming4 > repeat3 > repeat2 > parity8 > uncoded,repeat5 > hamming4 > repeat3 > repeat2 > parity8 > uncoded,False
+0.001,128,shared,repeat5 > hamming4 > repeat3 > repeat2 > parity8 > uncoded,repeat5 > hamming4 > repeat3 > repeat2 > parity8 > uncoded,False
+0.001,128,independent,repeat5 > hamming4 > repeat3 > repeat2 > parity8 > uncoded,repeat5 > hamming4 > repeat3 > repeat2 > parity8 > uncoded,False
+0.001,256,shared,repeat5 > hamming4 > repeat3 > repeat2 > parity8 > uncoded,repeat5 > hamming4 > repeat3 > repeat2 > parity8 > uncoded,False
+0.001,256,independent,repeat5 > hamming4 > repeat3 > repeat2 > parity8 > uncoded,repeat5 > hamming4 > repeat3 > repeat2 > parity8 > uncoded,False
+0.001,257,shared,repeat5 > hamming4 > repeat3 > repeat2 > parity8 > uncoded,repeat5 > hamming4 > repeat3 > repeat2 > parity8 > uncoded,False
+0.001,257,independent,repeat5 > hamming4 > repeat3 > repeat2 > parity8 > uncoded,repeat5 > hamming4 > repeat3 > repeat2 > parity8 > uncoded,False
+0.001,512,shared,repeat5 > hamming4 > repeat3 > repeat2 > parity8 > uncoded,repeat5 > hamming4 > repeat3 > repeat2 > parity8 > uncoded,False
+0.001,512,independent,repeat5 > hamming4 > repeat3 > repeat2 > parity8 > uncoded,repeat5 > hamming4 > repeat3 > repeat2 > parity8 > uncoded,False
+0.005,32,shared,repeat5 > hamming4 > repeat3 > repeat2 > parity8 > uncoded,repeat5 > hamming4 > repeat3 > repeat2 > parity8 > uncoded,False
+0.005,32,independent,repeat5 > hamming4 > repeat3 > repeat2 > parity8 > uncoded,repeat5 > hamming4 > repeat3 > repeat2 > parity8 > uncoded,False
+0.005,128,shared,repeat5 > hamming4 > repeat3 > repeat2 > parity8 > uncoded,repeat5 > hamming4 > repeat3 > repeat2 > parity8 > uncoded,False
+0.005,128,independent,repeat5 > hamming4 > repeat3 > repeat2 > parity8 > uncoded,repeat5 > hamming4 > repeat3 > repeat2 > parity8 > uncoded,False
+0.005,256,shared,repeat5 > hamming4 > repeat3 > repeat2 > parity8 > uncoded,repeat5 > hamming4 > repeat3 > repeat2 > parity8 > uncoded,False
+0.005,256,independent,repeat5 > hamming4 > repeat3 > repeat2 > parity8 > uncoded,repeat5 > hamming4 > repeat3 > repeat2 > parity8 > uncoded,False
+0.005,257,shared,repeat5 > hamming4 > repeat3 > repeat2 > parity8 > uncoded,repeat5 > hamming4 > repeat3 > repeat2 > parity8 > uncoded,False
+0.005,257,independent,repeat5 > hamming4 > repeat3 > repeat2 > parity8 > uncoded,repeat5 > hamming4 > repeat3 > repeat2 > parity8 > uncoded,False
+0.005,512,shared,repeat5 > hamming4 > repeat3 > repeat2 > parity8 > uncoded,repeat5 > hamming4 > repeat3 > repeat2 > parity8 > uncoded,False
+0.005,512,independent,repeat5 > hamming4 > repeat3 > repeat2 > parity8 > uncoded,repeat5 > hamming4 > repeat3 > repeat2 > parity8 > uncoded,False

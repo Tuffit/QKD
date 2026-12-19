@@ -2,6 +2,8 @@
 
 from dataclasses import dataclass
 from enum import Enum, auto
+from fractions import Fraction
+import math
 import secrets
 
 import numpy as np
@@ -98,7 +100,7 @@ class TimedEscrow:
 
     @property
     def scheduled_at(self):
-        return None if self._origin is None else self._origin+self.release_time
+        return None if self._origin is None else self._deadline
 
     def _check(self,session,phase=None,*,auth=None,role=None):
         if session!=self.session:
@@ -238,15 +240,34 @@ class TimedEscrow:
 
     def start_clock(self,session,router):
         self._check(session,(Phase.ACCEPTED,),auth=router,role='router')
+        # 023B. Round the exact sum of the represented instants upward.
+        # Refuse coarse clocks before entering RUNNING or exposing a deadline.
+        target = Fraction(self._clock)+Fraction(self.release_time)
+        try:
+            deadline = float(target)
+        except OverflowError as exc:
+            raise PolicyError('Unrepresentable capture deadline') from exc
+        if Fraction(deadline)<target:
+            deadline = math.nextafter(deadline,math.inf)
+        if not math.isfinite(deadline) or math.ulp(deadline)>self.release_time*1e-9:
+            raise PolicyError('Insufficient time resolution for scheduled capture')
+        self._deadline = deadline
         self._origin = self._clock
         self.phase = Phase.RUNNING
 
     def advance_clock(self,session,router,now):
         self._check(session,auth=router,role='router')
-        if not np.isfinite(now) or now<self._clock:
-            raise PolicyError('The protected clock cannot move backwards')
-        self._clock = float(now)
-        if self.phase is Phase.RUNNING and now>=self.scheduled_at:
+        if type(now) not in (int,float,np.float64) and not isinstance(now,np.integer):
+            raise PolicyError('Expected a binary64 timestamp or exact integer')
+        try:
+            stamp = float(now)
+        except OverflowError as exc:
+            raise PolicyError('Timestamp outside binary64 range') from exc
+        if (not math.isfinite(stamp) or stamp<self._clock or
+                (isinstance(now,(int,np.integer)) and int(stamp)!=int(now))):
+            raise PolicyError('Invalid, inexact or nonmonotone timestamp')
+        self._clock = stamp
+        if self.phase is Phase.RUNNING and stamp>=self.scheduled_at:
             self._capture()
 
     def disconnect(self,session,alice):
