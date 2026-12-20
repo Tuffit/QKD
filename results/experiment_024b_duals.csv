@@ -1,0 +1,4 @@
+L,M,t,midpoint,initial_pulse,choi_dim,spin_causality_residual,process_difference_grid_units,Q_dual_verified,S_dual_verified,numerator,denominator,finite_upper,universal_upper
+2,1,0.5,0.25,False,64,1.5916157281026244e-12,1,True,True,387217008881,4398046511104,0.0880429545034076,0.25
+2,1,1.0,0.5,False,64,2.2737367544323206e-12,1,True,True,1399287595019,4398046511104,0.31816116348159085,1.0
+2,1,2.0,1.0,False,64,2.2737367544323206e-12,1,True,True,3727015554145,4398046511104,0.8474252249800429,1.0

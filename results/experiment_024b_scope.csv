@@ -1,0 +1,8 @@
+case,L,t,outside_assumptions,observed_est,original_cap_plot,commutator_outside_span,classification
+occupation_superposition,2,0.125,True,0.06245931784238019,0.015625,0.0,violation_of_extension
+source_interior,3,0.125,True,0.00024366416020715341,1.5248857864909252e-05,0.0,violation_of_extension
+global_parity_source_receiver,2,0.125,True,0.12467473338522755,0.015625,0.0,violation_of_extension
+source_reference,2,0.125,True,0.4809861696253492,0.015625,0.0,violation_of_extension
+interrail_exchange,3,0.125,True,3.806426922555024e-06,1.5248857864909252e-05,5.656854249492381,proof_gap_only
+nonquadratic_ZZ,3,0.125,True,3.8097331211614533e-06,1.5248857864909252e-05,11.313708498984761,proof_gap_only
+interior_access,3,0.125,True,0.0038998977975497747,1.5248857864909252e-05,0.0,violation_of_extension
