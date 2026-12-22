@@ -1,0 +1,8 @@
+change,observed_est,proposed_display,extension_fails,missing
+uncentered,0.06245931784238021,0.00390625,True,zero compression
+controlled_reference,0.06245931784238021,0,True,common channel
+correlated,0.12467473338522767,0.0078125,True,product input
+arbitrary_isometry,1.0,0.0,True,fixed source tensor embedding
+nonunitary,0.4458204067289301,0.00390625,True,Hermiticity
+local_marginals_only,1.0,0.0,True,joint exterior agreement
+interior_exchange,3.8097331212544266e-06,0.0,True,isolated interiors

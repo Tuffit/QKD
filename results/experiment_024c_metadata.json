@@ -1,0 +1,71 @@
+{
+  "archive": "0f13eca0e8faeb30e8ad3191b58c70818e8b08f3",
+  "head": "0f13eca0e8faeb30e8ad3191b58c70818e8b08f3",
+  "python": "3.11.0",
+  "platform": "Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "cpu": "12th Gen Intel(R) Core(TM) i5-12450H",
+  "dependencies": {
+    "numpy": "2.1.0",
+    "scipy": "1.14.0",
+    "cvxpy": "1.9.4",
+    "clarabel": "0.11.1"
+  },
+  "threads": {
+    "OPENBLAS_NUM_THREADS": "2",
+    "RAYON_NUM_THREADS": "2"
+  },
+  "independence": "No imports from 024 or 024B. Pinned sources are read as data.",
+  "seed": 240319,
+  "circuit_seed": "base + trial + 100*sum(lengths) + 10*copies",
+  "continuity_seed": 240410,
+  "arithmetic": {
+    "global_degree": 384,
+    "clock": 1099511627776,
+    "sdp_denominator": 4398046511104,
+    "trig_denominator": 1237940039285380274899124224
+  },
+  "diagnostics_tolerance": 3e-10,
+  "solver_requested_tolerance": 1e-10,
+  "warnings": [
+    "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+  ],
+  "coverage": {
+    "guaranteed": "exact rational",
+    "passive": "exact rational",
+    "early_opening_attack": "outside audit scope",
+    "unrestricted_optimum": "unresolved"
+  },
+  "source_lf_sha256": {
+    "experiment_024c_audit.py": "f51cb905cb8db5c7bbe7689e64241940d2917e6fd0e7f65237937339c0604c13",
+    "experiment_024c_bounds.py": "86adfae258eec416dcd899c2e9bf12d3906488d49819a799eb944708cf40719e",
+    "experiment_024c_checks.py": "b86b09a2150705522a8863a48a79fad02679a373c1891a1d39cac56590beede6",
+    "experiment_024c_cones.py": "8046c8979648ef56c96a4159162d4b19aedb54d6728aa7fa39b7804bff86a1ed",
+    "test_experiment_024c_audit.py": "685bf5c7f6709070ba10e80970090e322782261179aca3e7297b3fd47126ea28"
+  },
+  "table_lf_sha256": {
+    "inputs": "39beb7118351569bab28bc4ce3faa6f91d1a736f1680be561c4a7991b13ba4d7",
+    "lemma": "c8f819a64867d80d49ad2730b7c18fe6d4e4dd2d94ce7e59f1dd33783a1e2d81",
+    "negative": "b4d9cc17d5f96d90db1ba405bd7d25718d6bcea687ca3bbe480b03a6ade524d5",
+    "continuity": "75d5d2f55565704ee83c1b7190fade7792786a7beb89354dfdd01fe36f64c9ea",
+    "operators": "34128fd78e56b825cca0ba602e48359ca08e1abcffc93755af3d525ef404bb05",
+    "circuits": "461210dcc555a3260fd3ac530fd5b36aa156930b329a514eff3ae9753a03eb51",
+    "thresholds": "d6a62a8a7c2418c4656c341e5a20467f10f59180f57a862c0400e2c6d1008379",
+    "sdp": "d051a24467acbd5d4b43de322e46f77b67a8ac7ff321b7370db109c6ee1c1399"
+  },
+  "rows": {
+    "inputs": 55,
+    "lemma": 72,
+    "negative": 7,
+    "continuity": 8,
+    "operators": 18,
+    "circuits": 40,
+    "thresholds": 4,
+    "sdp": 6
+  },
+  "max_excess": {
+    "lemma": 1.6446417585369414e-15,
+    "operators": 2.5907889123939852e-15,
+    "circuits": 1.3322676295501878e-15,
+    "continuity": -9.768444287776876e-05
+  }
+}
